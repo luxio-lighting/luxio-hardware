@@ -41,10 +41,12 @@ shapes are illustrative. Manufacturer drawings govern fit. See
 connector-models.json and the dimensional audits in Assets/connectors.
 
 ASSEMBLY
-Use Standard PCBA: SMD assembly on both sides and through-hole terminal
-soldering on top. Include THT insertion/soldering in the quote. Check the
+Use Standard PCBA with Top Side assembly: all 77 fitted components belong
+on top, including both through-hole screw terminals. Include THT insertion/soldering in the quote. Check the
 assembler's library origin and pin numbering against the final native PCB,
-CPL and drawings before approving placement. Check screw access and wire-clamp
+CPL and drawings before approving placement. Every fitted-part CPL row must
+be Top. Bottom test pads and through-hole lands are PCB features, not bottom
+assembly. No B.Paste objects are permitted. Check screw access and wire-clamp
 operation on the first assembled board in the printed enclosure.
 
 MANUFACTURER DRAWINGS

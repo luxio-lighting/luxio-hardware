@@ -1,0 +1,367 @@
+{
+  "board_sha256": "902edc254fd2eec6ab2d8afab5c6f06836f287adcf2b13005b6e9f6db82a5fc4",
+  "checker_sha256": "b23d45a2f4e90c53718c9ccbeb3d783f33c587e7d12207bd3741311e8e66959e",
+  "pass": true,
+  "issues": [],
+  "physical_footprints": {
+    "J1": {
+      "position_rotation": [
+        2.5,
+        5.25,
+        -90.0
+      ],
+      "layer": "F.Cu"
+    },
+    "U2": {
+      "position_rotation": [
+        9.1,
+        3.3,
+        90.0
+      ],
+      "layer": "F.Cu"
+    },
+    "U1": {
+      "position_rotation": [
+        22.2,
+        10.0,
+        0.0
+      ],
+      "layer": "F.Cu"
+    },
+    "R3": {
+      "position_rotation": [
+        24.2,
+        14.95,
+        180.0
+      ],
+      "layer": "F.Cu"
+    },
+    "R4": {
+      "position_rotation": [
+        27.36,
+        14.95,
+        180.0
+      ],
+      "layer": "F.Cu"
+    }
+  },
+  "physical_pin_mapping": {
+    "J1": {
+      "A6": {
+        "net": "USB_DP_CONN",
+        "position_mm": [
+          6.175,
+          5.0
+        ]
+      },
+      "A7": {
+        "net": "USB_DM_CONN",
+        "position_mm": [
+          6.175,
+          5.5
+        ]
+      },
+      "B6": {
+        "net": "USB_DP_CONN",
+        "position_mm": [
+          6.175,
+          6.0
+        ]
+      },
+      "B7": {
+        "net": "USB_DM_CONN",
+        "position_mm": [
+          6.175,
+          4.5
+        ]
+      }
+    },
+    "U2": {
+      "1": {
+        "net": "USB_DM_CONN",
+        "position_mm": [
+          8.15,
+          4.4375
+        ]
+      },
+      "2": {
+        "net": "GND",
+        "position_mm": [
+          9.1,
+          4.4375
+        ]
+      },
+      "3": {
+        "net": "USB_DP_CONN",
+        "position_mm": [
+          10.05,
+          4.4375
+        ]
+      },
+      "4": {
+        "net": "USB_DP_CONN",
+        "position_mm": [
+          10.05,
+          2.1625
+        ]
+      },
+      "5": {
+        "net": "USB_5V",
+        "position_mm": [
+          9.1,
+          2.1625
+        ]
+      },
+      "6": {
+        "net": "USB_DM_CONN",
+        "position_mm": [
+          8.15,
+          2.1625
+        ]
+      }
+    },
+    "R3": {
+      "1": {
+        "net": "USB_DM_CONN",
+        "position_mm": [
+          25.025,
+          14.95
+        ]
+      },
+      "2": {
+        "net": "USB_DM",
+        "position_mm": [
+          23.375,
+          14.95
+        ]
+      }
+    },
+    "R4": {
+      "1": {
+        "net": "USB_DP_CONN",
+        "position_mm": [
+          28.185,
+          14.95
+        ]
+      },
+      "2": {
+        "net": "USB_DP",
+        "position_mm": [
+          26.535,
+          14.95
+        ]
+      }
+    },
+    "U1": {
+      "25": {
+        "net": "USB_DM",
+        "position_mm": [
+          23.6,
+          13.45
+        ]
+      },
+      "26": {
+        "net": "USB_DP",
+        "position_mm": [
+          24.0,
+          13.45
+        ]
+      }
+    }
+  },
+  "connector_contact_order_checked": true,
+  "series_resistors_ohms": 22,
+  "signal_geometry": {
+    "USB_DM_CONN": {
+      "track_count": 40,
+      "signal_via_count": 2,
+      "signal_via_positions_mm": [
+        [
+          24.2,
+          15.25
+        ],
+        [
+          8.5,
+          0.7
+        ]
+      ]
+    },
+    "USB_DP_CONN": {
+      "track_count": 23,
+      "signal_via_count": 2,
+      "signal_via_positions_mm": [
+        [
+          27.36,
+          15.25
+        ],
+        [
+          9.61,
+          0.7
+        ]
+      ]
+    },
+    "USB_DM": {
+      "track_count": 5,
+      "signal_via_count": 0,
+      "signal_via_positions_mm": []
+    },
+    "USB_DP": {
+      "track_count": 5,
+      "signal_via_count": 0,
+      "signal_via_positions_mm": []
+    }
+  },
+  "continuity": [
+    {
+      "path": "DM_A",
+      "net": "USB_DM_CONN",
+      "source": [
+        "J1",
+        "A7"
+      ],
+      "target": [
+        "R3",
+        "1"
+      ],
+      "connected": true,
+      "unreachable_pads": []
+    },
+    {
+      "path": "DP_A",
+      "net": "USB_DP_CONN",
+      "source": [
+        "J1",
+        "A6"
+      ],
+      "target": [
+        "R4",
+        "1"
+      ],
+      "connected": true,
+      "unreachable_pads": []
+    },
+    {
+      "path": "DM_B",
+      "net": "USB_DM_CONN",
+      "source": [
+        "J1",
+        "B7"
+      ],
+      "target": [
+        "R3",
+        "1"
+      ],
+      "connected": true,
+      "unreachable_pads": []
+    },
+    {
+      "path": "DP_B",
+      "net": "USB_DP_CONN",
+      "source": [
+        "J1",
+        "B6"
+      ],
+      "target": [
+        "R4",
+        "1"
+      ],
+      "connected": true,
+      "unreachable_pads": []
+    },
+    {
+      "path": "DM_MCU",
+      "net": "USB_DM",
+      "source": [
+        "R3",
+        "2"
+      ],
+      "target": [
+        "U1",
+        "25"
+      ],
+      "connected": true,
+      "unreachable_pads": []
+    },
+    {
+      "path": "DP_MCU",
+      "net": "USB_DP",
+      "source": [
+        "R4",
+        "2"
+      ],
+      "target": [
+        "U1",
+        "26"
+      ],
+      "connected": true,
+      "unreachable_pads": []
+    }
+  ],
+  "lengths_mm": {
+    "DM_A": 40.50894413695767,
+    "DP_A": 39.67959447059594,
+    "DM_B": 39.74325871200844,
+    "DP_B": 37.02959447059594,
+    "DM_MCU": 1.9442388155425119,
+    "DP_MCU": 3.7157463914933366
+  },
+  "plug_orientations": {
+    "A": {
+      "DM_mm": 42.453182952500185,
+      "DP_mm": 43.39534086208927,
+      "skew_mm": 0.9421579095890849
+    },
+    "B": {
+      "DM_mm": 41.68749752755095,
+      "DP_mm": 40.74534086208928,
+      "skew_mm": 0.942156665461674
+    }
+  },
+  "maximum_skew_mm": 1.0,
+  "reference": {
+    "layer": "In2.Cu GND",
+    "signal_layer": "B.Cu",
+    "along_step_max_mm": 0.05,
+    "sampling": "Trace centerline and both copper edges",
+    "samples": 3765,
+    "allowed_signal_via_antipad_samples": 89,
+    "signal_via_antipads": [
+      {
+        "uuid": "8ad43cfc-cbd3-5de6-9b20-9f69733c7f18",
+        "position_mm": [
+          24.2,
+          15.25
+        ],
+        "allowed_radius_mm": 0.427
+      },
+      {
+        "uuid": "a42b316f-7a64-53c2-b1f5-e47980c9f691",
+        "position_mm": [
+          8.5,
+          0.7
+        ],
+        "allowed_radius_mm": 0.427
+      },
+      {
+        "uuid": "06c7deb1-5025-5abe-b3f9-0b2ef4adc00f",
+        "position_mm": [
+          27.36,
+          15.25
+        ],
+        "allowed_radius_mm": 0.427
+      },
+      {
+        "uuid": "3eb383c5-0a66-574d-80bf-2b0f51610217",
+        "position_mm": [
+          9.61,
+          0.7
+        ],
+        "allowed_radius_mm": 0.427
+      }
+    ],
+    "unexpected_gaps": [],
+    "zone_clearance_mm": 0.127
+  },
+  "scope": "Saved CAD geometry only. Reference sampling covers the B.Cu pair against In2.Cu GND; short F.Cu pad fanout is not an impedance-controlled claim. No measured impedance, USB compliance or assembled performance claim.",
+  "length_model": "Shortest routed copper centerline from each physical plug orientation to U1, including series-resistor approaches/exits. Equal resistor-body paths and equal two signal-via barrels are excluded. F/B crossings connect only through actual vias."
+}

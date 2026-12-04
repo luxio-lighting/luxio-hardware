@@ -1,11 +1,11 @@
 {
   "source_glb": "/Users/emile/Git/@luxio-lighting/luxio-hardware/LX0001/PCB/v2.0.0/Export/LX0001-assembled.glb",
-  "source_glb_sha256": "ee0ec2b70cb73b34284095fda8bb95e35e6863765b96172877958db996702d67",
+  "source_glb_sha256": "61b1a1d203eae7c8984765454b4d9d37373795d00582501fdd77412c702a3836",
   "bounds_mm": [
     [
       -1.1750000070780542,
       -19.999999552965164,
-      -3.085000026077034
+      -1.8988001080334187
     ],
     [
       60.00000010803342,
@@ -25,10 +25,10 @@
     "bottom"
   ],
   "render_sha256": {
-    "preview-isometric-top.png": "c637e63647724d5a0bce492303f7c32e9da26254c0a0407bcc1129f7b753f615",
-    "preview-isometric-bottom.png": "dcc84772d2a848c234883c6d066d03011b303cbfae8be8dc25c85a13e5244a02",
-    "preview-centered-input-end.png": "3ab9ff3f51e73de875932eaab1340174c736f095afe692570bda8ed6c0e8b2c0",
-    "preview-top.png": "cb6ecfb9e3955168e4b573d3bb10a8a867da59a52e25852c2954271e5d2b70b8",
-    "preview-bottom.png": "23380a2fa699d15fdf767cecdc992d2ac03a46525479979167574e97e6baacad"
+    "preview-isometric-top.png": "e9f0768549e6d306ccbc06a915b79855071fccbd41a119147974519bb778d8e8",
+    "preview-isometric-bottom.png": "8ae4891accc9f19657c8e5e7e8328302839d828c8dd4979f03411430ea4929b9",
+    "preview-centered-input-end.png": "73538a6306a1e100e35e36c36f86b304cdf14dfd70aa6f7785718a5cdb55eeb2",
+    "preview-top.png": "0df38f856fc6c317ed3d742d73cbb733c448486788e12c6212beb4e9b0ac9a44",
+    "preview-bottom.png": "751daa13f0af044ff9bdf187d0dda0497f28310881927c9822d5d8620b769256"
   }
 }

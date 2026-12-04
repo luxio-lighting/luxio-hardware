@@ -1,8 +1,19 @@
 {
-  "board_sha256": "26b05afe5ec5695c66389738ab4022d3ab48ddea1d42c7f241ce62a8586f429f",
-  "mesh_sha256": "0425e601c606b593db5947c2077557b549f1207e672fd328203a4c362d379fcd",
-  "solver_sha256": "819d5f6d07c56f635e683273504e98779cd893ea8ba2d40a73b5f5469e5b7f1f",
+  "board_sha256": "902edc254fd2eec6ab2d8afab5c6f06836f287adcf2b13005b6e9f6db82a5fc4",
+  "mesh_sha256": "8c7b00fd35c940b9112e0bfdfe0295d2e1d1fdf5ab1d322f82a68a9aed543640",
+  "solver_sha256": "23c0d32b64e896a9c2f4476528cd81d36623e6f19cd686d37c2f5ba9b0b6bcd0",
   "power_source": "wired",
+  "terminal_assumption": "Selected same-net terminal pads are ideal equipotential nodes; internal component/contact resistance excluded. U4 USB_5V load sinks are VIN pins1/2 only, excluding VBIAS4. J1 GND terminals are A1/B12/A12/B1 only, excluding shield tabs. Excluded terminal pads remain ordinary copper and plated holes in the mesh.",
+  "terminal_pad_numbers": {
+    "GND": {
+      "source": [
+        "2"
+      ],
+      "sink": [
+        "1"
+      ]
+    }
+  },
   "model_scope": "All four saved copper layers; actual stackup thicknesses and interlayer barrel lengths",
   "copper_thickness_um": [
     35.0,
@@ -26,13 +37,23 @@
       "results": [
         {
           "copper_um": 35,
-          "resistance_mohm": 1.8083536889384548,
-          "drop_mv": 1.8083536889384548,
-          "loss_w": 0.0018083536889384549,
-          "iterations": 3832,
-          "residual": 9.985810414148549e-11,
+          "resistance_mohm": 3.1847408743029004,
+          "drop_mv": 3.1847408743029004,
+          "loss_w": 0.0031847408743029006,
+          "iterations": 4703,
+          "residual": 9.869169269612175e-11,
           "converged": true,
           "via_currents": [
+            {
+              "y": 77,
+              "x": 287,
+              "x_mm": 28.65,
+              "y_mm": 7.6,
+              "drill_mm": 0.3,
+              "kind": "routing_via",
+              "uuid": "049fab98-bc3d-59c9-9796-320ac145c504",
+              "current_a": 0.03246494701153117
+            },
             {
               "y": 141,
               "x": 557,
@@ -41,17 +62,17 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "093827ae-2e39-4e3c-9900-ce4de69ca032",
-              "current_a": 0.00021220522003257783
+              "current_a": 0.0013080020900362826
             },
             {
-              "y": 77,
-              "x": 399,
-              "x_mm": 39.8,
-              "y_mm": 7.6,
+              "y": 61,
+              "x": 113,
+              "x_mm": 11.2,
+              "y_mm": 6.0,
               "drill_mm": 0.3,
               "kind": "routing_via",
-              "uuid": "0c5bb2de-28c8-494d-8594-4e71994263d6",
-              "current_a": 0.008917246775616486
+              "uuid": "0ad74d64-ffd0-4be5-b906-42f61596ccfa",
+              "current_a": 0.07032271099642896
             },
             {
               "y": 111,
@@ -61,7 +82,7 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "117d5c53-6905-4842-b9ae-dae6d821f07f",
-              "current_a": 0.0034458407726681664
+              "current_a": 0.007623129561527306
             },
             {
               "y": 37,
@@ -71,7 +92,7 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "1bb3c8a2-6665-4fed-aa8a-d5a2aba12203",
-              "current_a": 0.005917046891599339
+              "current_a": 0.017895068447884705
             },
             {
               "y": 134,
@@ -81,37 +102,17 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "1ff100f5-540a-444b-9f85-9a992558e2a8",
-              "current_a": 0.010458897958240978
+              "current_a": 0.09920913864732113
             },
             {
-              "y": 71,
-              "x": 349,
-              "x_mm": 34.8,
-              "y_mm": 7.0,
+              "y": 7,
+              "x": 305,
+              "x_mm": 30.45,
+              "y_mm": 0.65,
               "drill_mm": 0.3,
               "kind": "routing_via",
-              "uuid": "20a23956-a183-465f-abf5-a4bb4525f983",
-              "current_a": 0.01679472747039153
-            },
-            {
-              "y": 131,
-              "x": 337,
-              "x_mm": 33.6,
-              "y_mm": 13.0,
-              "drill_mm": 0.3,
-              "kind": "routing_via",
-              "uuid": "2b72002e-517a-4293-803a-b1dc7c08c2c8",
-              "current_a": 0.19428653359247092
-            },
-            {
-              "y": 106,
-              "x": 357,
-              "x_mm": 35.65,
-              "y_mm": 10.5,
-              "drill_mm": 0.3,
-              "kind": "routing_via",
-              "uuid": "2f828c97-c804-441f-9602-786bea25c8ab",
-              "current_a": 0.030250850858367873
+              "uuid": "264d2ea2-fd24-4029-ab47-5c503bbf170f",
+              "current_a": 0.008827151608976689
             },
             {
               "y": 87,
@@ -121,7 +122,7 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "30bf326b-43d9-4d53-a2d0-208d9dbe600b",
-              "current_a": 0.008231869957811415
+              "current_a": 0.0047389098299105235
             },
             {
               "y": 111,
@@ -131,7 +132,17 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "3210a332-cb3b-4ab7-a097-f7b07745eff0",
-              "current_a": 0.000669590964003646
+              "current_a": 0.0046154392037345395
+            },
+            {
+              "y": 8,
+              "x": 103,
+              "x_mm": 10.22,
+              "y_mm": 0.7,
+              "drill_mm": 0.3,
+              "kind": "routing_via",
+              "uuid": "3bdc1b1e-6afc-5935-a7e7-4c555486b26b",
+              "current_a": 0.1689049994360829
             },
             {
               "y": 87,
@@ -141,7 +152,17 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "3f3bc1fc-f0a6-4fc4-9741-82a61b2598e0",
-              "current_a": 0.04148551246961485
+              "current_a": 0.060448678204129636
+            },
+            {
+              "y": 6,
+              "x": 278,
+              "x_mm": 27.7,
+              "y_mm": 0.55,
+              "drill_mm": 0.3,
+              "kind": "routing_via",
+              "uuid": "40a72f4e-d770-5d99-8749-e58a362ec76b",
+              "current_a": 0.00826039848322637
             },
             {
               "y": 87,
@@ -151,7 +172,27 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "42a91034-dc7d-4cb9-a369-c0464aaac5c9",
-              "current_a": 0.058634617613128145
+              "current_a": 0.08182853403175336
+            },
+            {
+              "y": 87,
+              "x": 485,
+              "x_mm": 48.45,
+              "y_mm": 8.65,
+              "drill_mm": 0.3,
+              "kind": "routing_via",
+              "uuid": "44265818-cf37-456f-9bc2-7ed1e13ff423",
+              "current_a": 0.0066047429616917334
+            },
+            {
+              "y": 158,
+              "x": 352,
+              "x_mm": 35.1,
+              "y_mm": 15.7,
+              "drill_mm": 0.3,
+              "kind": "routing_via",
+              "uuid": "45366f64-6084-4dac-88eb-5bbecaba7009",
+              "current_a": 0.3186726217495092
             },
             {
               "y": 174,
@@ -161,7 +202,7 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "46a25433-52c8-4b1e-85c1-0003e8cf3cf4",
-              "current_a": 0.0004997676375358635
+              "current_a": 0.0009287809603869333
             },
             {
               "y": 41,
@@ -171,17 +212,27 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "4c047e32-d42f-4dd4-a80b-ec4ff64b290e",
-              "current_a": 0.01350313494157751
+              "current_a": 0.03308379570384966
             },
             {
-              "y": 89,
-              "x": 417,
-              "x_mm": 41.6,
-              "y_mm": 8.85,
+              "y": 158,
+              "x": 359,
+              "x_mm": 35.8,
+              "y_mm": 15.7,
               "drill_mm": 0.3,
               "kind": "routing_via",
-              "uuid": "5506ee98-1abd-4552-9be4-172b432fbb28",
-              "current_a": 0.006043194996956881
+              "uuid": "4c671f40-b923-4702-ba93-972f5be68446",
+              "current_a": 0.34667398597330057
+            },
+            {
+              "y": 142,
+              "x": 426,
+              "x_mm": 42.55,
+              "y_mm": 14.15,
+              "drill_mm": 0.3,
+              "kind": "routing_via",
+              "uuid": "523a03f0-a147-4312-beff-22d9f966e30a",
+              "current_a": 0.002985064548368875
             },
             {
               "y": 103,
@@ -191,7 +242,7 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "5be02564-9d6a-4786-87de-6665d9a2dd40",
-              "current_a": 0.00021338388509634603
+              "current_a": 0.0015052544348960388
             },
             {
               "y": 78,
@@ -201,7 +252,37 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "5ea8029f-b795-4cfd-abff-80d6b12470cb",
-              "current_a": 0.0178471999135959
+              "current_a": 0.03286165255012564
+            },
+            {
+              "y": 111,
+              "x": 451,
+              "x_mm": 45.0,
+              "y_mm": 11.0,
+              "drill_mm": 0.3,
+              "kind": "routing_via",
+              "uuid": "647273f4-af27-4dc7-8a2e-cb3c523df8b1",
+              "current_a": 0.010886415988699936
+            },
+            {
+              "y": 131,
+              "x": 286,
+              "x_mm": 28.55,
+              "y_mm": 13.0,
+              "drill_mm": 0.3,
+              "kind": "routing_via",
+              "uuid": "670ff262-1792-58c0-8fdd-0954dfbf0fac",
+              "current_a": 0.03459166415061775
+            },
+            {
+              "y": 62,
+              "x": 363,
+              "x_mm": 36.2,
+              "y_mm": 6.1,
+              "drill_mm": 0.3,
+              "kind": "routing_via",
+              "uuid": "6b4ad07c-50b7-4cf3-914b-eaf4b0e82a39",
+              "current_a": 0.071993956909119
             },
             {
               "y": 12,
@@ -211,7 +292,7 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "6c99d7fe-0838-4f9c-a7ca-4ea30ea60784",
-              "current_a": 0.03427923908705099
+              "current_a": 0.022668553760633346
             },
             {
               "y": 96,
@@ -221,17 +302,7 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "6d6e0090-0000-4000-8000-000000000003",
-              "current_a": 0.0002795029277499109
-            },
-            {
-              "y": 180,
-              "x": 436,
-              "x_mm": 43.5,
-              "y_mm": 17.9,
-              "drill_mm": 0.3,
-              "kind": "routing_via",
-              "uuid": "6fa75130-e4f4-45d5-b056-5cfe1c37384d",
-              "current_a": 0.002053927427821276
+              "current_a": 0.0020831039977566436
             },
             {
               "y": 139,
@@ -241,7 +312,17 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "70951e17-b43f-4d59-bbe6-b69587783113",
-              "current_a": 0.0010479942465486738
+              "current_a": 0.0038156331029670265
+            },
+            {
+              "y": 152,
+              "x": 258,
+              "x_mm": 25.78,
+              "y_mm": 15.16,
+              "drill_mm": 0.3,
+              "kind": "routing_via",
+              "uuid": "724872db-2125-56c2-a559-8a8e305608aa",
+              "current_a": 0.02194814848671728
             },
             {
               "y": 33,
@@ -251,27 +332,7 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "8135a219-7e13-42d7-a524-2335ca799d79",
-              "current_a": 0.01163340205521868
-            },
-            {
-              "y": 19,
-              "x": 513,
-              "x_mm": 51.2,
-              "y_mm": 1.8,
-              "drill_mm": 0.3,
-              "kind": "routing_via",
-              "uuid": "820589dd-da5c-4b4c-b65f-850694a71ff1",
-              "current_a": 0.00013519951955198245
-            },
-            {
-              "y": 81,
-              "x": 266,
-              "x_mm": 26.5684,
-              "y_mm": 8.097899,
-              "drill_mm": 0.3,
-              "kind": "routing_via",
-              "uuid": "83706966-9ef0-4f56-9f62-81194b89568a",
-              "current_a": 0.05058956204721113
+              "current_a": 0.025579393628830167
             },
             {
               "y": 54,
@@ -281,7 +342,7 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "89ff34ee-28fb-4d9b-a3a1-78487ab2281d",
-              "current_a": 0.027865080369629442
+              "current_a": 0.02920712830472456
             },
             {
               "y": 101,
@@ -291,7 +352,7 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "8b91d9f2-b113-4d15-9273-a4d6c72b9d91",
-              "current_a": 0.01514887403555097
+              "current_a": 0.002826257997042465
             },
             {
               "y": 50,
@@ -301,7 +362,7 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "8c5ec96d-6004-4d6b-8f06-edfc0f8efdb3",
-              "current_a": 0.0014052385392855622
+              "current_a": 0.009519268371053399
             },
             {
               "y": 43,
@@ -311,7 +372,7 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "91307e10-b176-42e4-93f4-8595d42637d6",
-              "current_a": 0.001571502963356639
+              "current_a": 0.009185158669604065
             },
             {
               "y": 137,
@@ -321,7 +382,7 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "95dc31de-7f8d-4c7c-926e-5bb8d4f2f72d",
-              "current_a": 0.15199944232353185
+              "current_a": 0.016019468325308046
             },
             {
               "y": 134,
@@ -331,7 +392,7 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "9a46064d-7820-4123-88eb-fc8b3ed366b9",
-              "current_a": 0.004749821130398055
+              "current_a": 0.012176685791387601
             },
             {
               "y": 22,
@@ -341,17 +402,7 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "9eebc311-0330-4ddb-b552-ccf69bc21ac1",
-              "current_a": 0.0037923597668873973
-            },
-            {
-              "y": 36,
-              "x": 453,
-              "x_mm": 45.2,
-              "y_mm": 3.5,
-              "drill_mm": 0.3,
-              "kind": "routing_via",
-              "uuid": "a0f94472-3c63-483f-931d-4121431f3c81",
-              "current_a": 0.0025140723425084743
+              "current_a": 0.0189252451755425
             },
             {
               "y": 120,
@@ -361,7 +412,7 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "a24dc001-ff0b-5c96-981c-15a4dd609625",
-              "current_a": 0.25500637767650414
+              "current_a": 0.04719602983714303
             },
             {
               "y": 101,
@@ -371,7 +422,7 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "a32974b1-d559-4d83-9630-9c571d3fc0be",
-              "current_a": 0.018400207268112274
+              "current_a": 0.02974931659589353
             },
             {
               "y": 59,
@@ -381,17 +432,7 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "a65a3f7e-3a2d-4628-9501-85ae823d459f",
-              "current_a": 0.00012755112541661234
-            },
-            {
-              "y": 121,
-              "x": 151,
-              "x_mm": 15.0,
-              "y_mm": 12.0,
-              "drill_mm": 0.3,
-              "kind": "routing_via",
-              "uuid": "a7641425-79bc-44b5-93db-7b8b8d4b7373",
-              "current_a": 0.18513469608922828
+              "current_a": 0.0011858858338818976
             },
             {
               "y": 141,
@@ -401,7 +442,7 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "ad048399-f4a9-4bb8-a229-f6461439a622",
-              "current_a": 8.138816611780593e-05
+              "current_a": 0.0004144832454401311
             },
             {
               "y": 25,
@@ -411,7 +452,7 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "b01cf3c0-b178-4a11-99ce-27f0543d8a7d",
-              "current_a": 0.033862389460053904
+              "current_a": 0.021688214101240888
             },
             {
               "y": 94,
@@ -421,47 +462,7 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "b330edd5-eec6-407b-955a-f09f516efaf2",
-              "current_a": 0.015634492215715643
-            },
-            {
-              "y": 112,
-              "x": 357,
-              "x_mm": 35.65,
-              "y_mm": 11.1,
-              "drill_mm": 0.3,
-              "kind": "routing_via",
-              "uuid": "b9e613d6-88de-4b47-b4fe-79d27ce83e2c",
-              "current_a": 0.037561600607827865
-            },
-            {
-              "y": 29,
-              "x": 453,
-              "x_mm": 45.2,
-              "y_mm": 2.8,
-              "drill_mm": 0.3,
-              "kind": "routing_via",
-              "uuid": "bc612c59-36d3-441a-9f2f-a8ecebf88433",
-              "current_a": 0.0036174473025609804
-            },
-            {
-              "y": 168,
-              "x": 179,
-              "x_mm": 17.8,
-              "y_mm": 16.75,
-              "drill_mm": 0.3,
-              "kind": "routing_via",
-              "uuid": "bc706112-a473-47be-9a92-86f66a8a0e9b",
-              "current_a": 0.025305132250737588
-            },
-            {
-              "y": 54,
-              "x": 339,
-              "x_mm": 33.8,
-              "y_mm": 5.35,
-              "drill_mm": 0.3,
-              "kind": "routing_via",
-              "uuid": "bd3a7f9d-22e0-4a97-8e2b-7cd23a5f3e5d",
-              "current_a": 0.006969785905975985
+              "current_a": 0.02868632849992193
             },
             {
               "y": 43,
@@ -471,7 +472,7 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "c0a7a6d0-af46-5747-a4d8-2bacd47b1429",
-              "current_a": 0.014857625019365061
+              "current_a": 0.02942688984456645
             },
             {
               "y": 95,
@@ -481,7 +482,7 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "c0a7a6d1-94ef-52ac-ac5d-851d678d3770",
-              "current_a": 0.020854706102782544
+              "current_a": 0.03882632092941707
             },
             {
               "y": 7,
@@ -491,7 +492,7 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "c55940e4-aa71-42fb-b441-5acd813474f8",
-              "current_a": 0.02118815496632268
+              "current_a": 0.01758980547711309
             },
             {
               "y": 49,
@@ -501,7 +502,17 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "c64dc4ea-df63-412e-833c-f366a8d4797c",
-              "current_a": 0.0003599168107425473
+              "current_a": 0.003212130103404732
+            },
+            {
+              "y": 147,
+              "x": 258,
+              "x_mm": 25.78,
+              "y_mm": 14.6,
+              "drill_mm": 0.3,
+              "kind": "routing_via",
+              "uuid": "c762aae5-c8bc-5731-9e3a-0cafc113cd09",
+              "current_a": 0.02427704662511392
             },
             {
               "y": 143,
@@ -511,27 +522,7 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "c8ea6f51-e908-4c6f-8f32-72057cef7fd0",
-              "current_a": 0.09196842750646655
-            },
-            {
-              "y": 151,
-              "x": 113,
-              "x_mm": 11.2,
-              "y_mm": 15.0,
-              "drill_mm": 0.3,
-              "kind": "routing_via",
-              "uuid": "c94c7ba3-208a-4e28-81db-8da23241a864",
-              "current_a": 0.0967303383216347
-            },
-            {
-              "y": 44,
-              "x": 464,
-              "x_mm": 46.35,
-              "y_mm": 4.35,
-              "drill_mm": 0.3,
-              "kind": "routing_via",
-              "uuid": "cb0ed542-9788-49f5-bbcc-25fa04959db6",
-              "current_a": 0.0006412341293411879
+              "current_a": 0.016019465716751388
             },
             {
               "y": 115,
@@ -541,17 +532,7 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "ce466c50-c566-46dc-999f-cad983690c1a",
-              "current_a": 0.025746751647222198
-            },
-            {
-              "y": 145,
-              "x": 295,
-              "x_mm": 29.4,
-              "y_mm": 14.4,
-              "drill_mm": 0.3,
-              "kind": "routing_via",
-              "uuid": "d5a3052f-ee9e-4ce1-9a97-5c25c5f26706",
-              "current_a": 0.16027072490666303
+              "current_a": 0.005932747633769065
             },
             {
               "y": 115,
@@ -561,17 +542,17 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "d5ae9433-0829-4983-9cb0-3148fa3952de",
-              "current_a": 0.029225945848936334
+              "current_a": 0.026646356851155586
             },
             {
-              "y": 39,
-              "x": 315,
-              "x_mm": 31.4,
-              "y_mm": 3.8,
+              "y": 110,
+              "x": 180,
+              "x_mm": 17.95,
+              "y_mm": 10.9,
               "drill_mm": 0.3,
               "kind": "routing_via",
-              "uuid": "d7aa4ec5-c53e-4372-9f60-6d71178e2520",
-              "current_a": 0.016818313205318285
+              "uuid": "d8e3563f-29a2-5b07-a94b-f923706eb247",
+              "current_a": 0.0439426764545578
             },
             {
               "y": 134,
@@ -581,7 +562,17 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "d99c6327-ca91-4e92-99fb-76a097ebc4d8",
-              "current_a": 0.0026432942747042425
+              "current_a": 0.0018290376576435693
+            },
+            {
+              "y": 158,
+              "x": 345,
+              "x_mm": 34.4,
+              "y_mm": 15.7,
+              "drill_mm": 0.3,
+              "kind": "routing_via",
+              "uuid": "dcd48a87-c2e7-4136-aee8-587bbd13c572",
+              "current_a": 0.33465339192725796
             },
             {
               "y": 78,
@@ -591,17 +582,7 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "e3adb231-c769-440b-a8ef-5fd116204474",
-              "current_a": 0.04005426598558249
-            },
-            {
-              "y": 7,
-              "x": 101,
-              "x_mm": 10.0,
-              "y_mm": 0.65,
-              "drill_mm": 0.3,
-              "kind": "routing_via",
-              "uuid": "e7967f87-49db-4492-afcf-10cc0c130ed1",
-              "current_a": 0.05651730032959991
+              "current_a": 0.17978834164108995
             },
             {
               "y": 63,
@@ -611,17 +592,17 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "e960dc62-37c2-42d3-8d9c-e98e7ccc7b98",
-              "current_a": 0.04951316464701104
+              "current_a": 0.08945426615380171
             },
             {
-              "y": 143,
-              "x": 283,
-              "x_mm": 28.2,
-              "y_mm": 14.2,
+              "y": 7,
+              "x": 341,
+              "x_mm": 34.05,
+              "y_mm": 0.65,
               "drill_mm": 0.3,
               "kind": "routing_via",
-              "uuid": "ec058c57-21d7-47cd-91fb-7bdffe5722c8",
-              "current_a": 0.0795197682594182
+              "uuid": "ebce1513-a6f2-41e3-9c00-5f4817ae7e7d",
+              "current_a": 0.009728184311526174
             },
             {
               "y": 115,
@@ -631,27 +612,37 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "ed17c65d-0c1e-4649-b3b5-28a5fbb57634",
-              "current_a": 0.043985856526120325
+              "current_a": 0.03620941519881367
             },
             {
-              "y": 53,
-              "x": 85,
-              "x_mm": 8.4,
-              "y_mm": 5.2,
+              "y": 40,
+              "x": 387,
+              "x_mm": 38.675,
+              "y_mm": 3.9,
               "drill_mm": 0.3,
               "kind": "routing_via",
-              "uuid": "ee757e76-1e01-4169-86c2-cd67d45cd71a",
-              "current_a": 0.06187163543650566
+              "uuid": "f048452a-a769-4428-a8fe-de0fea16535c",
+              "current_a": 0.021728784177123244
             },
             {
-              "y": 66,
-              "x": 289,
-              "x_mm": 28.85,
-              "y_mm": 6.5,
+              "y": 34,
+              "x": 91,
+              "x_mm": 9.0,
+              "y_mm": 3.3,
               "drill_mm": 0.3,
               "kind": "routing_via",
-              "uuid": "ef212194-8464-43d8-b2e0-7e2616dc314f",
-              "current_a": 0.014887597464219395
+              "uuid": "f9abcdc2-529a-5762-94ab-af3ec0f28a04",
+              "current_a": 0.030788273507899533
+            },
+            {
+              "y": 177,
+              "x": 307,
+              "x_mm": 30.6,
+              "y_mm": 17.6,
+              "drill_mm": 0.3,
+              "kind": "routing_via",
+              "uuid": "faf413d2-c1e0-4654-8680-3fcbf58dbdfa",
+              "current_a": 1.2118550434846882e-09
             },
             {
               "y": 101,
@@ -661,7 +652,7 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "fbee9c8a-b8fa-49d7-9187-dc049688c393",
-              "current_a": 0.03600696145668319
+              "current_a": 0.035333039889626494
             },
             {
               "y": 11,
@@ -671,7 +662,17 @@
               "drill_mm": 0.3,
               "kind": "routing_via",
               "uuid": "fc6ce6aa-879d-4966-812f-9086b6c0fac2",
-              "current_a": 0.022651084337310345
+              "current_a": 0.014251020096567516
+            },
+            {
+              "y": 8,
+              "x": 79,
+              "x_mm": 7.85,
+              "y_mm": 0.7,
+              "drill_mm": 0.3,
+              "kind": "routing_via",
+              "uuid": "fcbaeae6-c535-5041-8292-7d4421eb15ef",
+              "current_a": 0.06877382888370066
             },
             {
               "y": 134,
@@ -703,7 +704,7 @@
               "reference": "J1",
               "pad": "SH",
               "uuid": "d9ab4b5a-edb2-4fa3-9ee1-0bedea33a261",
-              "current_a": 0.08163334953764953
+              "current_a": 0.05489040907053105
             },
             {
               "y": 10,
@@ -719,7 +720,7 @@
               "reference": "J1",
               "pad": "SH",
               "uuid": "08d3f6f9-bddc-49df-b487-0c4f3cac7626",
-              "current_a": 0.06556872507118336
+              "current_a": 0.03462089182720381
             },
             {
               "y": 96,
@@ -735,7 +736,7 @@
               "reference": "J1",
               "pad": "SH",
               "uuid": "71e78ba6-3a70-4b75-b4d1-49423875e451",
-              "current_a": 0.1001644347601764
+              "current_a": 0.07041448697681586
             },
             {
               "y": 96,
@@ -751,7 +752,7 @@
               "reference": "J1",
               "pad": "SH",
               "uuid": "63e9a425-131e-456a-8685-cc3be9af6ea8",
-              "current_a": 0.10468416945215014
+              "current_a": 0.018783126414606294
             },
             {
               "y": 43,
@@ -767,7 +768,7 @@
               "reference": "J3",
               "pad": "4",
               "uuid": "9324fe22-13fe-4dc7-a587-aa31ff1a9416",
-              "current_a": 0.00012204197326536563
+              "current_a": 0.005505773666387807
             }
           ]
         }
@@ -777,9 +778,9 @@
   "totals": [
     {
       "copper_um": 35,
-      "resistance_mohm": 1.8083536889384548,
-      "drop_mv": 1.8083536889384548,
-      "loss_w": 0.0018083536889384549
+      "resistance_mohm": 3.1847408743029004,
+      "drop_mv": 3.1847408743029004,
+      "loss_w": 0.0031847408743029006
     }
   ],
   "successful": true

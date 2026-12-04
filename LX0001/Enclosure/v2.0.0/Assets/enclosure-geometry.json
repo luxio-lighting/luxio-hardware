@@ -1,7 +1,7 @@
 {
-  "status": "Current green 2P input / single 4P output PCB reference and manufacturer-envelope datums. Validation is recorded in Export/Case/Validation/mechanical-review.json.",
+  "status": "Current top-only PCB reference with unchanged green 2P input / single 4P output, button, mounting holes and board outline. Validation is recorded in Export/Case/Validation/mechanical-review.json.",
   "pcb_source": "PCB/v2.0.0/Source/LX0001.kicad_pcb",
-  "pcb_sha256": "26b05afe5ec5695c66389738ab4022d3ab48ddea1d42c7f241ce62a8586f429f",
+  "pcb_sha256": "902edc254fd2eec6ab2d8afab5c6f06836f287adcf2b13005b6e9f6db82a5fc4",
   "units": "mm",
   "datum": "Top-left PCB corner in top view; X right, Y down. Z=0 nominal PCB top.",
   "pcb_size_mm": [
@@ -118,5 +118,44 @@
   "output_terminal_refs": [
     "J3"
   ],
-  "mechanical_source_sha256": "3a80b0785b4856f213341f100adc2713f704d291b743068c2366b64e79543d98"
+  "mechanical_source_sha256": "3a80b0785b4856f213341f100adc2713f704d291b743068c2366b64e79543d98",
+  "reference_update": {
+    "updated_utc": "2026-12-04T12:24:42.729643+00:00",
+    "previous_pcb_sha256": "26b05afe5ec5695c66389738ab4022d3ab48ddea1d42c7f241ce62a8586f429f",
+    "verified_unchanged_footprint_poses_mm_deg": {
+      "J1": [
+        2.5,
+        5.25,
+        -90
+      ],
+      "J2": [
+        3.5,
+        15.25,
+        -90
+      ],
+      "J3": [
+        56.5,
+        10,
+        90
+      ],
+      "SW1": [
+        30,
+        10,
+        180
+      ],
+      "H1": [
+        9.5,
+        8,
+        0
+      ],
+      "H2": [
+        42,
+        3,
+        0
+      ]
+    },
+    "mechanical_datums_changed": false,
+    "case_parameters_changed": false,
+    "scope": "PCB reference refresh for top-only assembly; manufacturer connector envelopes and approved enclosure interfaces are unchanged."
+  }
 }

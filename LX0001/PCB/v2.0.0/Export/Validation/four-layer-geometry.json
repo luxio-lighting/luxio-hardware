@@ -1,5 +1,5 @@
 {
-  "board_sha256": "26b05afe5ec5695c66389738ab4022d3ab48ddea1d42c7f241ce62a8586f429f",
+  "board_sha256": "902edc254fd2eec6ab2d8afab5c6f06836f287adcf2b13005b6e9f6db82a5fc4",
   "copper_layers": 4,
   "stackup": "JLC04161H-7628",
   "rf_trace_width_mm": 0.306,
@@ -10,8 +10,37 @@
   ],
   "rf_centerline_L2_ground_samples": 70,
   "missing_reference_samples": [],
+  "rf_reference_envelope": {
+    "reference_layer": "In1.Cu GND",
+    "normal_half_width_mm": 0.5,
+    "along_step_max_mm": 0.02,
+    "normal_step_mm": 0.02,
+    "excluded_y_below_mm": 3.1,
+    "nets": {
+      "RF_50": {
+        "samples": 15869,
+        "missing_samples": [],
+        "minimum_horizontal_left_ground": {
+          "distance_mm": 0.52,
+          "center_mm": [
+            15.1,
+            6.4
+          ],
+          "left_trace_edge_x_mm": 14.947,
+          "first_gap_x_mm": 14.417
+        },
+        "left_ground_at_least_mm": 0.52
+      },
+      "RF_CHIP": {
+        "samples": 6834,
+        "missing_samples": [],
+        "minimum_horizontal_left_ground": null,
+        "left_ground_at_least_mm": 1.0
+      }
+    }
+  },
   "antenna_and_screw_keepouts_all_layers": true,
-  "tented_vias_both_sides": 168,
+  "tented_vias_both_sides": 160,
   "minimum_drill_mm": 0.3,
   "minimum_via_annulus_mm": 0.075,
   "scope": "Saved CAD geometry; uniform-line impedance calculation is not antenna/USB/RF measurement",

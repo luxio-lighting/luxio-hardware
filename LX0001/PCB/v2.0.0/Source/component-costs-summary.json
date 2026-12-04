@@ -121,13 +121,13 @@
       "ref": "C10",
       "lcsc": "C45783",
       "value": "22uF 25V",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "C100",
       "lcsc": "C19702",
       "value": "10uF 10V",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "C101",
@@ -181,19 +181,19 @@
       "ref": "C109",
       "lcsc": "C52923",
       "value": "1uF 25V",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "C11",
       "lcsc": "C45783",
       "value": "22uF 25V",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "C111",
       "lcsc": "C52923",
       "value": "1uF 25V",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "C112",
@@ -235,7 +235,7 @@
       "ref": "C14",
       "lcsc": "C14663",
       "value": "100nF 50V",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "C17",
@@ -247,7 +247,7 @@
       "ref": "C18",
       "lcsc": "C1588",
       "value": "1nF 50V",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "C5",
@@ -259,37 +259,37 @@
       "ref": "C6",
       "lcsc": "C15849",
       "value": "1uF 50V",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "C7",
       "lcsc": "C307331",
       "value": "100nF 50V",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "C8",
       "lcsc": "C13585",
       "value": "10uF 50V",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "C9",
       "lcsc": "C14663",
       "value": "100nF 50V",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "D1",
       "lcsc": "C81598",
       "value": "1N4148W",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "D2",
       "lcsc": "C2480",
       "value": "SS14",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "D3",
@@ -301,7 +301,7 @@
       "ref": "D4",
       "lcsc": "C2135",
       "value": "BAT54C",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "F1",
@@ -331,7 +331,7 @@
       "ref": "L1",
       "lcsc": "C38117",
       "value": "10uH 1.5A Isat1.95A",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "L100",
@@ -355,7 +355,7 @@
       "ref": "L2",
       "lcsc": "C57269",
       "value": "4.7uH 2A Isat2.9A",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "Q1",
@@ -373,7 +373,7 @@
       "ref": "Q3",
       "lcsc": "C840100",
       "value": "CSD18543Q3A",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "R1",
@@ -385,7 +385,7 @@
       "ref": "R10",
       "lcsc": "C25803",
       "value": "100k",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "R100",
@@ -403,7 +403,7 @@
       "ref": "R103",
       "lcsc": "C25744",
       "value": "10k",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "R12",
@@ -415,79 +415,79 @@
       "ref": "R13",
       "lcsc": "C25803",
       "value": "100k",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "R14",
       "lcsc": "C14890",
       "value": "73.2k",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "R15",
       "lcsc": "C25804",
       "value": "10k",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "R16",
       "lcsc": "C22775",
       "value": "100",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "R17",
       "lcsc": "C25803",
       "value": "100k",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "R18",
       "lcsc": "C25803",
       "value": "100k",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "R2",
       "lcsc": "C23186",
       "value": "5.1k",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "R22",
       "lcsc": "C25803",
       "value": "100k",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "R23",
       "lcsc": "C31850",
       "value": "22k",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "R24",
       "lcsc": "C25804",
       "value": "10k",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "R27",
       "lcsc": "C22775",
       "value": "100",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "R28",
       "lcsc": "C25803",
       "value": "100k",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "R29",
       "lcsc": "C25803",
       "value": "100k",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "R3",
@@ -499,7 +499,7 @@
       "ref": "R30",
       "lcsc": "C25804",
       "value": "10k",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "R4",
@@ -523,49 +523,49 @@
       "ref": "U2",
       "lcsc": "C7519",
       "value": "USBLC6-2SC6",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "U3",
       "lcsc": "C2941042",
       "value": "LM74700QDBVRQ1",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "U4",
       "lcsc": "C122837",
       "value": "TPS22965DSGR",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "U5",
       "lcsc": "C2941042",
       "value": "LM74700QDBVRQ1",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "U6",
       "lcsc": "C32347484",
       "value": "LMR51410YFDBVR",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "U7",
       "lcsc": "C84817",
       "value": "MT3608",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "U8",
       "lcsc": "C7484",
       "value": "SN74AHCT1G125DBVR",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "U9",
       "lcsc": "C7484",
       "value": "SN74AHCT1G125DBVR",
-      "side": "Bottom"
+      "side": "Top"
     },
     {
       "ref": "Y1",
@@ -622,9 +622,9 @@
     "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C98043"
   ],
   "source_parts_hashes_sha256": {
-    "core_parts.json": "ced87ea84747fdff0d177d697e2c1990f3774c5c1ca49f6262e8df0c95ae43a6",
-    "io_parts.json": "1fdca7799afb19590e6f6daec3f9061004de183c920ca0ebfc2577274f23cf6a",
-    "power_parts.json": "b45666af1feb45b997b4e94d2d77a9f3c2d8153e90eae9d800b065b9a6df8d16"
+    "core_parts.json": "e64ff765805a0a94b448e6bc980bf7f19aae6be92893f32b360f5ba716d5feb1",
+    "io_parts.json": "a7d2b6cdcfe7eb18e1f40c7dbcddb63814243b2089f848f7bf0dd0b88858af38",
+    "power_parts.json": "b212a7f4c6e02b788b4c444a51c099da400e7bde882c97ab4accf3c65df5dd65"
   },
   "snapshot_asset": "../Assets/components/jlcpcb-component-cost-snapshot.json",
   "largest_component_costs_per_board": [
@@ -700,5 +700,17 @@
       "refs": "F1",
       "cost_per_board_usd": 0.0846
     }
-  ]
+  ],
+  "assembly_metadata_update": {
+    "updated_utc": "2026-12-04T11:29:38.901101+00:00",
+    "reason": "All 77 fitted components now have Top assembly metadata. Only side fields changed in the three source part files; component identities, quantities, values, electrical fields and stored prices are unchanged.",
+    "previous_source_parts_hashes_sha256": {
+      "core_parts.json": "ced87ea84747fdff0d177d697e2c1990f3774c5c1ca49f6262e8df0c95ae43a6",
+      "io_parts.json": "1fdca7799afb19590e6f6daec3f9061004de183c920ca0ebfc2577274f23cf6a",
+      "power_parts.json": "b45666af1feb45b997b4e94d2d77a9f3c2d8153e90eae9d800b065b9a6df8d16"
+    },
+    "price_snapshot_refreshed": false,
+    "original_price_retrieved_utc": "2026-12-04T00:21:36.829785+00:00",
+    "scope": "Metadata/hash binding only; no new price or stock fetch, assembly quotation, inventory reservation or cost reduction is claimed."
+  }
 }

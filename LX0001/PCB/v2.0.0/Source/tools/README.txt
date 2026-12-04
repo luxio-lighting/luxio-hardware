@@ -5,25 +5,47 @@ replace it by rerunning a placement recipe. Paths below are relative to
 LX0001/PCB/v2.0.0; script defaults resolve paths from the script location.
 
 RELEASE WORKFLOW
-1. generate.py without --board rebuilds the schematic, parts and connections.
+1. Sync placement.json with the final native footprint positions, rotations
+   and sides before generating. Its fourth value overrides the side recorded
+   in core_parts.json, io_parts.json and power_parts.json. All 77 fitted parts
+   must remain Top; bare test pads may remain Bottom.
+   generate.py without --board rebuilds the schematic, parts and connections.
    It does not route or save the PCB. sync_board_metadata.py updates native
    footprint metadata after intentional schematic/BOM changes; check its diff.
 2. export_manufacturing.py runs ERC, all enabled DRC severities, schematic/PCB
    parity, verify_design.py and verify_stackup.py. It exports Gerbers, drills,
    BOM, CPL, schematic PDF and assembly drawings only after those checks pass.
-3. review_current_paths.py --include-usb extracts and solves the full-stack
+3. Run the USB geometry check with KiCad Python:
+   python Source/tools/verify_usb_layout.py --board Source/LX0001.kicad_pcb --output Export/Validation/usb-layout.json
+   It verifies physical connector orientation, both plug paths, MCU continuity,
+   signal-via geometry, <=1.0mm pair skew and filled In2 ground under the B.Cu
+   pair centerlines and copper edges. Its report binds the board and checker
+   hashes; package_release.py rejects stale or failing evidence. This does
+   not establish measured impedance or USB compliance.
+4. review_current_paths.py --include-usb extracts and solves the full-stack
    wired and USB copper models. Run the separate TVS model below as well.
    KiCad Python extracts copper; NumPy/SciPy Python solves the resistor mesh.
    current_stack_solve.py uses saved layer thickness and via barrel lengths.
    validate_stack_solver.py checks analytical resistor cases/disconnection.
-4. export_mechanical.py exports populated STEP/GLB/STL and checks model
+5. export_mechanical.py exports populated STEP/GLB/STL and checks model
    coverage, scale and handedness. It refreshes the v2 enclosure reference
    assets. render_board.py produces five views, including true orthographic
    isometric views. The underside is a 180-degree rotation about the long axis.
    Run both tools with the CadQuery environment.
-5. Review the schematic PDF, placement drawings and renders. Refresh the
+6. Review the schematic PDF, placement drawings and renders. Refresh the
    order settings and cost evidence. package_release.py packages checked
    exports only; source/export hashes must match the current PCB.
+
+The 2026-12-04 component-price snapshot is retained for the top-only relayout:
+part identities, quantities, values and prices did not change. The cost
+summaries record the side-only metadata/hash update separately; it is not a
+new stock check or assembly quote. If later changes affect sourcing or
+quantity, refresh the actual cost data rather than only its hash bindings.
+
+The earlier two-sided terminal-revision report is preserved unchanged under
+Assets/review-history/two-sided-four-position-output. Its routing and DRC
+claims apply only to its recorded PCB hash. Source/all-top-revision.json
+tracks the new relayout and must be completed from final routed-board checks.
 
 A board save invalidates the earlier evidence. Rerun dependent checks and
 exports after routing, placement, footprint, silkscreen or appearance changes.

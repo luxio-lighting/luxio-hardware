@@ -1,11 +1,18 @@
 {
   "approved": true,
-  "pcb_sha256": "26b05afe5ec5695c66389738ab4022d3ab48ddea1d42c7f241ce62a8586f429f",
+  "pcb_sha256": "902edc254fd2eec6ab2d8afab5c6f06836f287adcf2b13005b6e9f6db82a5fc4",
   "recorded_at_utc": "2026-12-04T00:23:31.327982+00:00",
   "scope": "PCB layout approved with one four-position output screw terminal instead of two two-position outputs; user selected compact green terminal. Input uses matching green two-position terminal with unchanged geometry.",
   "user_messages": [
     "Let\u2019s use a 4x screw terminal instead of 2x2. Otherwise good",
     "Green"
   ],
-  "approval_type": "Conditional layout approval, fulfilled by the requested compact green 4P revision; not physical production qualification."
+  "approval_type": "Conditional layout approval, fulfilled by the requested compact green 4P revision; not physical production qualification.",
+  "reference_update": {
+    "updated_utc": "2026-12-04T12:24:42.730124+00:00",
+    "previous_pcb_sha256": "26b05afe5ec5695c66389738ab4022d3ab48ddea1d42c7f241ce62a8586f429f",
+    "scope": "Existing enclosure/interface approval carried forward after verifying unchanged board outline, connectors, button and mounting-hole poses for the authorized top-only relayout. No new user approval of the final rendered layout is asserted. Final geometry checks remain separate evidence.",
+    "unchanged_interfaces_verified": true,
+    "user_approval_repeated": false
+  }
 }

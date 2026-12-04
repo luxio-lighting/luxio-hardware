@@ -112,7 +112,7 @@
       6.8,
       0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "dnp": false,
     "mpn": "CL10A106KP8NNNC",
     "source_url": "https://www.lcsc.com/product-detail/C19702.html",
@@ -382,7 +382,7 @@
       13.2,
       0.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "dnp": false,
     "mpn": "CL05A105KA5NQNC",
     "source_url": "https://www.lcsc.com/product-detail/C52923.html",
@@ -442,7 +442,7 @@
       4.8,
       90.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "dnp": false,
     "mpn": "CL05A105KA5NQNC",
     "source_url": "https://www.lcsc.com/product-detail/C52923.html",
@@ -502,7 +502,7 @@
       3.4,
       0.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "dnp": false,
     "mpn": "0402WGF1002TCE",
     "source_url": "https://www.lcsc.com/product-detail/C25744.html",
@@ -867,7 +867,7 @@
       14.1,
       0.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "usb",
     "uuid": "26bf392b-5569-56ce-a8a4-fe73d1a95cef",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/21931364-2536-5524-9470-7bcaa1932f5d"
@@ -943,7 +943,7 @@
       12.85,
       0.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "usb",
     "uuid": "8efc7fd7-ec32-5cdc-9f31-9874dbd06385",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/21931364-2536-5524-9470-7bcaa1932f5d"
@@ -967,7 +967,7 @@
       6.2,
       90
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "usb",
     "uuid": "ce4dac11-f12a-5599-aca7-7d1959e8c434",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/21931364-2536-5524-9470-7bcaa1932f5d"
@@ -995,7 +995,7 @@
       6.5,
       0.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "regulators",
     "uuid": "78f9fbd8-1887-51f3-9922-2d3ba34f1d63",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/e56069c7-d353-52a8-98ba-46e7df5ba552"
@@ -1019,7 +1019,7 @@
       3.25,
       180.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "regulators",
     "uuid": "83f852f7-b28e-5f04-bf7a-f5444355a76e",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/e56069c7-d353-52a8-98ba-46e7df5ba552"
@@ -1043,7 +1043,7 @@
       9.2,
       0.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "regulators",
     "uuid": "6f37ce7f-a873-5f38-82de-580bc5faaa10",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/e56069c7-d353-52a8-98ba-46e7df5ba552"
@@ -1067,7 +1067,7 @@
       10.0,
       0.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "regulators",
     "uuid": "c00bb918-f184-5c1a-8cfe-2e7b78ab4567",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/e56069c7-d353-52a8-98ba-46e7df5ba552"
@@ -1091,7 +1091,7 @@
       9.5,
       90.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "regulators",
     "uuid": "8e65b812-3caa-56bd-a354-8c911270479b",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/e56069c7-d353-52a8-98ba-46e7df5ba552"
@@ -1115,7 +1115,7 @@
       13.1,
       -90.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "regulators",
     "uuid": "7b6b2c78-b92f-5b94-a7d5-ee86ee42b876",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/e56069c7-d353-52a8-98ba-46e7df5ba552"
@@ -1142,7 +1142,7 @@
       15.5,
       180.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "regulators",
     "uuid": "ce806bf0-1f23-55ef-9d80-355a9c88c38f",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/e56069c7-d353-52a8-98ba-46e7df5ba552"
@@ -1166,7 +1166,7 @@
       12.0,
       180.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "regulators",
     "uuid": "bb68d43d-8a1a-5c86-98f8-a4cedf988d55",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/e56069c7-d353-52a8-98ba-46e7df5ba552"
@@ -1190,7 +1190,7 @@
       16.0,
       180.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "regulators",
     "uuid": "c6b6f515-2e60-5c83-99e4-590f755770f7",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/e56069c7-d353-52a8-98ba-46e7df5ba552"
@@ -1262,7 +1262,7 @@
       18.7,
       0.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "regulators",
     "uuid": "1a13e3ea-ff77-53d6-bee3-43878a525b0e",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/e56069c7-d353-52a8-98ba-46e7df5ba552"
@@ -1286,7 +1286,7 @@
       18.7,
       0.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "regulators",
     "uuid": "a572d22b-b717-532d-b052-24540382f35d",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/e56069c7-d353-52a8-98ba-46e7df5ba552"
@@ -1310,7 +1310,7 @@
       5.6,
       90.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "regulators",
     "uuid": "d93f1b59-6858-5d9d-8145-d53f375b0a9d",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/e56069c7-d353-52a8-98ba-46e7df5ba552"
@@ -1334,7 +1334,7 @@
       9.0,
       -90.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "regulators",
     "uuid": "4adf25b3-76f6-578e-b7f4-88758767cf5e",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/e56069c7-d353-52a8-98ba-46e7df5ba552"
@@ -1358,7 +1358,7 @@
       11.5,
       0.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "regulators",
     "uuid": "096f8882-31b6-5940-bd34-22036b2ab100",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/e56069c7-d353-52a8-98ba-46e7df5ba552"
@@ -1409,7 +1409,7 @@
       4.0,
       180.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "outputs",
     "uuid": "565dd91e-7286-5a21-bc7c-fcbb0341e350",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/4b7d1566-4a97-528a-a39d-6b0dda183da7"
@@ -1433,7 +1433,7 @@
       8.33,
       0.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "outputs",
     "uuid": "244d61f6-1054-53f5-aa4c-aff7f216671e",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/4b7d1566-4a97-528a-a39d-6b0dda183da7"
@@ -1457,7 +1457,7 @@
       3.25,
       90.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "outputs",
     "uuid": "91df6280-b598-59d9-a57c-c7a543ab95da",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/4b7d1566-4a97-528a-a39d-6b0dda183da7"
@@ -1481,7 +1481,7 @@
       1.04,
       0.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "outputs",
     "uuid": "7ac38526-2d41-5b1b-9f7e-98b3dc9870ad",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/4b7d1566-4a97-528a-a39d-6b0dda183da7"
@@ -1505,7 +1505,7 @@
       4.0,
       90.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "outputs",
     "uuid": "3f5c7748-f6c5-5810-9a78-3707af538cfa",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/4b7d1566-4a97-528a-a39d-6b0dda183da7"
@@ -1556,7 +1556,7 @@
       8.0,
       180.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "outputs",
     "uuid": "f3640743-529b-516c-8622-73c18ed89edf",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/4b7d1566-4a97-528a-a39d-6b0dda183da7"
@@ -1580,7 +1580,7 @@
       6.65,
       0.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "outputs",
     "uuid": "a0c50994-3285-58c3-8ad6-6edabffeb403",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/4b7d1566-4a97-528a-a39d-6b0dda183da7"
@@ -1604,7 +1604,7 @@
       18.1,
       90.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "outputs",
     "uuid": "ebeb3dc7-e759-5bd9-9312-fef43624e779",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/4b7d1566-4a97-528a-a39d-6b0dda183da7"
@@ -1628,7 +1628,7 @@
       1.5,
       0.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "outputs",
     "uuid": "f394bf8e-23e7-5641-8cbc-f72aa976835e",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/4b7d1566-4a97-528a-a39d-6b0dda183da7"
@@ -1729,7 +1729,7 @@
       14.18,
       0.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "button",
     "uuid": "0b518cf5-9a10-55ec-a0f2-e4a2f0e2f57b",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/48ddfd47-6a11-5da7-9975-cf52d074211d"
@@ -1753,7 +1753,7 @@
       14.79,
       90.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "button",
     "uuid": "49cc0757-d0ad-5606-9fa2-9b10bfac82a9",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/48ddfd47-6a11-5da7-9975-cf52d074211d"
@@ -2062,7 +2062,7 @@
       17.0,
       180.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "power",
     "uuid": "59964357-264f-5c98-bdc5-893317655ef9",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/586f023a-1b2c-554f-8394-9a9c182a2763"
@@ -2117,7 +2117,7 @@
       6.5,
       0.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "power",
     "uuid": "a96c6fcc-5cf2-57ba-a365-8ab92073b146",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/586f023a-1b2c-554f-8394-9a9c182a2763"
@@ -2141,7 +2141,7 @@
       11.0,
       0.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "power",
     "uuid": "1aa127f7-89d0-54f2-b6c4-7e2b0fb94d3b",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/586f023a-1b2c-554f-8394-9a9c182a2763"
@@ -2190,7 +2190,7 @@
       17.87,
       0.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "power",
     "uuid": "9a828c13-07a4-5583-b444-494476bc1965",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/586f023a-1b2c-554f-8394-9a9c182a2763"
@@ -2238,7 +2238,7 @@
       13.75,
       90.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "power",
     "uuid": "69b84dd1-9a9d-5c14-98e1-f415f0063240",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/586f023a-1b2c-554f-8394-9a9c182a2763"
@@ -2266,7 +2266,7 @@
       17.0,
       0.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "power",
     "uuid": "7d2bfcfb-9dcd-52fe-be6d-305d4df666e5",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/586f023a-1b2c-554f-8394-9a9c182a2763"
@@ -2293,7 +2293,7 @@
       17.0,
       0.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "power",
     "uuid": "f32d0475-9b5d-5b03-9fe0-7e371bbb13e0",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/586f023a-1b2c-554f-8394-9a9c182a2763"
@@ -2317,7 +2317,7 @@
       19.36,
       180.0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "power",
     "uuid": "aa53744f-c81b-51af-8535-3e8f52e52820",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/586f023a-1b2c-554f-8394-9a9c182a2763"
@@ -2341,7 +2341,7 @@
       4,
       0
     ],
-    "side": "Bottom",
+    "side": "Top",
     "group": "power",
     "uuid": "2a0d9996-afea-52ed-adee-65b316daa310",
     "sheet_path": "/8e51aaf7-064d-59a2-8d8e-42f2d20cc698/586f023a-1b2c-554f-8394-9a9c182a2763"

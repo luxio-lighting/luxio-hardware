@@ -1,8 +1,13 @@
 LX0001 v2.0.0 — automatic hardware power review
 
 Design review only; assembled electrical and thermal qualification remains open.
+All fitted power components now assemble on F.Cu. See the regenerated
+current_path_review.txt and board-bound model results for copper estimates.
+Earlier two-sided routing estimates apply only to their recorded board hash.
 Wired design target: 5 A strip load, 5–24V regulated input. USB design ceiling:
-3 A total at 5V, bounded by connector/cable/adapter ratings, not an onboard clamp.
+3A total at 5V INCLUDING controller consumption, bounded by connector/cable/
+adapter ratings, not an onboard clamp. Available LED current is the remaining
+budget after controller load; 3A LEDs plus controller load exceeds this ceiling.
 
 Paths
 DC_IN -> F1 -> DC_FUSED -> Q1/U3 ideal diode -> VSYS -> output VCC terminal.
@@ -23,7 +28,7 @@ U4 TPS22965DSGR (C122837) pin audit against TI SLVSBJ0F:
 6 CT = USB_SLEW; 7/8 VOUT = USB_SWITCHED; exposed pad9 = GND.
 C18 = 1 nF / 50V, from CT to ground. At 5V, approximate 10–90% rise time
 is (0.38*1000 + 34) us/V * 5V = 2.07 ms. This controls startup slew, not
-steady load current. C6 is placed beside U4 and provides input bypass. VIN/VBIAS range covers 5.25V USB.
+steady load current. Keep C6 beside U4 for local input bypass. VIN/VBIAS range covers 5.25V USB.
 TPS22965 output discharge is isolated from VSYS by Q3's reverse-blocking path.
 No Type-C controller or ESP32 current sensing is fitted; R1/R2 retain passive Rd.
 The external adapter must provide overload/short-circuit protection for USB power.
@@ -46,6 +51,31 @@ At 5A, Q1 loss is up to 0.248W at 25C using 9.9mOhm; F1 typical cold loss is 0.1
 At 3A, TPS22965 typical 16mOhm loss is 0.144W, plus Q3,
 copper and connector losses. Use current_path_review.txt for extracted copper.
 These estimates do not establish temperature limits in the intended enclosure.
+
+Top-only copper layout
+The wired input uses parallel 2.4mm B.Cu/In2.Cu traces from J2 to a four-via
+transfer bank, then a short 1.0mm F.Cu feed into F1. The fused feed joins Q1's
+source pads with local parallel branches. Q1's drain transfers through a via
+bank to a 0.7mm B.Cu/In2.Cu neck and the broad bottom VSYS bus. The output bus
+includes a mostly 2.0mm B.Cu track and a solid VSYS pour. Around the U5 ground
+via at (30.6,17.6), two local 0.6mm track branches and the surrounding VSYS
+pour carry current around its antipad, included in the final filled-board model.
+Ground return uses connected
+filled ground copper and via/connector barrels; it is not a single 2.0mm spine.
+USB_5V uses both connector VBUS groups, short pad escapes and an In1.Cu feed,
+mostly 0.8mm wide with a 0.50mm neck beside the switch/RF reference region.
+U4's local input bank feeds VIN1/2; VBIAS4 is a separate low-current branch.
+USB_SWITCHED uses a 0.8mm B.Cu section, widening to 1.2mm toward Q3, with short
+pad transitions and via banks. Exact native copper and filled zones govern;
+width summaries alone do not establish current or temperature capability.
+
+The USB copper model checks 3A through the LED load loop. This is a path-stress
+estimate, not permission for 3A LED load plus controller draw. Its load sink
+at U4 includes VIN1/2 only, not VBIAS4; its J1 ground terminals are the actual
+A1/A12/B1/B12 contacts, not shield tabs. All shield copper/plated holes remain
+passive conductors in the model. Contact resistance and current redistribution
+inside the connector are excluded. The final model is extracted from
+the frozen, filled top-only PCB and bound to that board's SHA256.
 
 Sources
 https://www.ti.com/lit/ds/symlink/tps22965.pdf (saved Assets/power/tps22965.pdf)

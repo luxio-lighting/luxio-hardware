@@ -51,21 +51,23 @@ hardware wired-supply priority retain the LX0001 v1.0.0 circuit topology.
 The wired supply powers VSYS when present; otherwise USB supplies 5V.
 Hardware cannot identify strip voltage. Output voltage follows the source.
 A suitably rated 5V adapter supplies USB power without negotiation or an
-onboard USB current limiter. The LED buffers remain enabled in hardware.
+onboard USB current limiter. USB input is limited by the connector/adapter/cable
+ratings, with a 3A ceiling for controller plus strip together. The LED buffers
+remain enabled in hardware.
 
-LOCAL PLACEMENT CHANGES
-The saved native PCB and placement.json are authoritative; dimensions below
-use KiCad top-view X-right/Y-down coordinates in millimetres.
-U1 remains (22.2,10.0), top. The button and mounting-hole positions are unchanged.
-C100: (20.5,6.8), bottom; C106: (25.11,3.2), top.
-L101: (20.55,4.8), top. TP11 UART_TX: (22.9,9.3), bottom;
-TP12 UART_RX: (21.5,9.3), bottom.
-These local moves accommodate the larger ground pad and outward UART/strap
-fanouts. The clock stays on top, without vias, over inner-layer ground.
+TOP-ONLY PLACEMENT
+All 77 fitted components assemble on F.Cu, including local bypass parts,
+power converters, USB protection and both data buffers. The final routed
+coordinates are recorded in the native PCB and placement.json. Native DRC,
+schematic parity, independent drill/paste and RF/USB geometry checks pass.
+Bottom test pads, vias and through-hole lands/drills remain allowed. No
+B.Paste objects may remain. Keep short power-bypass loops and continuous
+reference ground beneath the clock and RF circuits when moving components.
+The button and mounting-hole positions are fixed mechanical constraints.
 J2 is a green DORABO 2P screw terminal, C395878; J3 is one green 4P screw
 terminal, C395880. Drawings and model audits are in Assets/connectors.
-Both stand 8.60mm above the PCB. The v2 enclosure is 63.45 x 26.30 x 15.40mm.
-Through-hole terminals require THT insertion/soldering during assembly.
+Both stand 8.60mm above the PCB and require THT insertion/soldering on top.
+Enclosure clearance must be checked against the new populated PCB export.
 
 40MHZ CLOCK
 HD7B040000M01 C655034: 40MHz, 12pF load, initial tolerance ±10ppm, stability
@@ -79,7 +81,8 @@ reduce RF harmonic coupling; qualify changes with RF/clock measurements.
 Keep solid ground below the crystal circuit, with short ground returns.
 
 RF MATCH / ANTENNA / FOUR-LAYER STACKUP
-The RF circuit, antenna position and matching values retain v1.0.0 geometry.
+The RF circuit values and antenna position are retained. Recheck reference
+ground, matching-component placement and RF routing after the top-only moves.
 U1 LNA_IN pin1 -> C114 shunt 1.5pF -> L102 series 2.7nH -> C115 shunt 1.5pF
 -> RF_50 feed -> ANT1. These matching values are initial values, not measured
 values for this board. Ground connections have adjacent ground vias.
@@ -110,12 +113,19 @@ dielectric 0.2104mm / Er 4.4, and 0.2mm gap.
 Evidence: Assets/core/four-layer-stackup-and-rf.json.
 Matching pads and antenna-pattern transitions are not claimed to have the
 same impedance as the calculated uniform feed line.
-L2 x14..20,y3..8.5 remains protected GND; some other L2 areas contain signal
-bridges. Evaluate antenna matching with the final enclosure and cables.
+L2 x14.5..20,y3..8.5 is the protected RF ground area in the top-only layout.
+The USB_ENABLE control route lies to its left. Other L2 areas include local
+signal/power bridges. verify_stackup.py checks saved filled In1.Cu ground
+throughout a +/-0.50mm normal envelope around RF_50 and RF_CHIP, sampled at
+no more than 0.02mm steps. The deliberate antenna escape at y<3.1mm is excluded.
+At least 0.52mm of ground must remain left of the RF copper edge; a guard
+rectangle alone is not evidence that the actual reference remains continuous.
+Evaluate antenna matching with the final enclosure and cables.
 
 VERIFICATION AND LIMITS
 The generated schematic, parts.json and native PCB are checked together.
-Release gates cover ERC, all enabled DRC severities, schematic/PCB parity,
+Release gates require all 77 fitted components on F.Cu and zero B.Paste
+objects, then cover ERC, all enabled DRC severities, schematic/PCB parity,
 open nets, minimum 0.30mm via drill, independent drill-to-paste geometry,
 antenna clearance and sampled RF reference-plane continuity.
 The nine thermal vias are checked independently against the paste windows.

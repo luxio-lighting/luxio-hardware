@@ -3,6 +3,8 @@
 The geometric check tests physical drill shapes against F.Paste/B.Paste
 apertures irrespective of net. It therefore catches same-net via-in-pad and
 paste-only exposed-pad windows. No via-in-paste exceptions are permitted.
+All 77 fitted components must be mounted on F.Cu, with no B.Paste objects.
+Bottom test pads and through-hole copper/drills are allowed.
 """
 import argparse
 from pathlib import Path
@@ -28,8 +30,26 @@ b = p.LoadBoard(str(args.board))
 geometry_errors = []
 apertures = []
 keep = []
+parts = json.loads((src / 'parts.json').read_text())
+fitted = {part['ref']: part for part in parts if part.get('lcsc') and not part.get('dnp')}
+footprints_by_ref = {footprint.GetReference(): footprint for footprint in b.GetFootprints()}
+fitted_off_top = []
+missing_fitted = []
+if len(fitted) != 77:
+    geometry_errors.append({'type': 'unexpected_fitted_component_count', 'expected': 77, 'observed': len(fitted)})
+for ref in sorted(fitted):
+    footprint = footprints_by_ref.get(ref)
+    if footprint is None:
+        missing_fitted.append(ref)
+        geometry_errors.append({'type': 'missing_fitted_footprint', 'reference': ref})
+    elif footprint.GetLayer() != p.F_Cu:
+        fitted_off_top.append(ref)
+        geometry_errors.append({'type': 'fitted_component_not_on_top', 'reference': ref, 'layer': p.LayerName(footprint.GetLayer())})
+bottom_paste_objects = []
 for footprint in b.GetFootprints():
     for pad in footprint.Pads():
+        if pad.IsOnLayer(p.B_Paste):
+            bottom_paste_objects.append({'type': 'pad', 'reference': footprint.GetReference(), 'pad': pad.GetNumber(), 'uuid': pad.m_Uuid.AsString()})
         for layer in [p.F_Paste, p.B_Paste]:
             if not pad.IsOnLayer(layer):
                 continue
@@ -64,6 +84,8 @@ for footprint in b.GetFootprints():
             keep.append(shape)
             apertures.append({'shape': shape, 'uuid': pad.m_Uuid.AsString(), 'reference': footprint.GetReference(), 'number': pad.GetNumber(), 'net': pad.GetNetname(), 'layer': layer, 'attribute': int(pad.GetAttribute()), 'margin_mm': [p.ToMM(margin.x), p.ToMM(margin.y)]})
     for drawing in footprint.GraphicalItems():
+        if drawing.GetLayer() == p.B_Paste:
+            bottom_paste_objects.append({'type': 'footprint_graphic', 'reference': footprint.GetReference(), 'uuid': drawing.m_Uuid.AsString()})
         if drawing.GetLayer() in [p.F_Paste, p.B_Paste]:
             if not isinstance(drawing, p.PCB_SHAPE):
                 geometry_errors.append({'type': 'unsupported_paste_graphic', 'uuid': drawing.m_Uuid.AsString(), 'reference': footprint.GetReference()})
@@ -72,6 +94,8 @@ for footprint in b.GetFootprints():
             keep.append(shape)
             apertures.append({'shape': shape, 'uuid': drawing.m_Uuid.AsString(), 'reference': footprint.GetReference(), 'number': '', 'net': '', 'layer': drawing.GetLayer(), 'attribute': None, 'margin_mm': [0, 0]})
 for drawing in b.GetDrawings():
+    if drawing.GetLayer() == p.B_Paste:
+        bottom_paste_objects.append({'type': 'board_graphic', 'uuid': drawing.m_Uuid.AsString()})
     if drawing.GetLayer() in [p.F_Paste, p.B_Paste]:
         if not isinstance(drawing, p.PCB_SHAPE):
             geometry_errors.append({'type': 'unsupported_paste_graphic', 'uuid': drawing.m_Uuid.AsString(), 'reference': ''})
@@ -80,8 +104,20 @@ for drawing in b.GetDrawings():
         keep.append(shape)
         apertures.append({'shape': shape, 'uuid': drawing.m_Uuid.AsString(), 'reference': '', 'number': '', 'net': '', 'layer': drawing.GetLayer(), 'attribute': None, 'margin_mm': [0, 0]})
 for zone in b.Zones():
+    if zone.IsOnLayer(p.B_Paste):
+        bottom_paste_objects.append({'type': 'zone', 'uuid': zone.m_Uuid.AsString()})
     if zone.IsOnLayer(p.F_Paste) or zone.IsOnLayer(p.B_Paste):
         geometry_errors.append({'type': 'unsupported_paste_zone', 'uuid': zone.m_Uuid.AsString()})
+if bottom_paste_objects:
+    geometry_errors.append({'type': 'bottom_paste_prohibited', 'objects': bottom_paste_objects})
+assembly_policy = {
+    'required_component_layer': 'F.Cu', 'expected_fitted_count': 77,
+    'fitted_count': len(fitted), 'fitted_references': sorted(fitted),
+    'missing_fitted_references': missing_fitted, 'fitted_off_top': fitted_off_top,
+    'all_fitted_on_front_copper': len(fitted) == 77 and not missing_fitted and not fitted_off_top,
+    'bottom_paste_object_count': len(bottom_paste_objects),
+    'bottom_test_pads_and_through_holes_allowed': True,
+}
 holes = []
 for track in b.GetTracks():
     if isinstance(track, p.PCB_VIA):
@@ -134,10 +170,12 @@ if len(reviewed_pin_in_paste) != 4:
     geometry_errors.append({'type': 'unexpected_J1_pin_in_paste_geometry', 'expected': 4, 'observed': len(reviewed_pin_in_paste)})
 assert hashlib.sha256(args.board.read_bytes()).hexdigest() == hashlib.sha256(board_bytes).hexdigest(), 'PCB changed during verification; rerun on a stable snapshot'
 evidence = {'schema_version': 1, 'checked_at_utc': datetime.datetime.now(datetime.timezone.utc).isoformat(), 'board': str(args.board.resolve()), 'board_sha256': hashlib.sha256(board_bytes).hexdigest(), 'checker_sha256': hashlib.sha256(Path(__file__).read_bytes()).hexdigest(), 'kicad_version': p.GetBuildVersion(), 'method': 'Independent geometric intersection of each physical drill shape with each actual paste aperture, including pad rotation, inherited/local paste margins, paste-only aperture pads, both board faces and all net combinations. No CAD edits or DRC result reuse.', 'geometry_policy': 'Routing-via drills must clear paste by the configured minimum; a1nm numerical allowance accepts the nominal boundary. Other component holes are checked for overlap. Unsupported expanded custom/trapezoid/chamfered pads fail explicitly.', 'minimum_via_paste_clearance_mm': args.minimum_via_paste_clearance_mm, 'numerical_clearance_tolerance_mm': 0.000001, 'via_in_paste_allowlist': [], 'holes_checked': len(holes), 'vias_checked': sum(h['kind'] == 'via' for h in holes), 'paste_apertures_checked': len(apertures), 'pair_comparisons': comparisons, 'reviewed_component_pin_in_paste_features': reviewed_pin_in_paste, 'violations': geometry_errors, 'pass': not geometry_errors, 'primary_references': ['https://raw.githubusercontent.com/KiCad/kicad-source-mirror/10.0/pcbnew/plot_board_layers.cpp', 'https://docs.kicad.org/10.0/en/pcbnew/pcbnew.html#working-with-pads', 'https://jlcpcb.com/partdetail/C2927038']}
+evidence['assembly_policy'] = assembly_policy
 (out / 'manufacturing-geometry-check.json').write_text(json.dumps(evidence, indent=2) + '\n')
 lines = [('PASS' if not geometry_errors else 'FAIL') + ': independent drill / solder-paste geometry check.', f'Board: {args.board.resolve()}', f'SHA256: {evidence["board_sha256"]}', f'{len(holes)} drilled items ({evidence["vias_checked"]} vias), {len(apertures)} paste apertures, {comparisons} comparisons.', 'Via-in-paste allowlist: empty. Net equality does not suppress any intersection.', f'Minimum routing-via drill/paste clearance: {args.minimum_via_paste_clearance_mm:.3f} mm (1nm numerical allowance).', f'Reviewed connector pin-in-paste slots: {len(reviewed_pin_in_paste)}. These are J1 component stakes, not routing vias.', f'Violations: {len(geometry_errors)}.']
 for violation in geometry_errors:
     lines.append(json.dumps(violation, sort_keys=True))
+lines.append(f'Top-only assembly: {len(fitted)} fitted parts; {len(missing_fitted)} missing; {len(fitted_off_top)} off F.Cu; {len(bottom_paste_objects)} prohibited B.Paste objects. Bottom test pads and through holes are allowed.')
 (out / 'manufacturing-geometry-check.txt').write_text('\n'.join(lines) + '\n')
 print('\n'.join(lines))
 if not args.geometry_only:

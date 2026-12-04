@@ -1,6 +1,6 @@
 {
   "file": "LX0001-case-print-layout.3mf",
-  "sha256": "5eb7b5f299eef3551e161c5796ae90bcff3be6e06b66f25d3debe14c26cc5a36",
+  "sha256": "37a83c08300a1b113def0c402004a67b948b9d4a2f52b4b71ba2e919f9f0a2ea",
   "geometry_only": true,
   "units": "mm",
   "models": {
@@ -53,7 +53,7 @@
       "--debug",
       "3",
       "--datadir",
-      "/var/folders/ww/j7b6ssms7v5d4mx_xdcczfk00000gn/T/lx0001-3mf-import-haz64g9k/data",
+      "/var/folders/ww/j7b6ssms7v5d4mx_xdcczfk00000gn/T/lx0001-3mf-import-kfpsthwo/data",
       "--orient",
       "0",
       "--arrange",

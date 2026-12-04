@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-04T00:22:06.731590+00:00",
-  "pcb_sha256": "26b05afe5ec5695c66389738ab4022d3ab48ddea1d42c7f241ce62a8586f429f",
+  "checked_at_utc": "2026-12-04T12:23:38.066166+00:00",
+  "pcb_sha256": "902edc254fd2eec6ab2d8afab5c6f06836f287adcf2b13005b6e9f6db82a5fc4",
   "fitted_component_count": 77,
   "fitted_refs": [
     "ANT1",
@@ -89,7 +89,7 @@
     [
       -1.1750000000000012,
       -20.0,
-      -3.0850000000000004
+      -1.8988
     ],
     [
       60.0,
@@ -101,7 +101,7 @@
     [
       -1.1750000070780542,
       -19.999999552965164,
-      -3.085000026077034
+      -1.8988001080334187
     ],
     [
       60.00000010803342,
@@ -116,8 +116,8 @@
   ],
   "supplier_models": "See connector-models.json for terminal and USB model provenance; manufacturer drawings govern fit",
   "sha256": {
-    "LX0001-assembled.step": "82ba348578eb19b76dbf307192a7f2f75aae117ec0866214e57ac46e5aea48e9",
-    "LX0001-assembled-mm.stl": "961dd50b3f6734c430412b76536446ef0a65a456cd711da83ba4459274c652ed",
-    "LX0001-assembled.glb": "ee0ec2b70cb73b34284095fda8bb95e35e6863765b96172877958db996702d67"
+    "LX0001-assembled.step": "d05e2cf924877b2643386cc9ea0da5761a012669d50c25034cd69250893635c3",
+    "LX0001-assembled-mm.stl": "1042f911fa089415e8115010f2ba0be795909ac0268534bc734f0acb402537c7",
+    "LX0001-assembled.glb": "61b1a1d203eae7c8984765454b4d9d37373795d00582501fdd77412c702a3836"
   }
 }

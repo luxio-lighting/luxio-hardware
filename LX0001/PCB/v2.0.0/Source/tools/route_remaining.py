@@ -31,6 +31,8 @@ parser.add_argument("--max-states", type=int, default=300000)
 parser.add_argument("--signal-width", type=float, default=0.15)
 parser.add_argument("--logic-power-width", type=float, default=0.2, help="Width for reviewed logic-supply branches; does not alter wired or USB power nets")
 parser.add_argument("--usb-power-width", type=float, default=0.6, help="Width for USB_5V and USB_LIMITED; default 0.6 mm, smaller reviewed widths require a copper-loss assessment")
+parser.add_argument("--net-width", action="append", default=[], metavar="NET=MM", help="Explicit width for a reviewed net; mandatory for load-current nets")
+parser.add_argument("--routing-layers", nargs="+", choices=["F.Cu", "In1.Cu", "In2.Cu", "B.Cu"], help="Restrict new planar routing; In1.Cu requires an explicit reviewed choice and preserves reference-plane rule areas")
 parser.add_argument("--via-diameter", type=float, default=0.50)
 parser.add_argument("--via-drill", type=float, default=0.30)
 parser.add_argument("--skip-net", action="append", default=["GND"])
@@ -49,9 +51,20 @@ assert args.logic_power_width >= 0.127 and args.usb_power_width >= 0.127
 board = pcb.LoadBoard(str(args.board))
 board.BuildConnectivity()
 routing_layers = [pcb.F_Cu, pcb.In2_Cu, pcb.B_Cu] if board.GetCopperLayerCount() == 4 else [pcb.F_Cu, pcb.B_Cu]
+if args.routing_layers:
+    requested_layers = [{"F.Cu": pcb.F_Cu, "In1.Cu": pcb.In1_Cu, "In2.Cu": pcb.In2_Cu, "B.Cu": pcb.B_Cu}[name] for name in args.routing_layers]
+    assert len(set(requested_layers)) == len(requested_layers) and all(board.IsLayerEnabled(layer) for layer in requested_layers)
+    routing_layers = requested_layers
 nets = {n.GetNetname(): n for n in board.GetNetInfo().NetsByNetcode().values()}
+net_widths = {}
+for specification in args.net_width:
+    name, width_text = specification.rsplit("=", 1)
+    width_value = float(width_text)
+    assert name in nets and math.isfinite(width_value) and width_value >= .127, specification
+    net_widths[name] = width_value
 report = json.loads(args.drc.read_text())
 critical = {"RF_CHIP", "RF_50", "ANT_FEED", "ANT_TUNE", "XTAL_P", "XTAL_P_CRYSTAL", "XTAL_N", "BUCK_BST", "BUCK_SW", "BOOST_SW"}
+load_current = {"DC_IN", "DC_FUSED", "VSYS", "USB_5V", "USB_SWITCHED", "USB_LIMITED", "LED_VCC"}
 power = {"+3V3", "VDD_SPI", "VDD3P3_RF", "USB_5V", "USB_LIMITED", "+5V_DATA", "DC_FUSED", "VSYS", "LED_VCC"}
 usb = {"USB_DM", "USB_DP", "USB_DM_CONN", "USB_DP_CONN"}
 electrical_types = {"clearance", "shorting_items", "hole_to_hole", "hole_clearance", "edge_clearance", "track_width", "via_annulus", "via_diameter", "drill_out_of_range", "copper_edge_clearance", "track_crossing", "tracks_crossing", "items_not_allowed"}
@@ -105,6 +118,8 @@ for round_index in range(args.rounds):
             reason = "Net excluded by options"
         elif netname in critical and not args.include_critical:
             reason = "Critical RF/clock/switch-node net requires manual review"
+        elif netname in load_current and netname not in net_widths:
+            reason = "Load-current net requires an explicit reviewed --net-width"
         elif any(isinstance(obj, pcb.ZONE) for obj in [a_object, b_object]):
             reason = "Zone DRC origin does not identify the disconnected copper island"
         elif any(isinstance(obj, pcb.PCB_ARC) for obj in [a_object, b_object]):
@@ -135,6 +150,10 @@ for round_index in range(args.rounds):
             else:
                 coordinates.append([item["pos"]["x"], item["pos"]["y"]])
             layer_sets.append([i for i, layer in enumerate(routing_layers) if obj.IsOnLayer(layer)])
+        if not all(layer_sets):
+            log["deferred"].append({"net": netname, "items": list(pair_key[1:]), "reason": "Endpoint is outside the requested routing layers"})
+            deferred_pairs.add(pair_key)
+            continue
         # Project onto the actual segment instead of routing unnecessarily
         # to the track's start point printed in the DRC record.
         for _ in range(2):
@@ -169,6 +188,7 @@ for round_index in range(args.rounds):
                             for x, y in points:
                                 anchors[side][(layer_index, round(x * 20), round(y * 20))] = (layer_index, x, y)
         width = 2.0 if netname == "DC_IN" else args.usb_power_width if netname in {"USB_5V", "USB_LIMITED"} else args.logic_power_width if netname in {"+3V3", "VDD_SPI", "VDD3P3_RF", "+5V_DATA"} else 0.2 if netname in power or netname in usb else args.signal_width
+        width = net_widths.get(netname, width)
         bounds = board.GetBoardEdgesBoundingBox()
         margin = 0.3 + max(width / 2, args.via_diameter / 2)
         xmin, xmax = pcb.ToMM(bounds.GetLeft()) + margin, pcb.ToMM(bounds.GetRight()) - margin

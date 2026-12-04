@@ -1,0 +1,34 @@
+{
+  "board_sha256": "902edc254fd2eec6ab2d8afab5c6f06836f287adcf2b13005b6e9f6db82a5fc4",
+  "expected_board_sha256": "902edc254fd2eec6ab2d8afab5c6f06836f287adcf2b13005b6e9f6db82a5fc4",
+  "checked_pad_instances": 249,
+  "pin_net_mismatches": [],
+  "fitted_count": 77,
+  "fitted_parts_not_on_top": [],
+  "bottom_paste_pads": [],
+  "reserved_mcu_pad_nets": {
+    "28": "unconnected-(U1-SPICS1-Pad28)",
+    "30": "unconnected-(U1-SPIHD-Pad30)",
+    "31": "unconnected-(U1-SPIWP-Pad31)",
+    "32": "unconnected-(U1-SPICS0-Pad32)",
+    "33": "unconnected-(U1-SPICLK-Pad33)",
+    "34": "unconnected-(U1-SPIQ-Pad34)",
+    "35": "unconnected-(U1-SPID-Pad35)"
+  },
+  "connections_unchanged_vs_HEAD": true,
+  "connections_sha256": "1cf7907918943f0913100892f69bc2768db76094b7f8d99973a6eb092d279d94",
+  "review": [
+    "Native pad nets match the complete component manifest, including parallel power pads and connector contacts.",
+    "J2 wired supply feeds F1, Q1/U3 and VSYS; J3 pin1 is VSYS. USB_5V feeds U4, Q3/U5 and VSYS.",
+    "D1/R12/Q2 pull U4 ON low when wired input is present. R10 pulls ON toward USB_5V when wired power is absent. No MCU GPIO controls the power selector.",
+    "U3/U5 use independent anode-fed EN and cathode-sense/gate connections; Q1/Q3 source/drain orientation remains unchanged.",
+    "U8/U9 output enables remain grounded. The buffer power rail and two button-diode paths remain unchanged."
+  ],
+  "limitations": [
+    "Read-only CAD consistency and topology review; no physical voltage-priority, switching-transient, thermal or USB compliance measurement.",
+    "USB reference evidence covers B.Cu tracks against In2.Cu GND. Short F.Cu fanout is not claimed to have controlled impedance.",
+    "USB connector total input ceiling remains 3A including controller load; no onboard current clamp is implemented."
+  ],
+  "pass": true,
+  "reserved_mcu_copper_items": []
+}

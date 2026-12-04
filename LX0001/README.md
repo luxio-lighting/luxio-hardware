@@ -8,6 +8,10 @@ screw terminals. The assembled v1.0.0 revision remains available below.
 
 ## PCB
 
+All **77 fitted components assemble on top** of the same **60 × 20mm,
+four-layer board**. The connectors, button and mounting holes retain their
+positions.
+
 | | | |
 | --- | --- | --- |
 | [![Isometric top](PCB/v2.0.0/Export/preview-isometric-top.png)](PCB/v2.0.0/Export/preview-isometric-top.png) | [![Isometric underside](PCB/v2.0.0/Export/preview-isometric-bottom.png)](PCB/v2.0.0/Export/preview-isometric-bottom.png) | [![Input end](PCB/v2.0.0/Export/preview-centered-input-end.png)](PCB/v2.0.0/Export/preview-centered-input-end.png) |
@@ -26,13 +30,14 @@ screw terminals. The assembled v1.0.0 revision remains available below.
 | Wire connectors | Green DORABO screw terminals: 2P input C395878, single 4P output C395880 |
 | USB connector | DEALON USB-TYPE-C-018, JLCPCB C2927038 |
 | Mounting | Two 2.2mm holes for M2 screws or enclosure retention |
-| Fabrication | 0.30mm minimum via drill; SMD assembly on both sides, through-hole terminals on top |
+| Fabrication | 0.30mm minimum via drill; all 77 fitted components assembled on top |
 
 USB-C and the two-wire input sit side by side on top at the same end.
 The four-wire output sits at the opposite end. Viewed from above with input
 on the left, input order is **GND, VCC** and output order is
 **GND, GPIO16, GPIO17, VCC**, from top to bottom. GPIO17 can be a second data
-channel or a clock signal, depending on firmware and strip type.
+channel or a clock signal, depending on firmware and strip type. The underside
+retains test pads, vias and through-hole lands; all component assembly is on top.
 
 ### GPIO
 
@@ -80,13 +85,11 @@ those results do not qualify the new chip package, terminals or enclosure.
 The [first-article checks](PCB/v2.0.0/Source/first-article-validation.txt) cover
 memory, power, 5A thermal performance, USB and RF operation.
 
-[Download the JLCPCB package](PCB/v2.0.0/Export/LX0001-v2.0.0-JLCPCB.zip).
-Upload its Gerber ZIP, BOM and CPL together and use the included
-[order settings](PCB/v2.0.0/Export/JLCPCB-order-settings.txt). The saved design
-passes ERC, DRC, schematic/PCB parity and independent manufacturing geometry
-checks with zero open connections. Release checks bind the fabrication files
-and validation evidence to the same PCB. Copper-loss estimates are not thermal
-qualification.
+The [JLCPCB package](PCB/v2.0.0/Export/LX0001-v2.0.0-JLCPCB.zip) contains
+the checked top-only fabrication and assembly files. Upload its Gerber ZIP,
+BOM and CPL together and follow the
+[order settings](PCB/v2.0.0/Export/JLCPCB-order-settings.txt), selecting
+**Top Side** assembly. Copper-loss estimates do not establish temperature ratings.
 
 The BOM has **77 fitted components across 45 component codes**; L104 remains
 DNP. The 2026-12-04 component-only estimate is **$10.92 per board at 100 boards**.
@@ -100,7 +103,8 @@ Two printed PLA parts with a snap closure, screwless PCB retention and an
 integrated BOOT button. Outside dimensions: **63.45 × 26.30 × 15.40mm**.
 The rounded USB opening follows the connector mouth. Screwdriver access is
 from above, and wire entry remains at the ends. Designed for a 0.4mm nozzle
-without supports; verify first-print fit with the assembled v2 PCB.
+without supports; verify first-print fit with the assembled v2 PCB. The top-only
+PCB fits the same case geometry; its printable base and lid are unchanged.
 
 | Closed | Exploded | Inside / print orientation |
 | --- | --- | --- |

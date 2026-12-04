@@ -1,5 +1,9 @@
 LX0001 v2.0.0 — fabrication and assembly intent
 
+All 77 fitted components assemble on top. The saved PCB passes native DRC,
+schematic parity, drill/paste clearance and RF/USB geometry checks.
+First-article electrical and thermal qualification remains required.
+
 Board: 60.0 x 20.0 mm, four copper layers, FR-4, 1.6 mm nominal.
 JLC04161H-7628: 35 um outer copper, 15.2 um inner copper.
 L1 signals/power; L2 predominantly ground with local signal/power routing
@@ -8,9 +12,14 @@ Dielectrics: 0.2104mm 7628 / 1.065mm core / 0.2104mm 7628.
 Black solder mask on BOTH sides, white silkscreen and lead-free ENIG finish.
 ESP32-S3FH4R2 uses a 5.7mm exposed pad, 16 paste windows and nine 0.30mm
 thermal drills between the windows. It has 4MB flash and 2MB PSRAM in-package.
-No external flash is fitted. Components on BOTH sides. Supply
-a panel with tooling rails/fiducials suitable for JLCPCB standard two-side PCBA;
+No external flash is fitted. All 77 fitted components assemble on TOP only.
+Assembly side: Top only (all 77 fitted components).
+Select Top Side in JLCPCB PCBA. Supply a panel with tooling rails/fiducials
+suitable for JLCPCB Standard PCBA and top-side assembly;
 array/rail design belongs to the assembler and must preserve the RF keepout.
+No B.Paste objects are permitted. An empty B.Paste Gerber may be supplied.
+Bottom copper, test pads, vias and through-hole lands/drills are allowed;
+they do not require bottom component assembly or a bottom solder-paste stencil.
 Do not change copper thickness without rechecking QFN clearances and RF geometry.
 
 M2 mounting: two 2.2 mm NPTH at (9.5,8.0) and (42.0,3.0) mm measured from the
@@ -33,11 +42,13 @@ Viewed from the top with input left/output right, output order from top to
 bottom is GND, GPIO16 (5V logic), GPIO17 (5V logic), VCC. Input is GND then
 VCC from top to bottom. Output VCC follows the selected input voltage; it is
 not regulated to a strip's required voltage. Choose a matching external supply.
-Through-hole screw-terminal assembly is required after the SMD assembly steps.
+Through-hole screw-terminal assembly on TOP is required after top-side SMT.
 Include these operations in JLCPCB's quote; component prices exclude assembly.
 Use connector_notes.txt and the final manufacturer drawings for part dimensions.
 
 J1 USB-C is on top next to J2; DEALON USB-TYPE-C-018, C2927038, rated 3A/5V.
+The 3A ceiling is TOTAL USB input, including controller and LED-strip current.
+There is no onboard current clamp; use a suitably rated protected adapter/cable.
 Its four 0.65mm-deep metal shell stakes use plated slots in the 1.6mm PCB.
 Two 0.50mm plastic locating pegs use 0.60mm NPTH holes. All six holes clear
 other pads, paste and routed copper. Shell mask openings are on BOTH sides;
@@ -58,9 +69,19 @@ body centroid. Confirm the assembler maps every physical pin correctly.
 
 Minimum electrical clearance 0.127 mm. Ordinary signal width is 0.15 mm;
 reviewed short, low-current escapes may use 0.127 mm (including the short BUCK_FB_LOW neck).
-USB power includes short 0.30/0.40mm branches and internal-layer segments; see
-the full-stack copper estimate in Source/current_path_review.txt. Main wired
-input and ground spines are 2.0 mm, with a 1.8 mm approach to the fuse.
+The wired input uses parallel 2.4mm B.Cu/In2.Cu traces, a four-via transfer bank
+and a short 1.0mm F.Cu fuse approach. The VSYS drain-transfer neck is 0.7mm on
+both B.Cu and In2.Cu, joining a mostly 2.0mm bottom output track and a broad
+solid pour. Around U5 ground via (30.6,17.6), the track divides into two local
+0.6mm branches; the VSYS pour also conducts around the ground-via antipad.
+Ground returns use connected fills, vias and plated connector barrels.
+USB_5V includes short pad escapes and a mostly 0.8mm In1.Cu feed with a 0.50mm
+neck. USB_SWITCHED transfers through via banks to 0.8/1.2mm B.Cu traces.
+These widths describe the saved top-only routing, not a current rating.
+See the final board-bound full-stack estimate in Source/current_path_review.txt;
+regenerate it after routing/fill changes. Short narrow pad transitions and
+parallel paths are included in that model. Controller draw counts within the
+USB connector's 3A total ceiling.
 NPTH-to-copper minimum 0.20 mm. USB shell holes are plated slots.
 Minimum drill is 0.30mm. Signal vias use 0.45/0.30mm or 0.50/0.30mm (pad/drill);
 power and ground banks retain 0.60/0.30 mm where specified in the board.
@@ -80,7 +101,11 @@ ASC_RFECA3216060A1T_V09 page 3, saved as
 Assets/core/Walsin-RFECA3216060A1T-V09.pdf. L104 is an optional DNP antenna
 tuning position; do not populate its 0-ohm candidate without RF measurement.
 Maintain continuous L2 ground beneath the RF feed outside this window.
-L2 x14..20, y3..8.5 mm is protected against signal routing.
+L2 x14.5..20, y3..8.5mm is protected against signal routing. The USB_ENABLE
+route is to its left. Verify the actual saved filled ground within +/-0.50mm
+normal to RF_50/RF_CHIP at <=0.02mm sample steps, except y<3.1mm antenna escape;
+retain at least 0.52mm left of the RF copper edge. verify_stackup.py enforces
+these reference checks in addition to the antenna and mounting-hole keepouts.
 The grounded coplanar feed is 0.306 mm wide with 0.200 mm ground clearance;
 JLC calculator nominal 50 ohms on L1 referenced to L2 for this stackup.
 The unreferenced antenna-window exit and matching pads are transitions.
@@ -95,5 +120,5 @@ certification.
 JLCPCB BOM/CPL use selected supplier C-codes. Cost/stock evidence is a dated
 snapshot, not a reservation. The component-only estimate excludes PCB, ENIG,
 assembly, setup, feeder fees, attrition, tax and shipping. Obtain the live quote
-and review assembly rotations, substitutions and bottom-side mirroring before
-accepting a manufacturing order. This revision has not been built; first-article qualification remains open.
+and review top-side placement rotations and substitutions before accepting
+a manufacturing order. Every fitted-part CPL row must specify Top. This revision has not been built; first-article qualification remains open.

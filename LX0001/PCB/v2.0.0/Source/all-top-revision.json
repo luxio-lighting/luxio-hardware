@@ -1,0 +1,1004 @@
+{
+  "model": "LX0001",
+  "revision": "v2.0.0",
+  "status": "All-top relayout complete; CAD and fabrication checks pass; unbuilt first article, not production-qualified.",
+  "previous_board_sha256": "26b05afe5ec5695c66389738ab4022d3ab48ddea1d42c7f241ce62a8586f429f",
+  "final_board_sha256": "902edc254fd2eec6ab2d8afab5c6f06836f287adcf2b13005b6e9f6db82a5fc4",
+  "requested_change": "All fitted components on top; retain 60x20mm outline, four copper layers, connectors, button and mounting-hole positions.",
+  "fitted_parts": 77,
+  "fitted_part_side": "Top",
+  "parts_moved_from_bottom": 41,
+  "electrical_manifest_unchanged": true,
+  "ref_value_lcsc_pins_footprint_and_other_non_side_fields_unchanged": true,
+  "metadata_changes": {
+    "parts.json": [
+      "C100",
+      "C109",
+      "C111",
+      "R103",
+      "R2",
+      "U2",
+      "C6",
+      "U6",
+      "C8",
+      "C9",
+      "L1",
+      "C10",
+      "C11",
+      "U7",
+      "L2",
+      "D2",
+      "R14",
+      "R15",
+      "R22",
+      "R23",
+      "R24",
+      "U8",
+      "R16",
+      "R17",
+      "R18",
+      "C14",
+      "U9",
+      "R27",
+      "R28",
+      "R29",
+      "D4",
+      "R30",
+      "U3",
+      "U4",
+      "R10",
+      "D1",
+      "R13",
+      "U5",
+      "Q3",
+      "C7",
+      "C18"
+    ],
+    "core_parts.json": [
+      "C100",
+      "C109",
+      "C111",
+      "R103"
+    ],
+    "io_parts.json": [
+      "R2",
+      "U2",
+      "C6",
+      "U6",
+      "C8",
+      "C9",
+      "L1",
+      "C10",
+      "C11",
+      "U7",
+      "L2",
+      "D2",
+      "R14",
+      "R15",
+      "R22",
+      "R23",
+      "R24",
+      "U8",
+      "R16",
+      "R17",
+      "R18",
+      "C14",
+      "U9",
+      "R27",
+      "R28",
+      "R29",
+      "D4",
+      "R30"
+    ],
+    "power_parts.json": [
+      "U3",
+      "U4",
+      "R10",
+      "D1",
+      "R13",
+      "U5",
+      "Q3",
+      "C7",
+      "C18"
+    ]
+  },
+  "source_parts_hashes_sha256": {
+    "parts.json": "b04e2651269629a0b8cbf4d7b97ae74cbead1c056e4f3954d663f1db0e2c3e12",
+    "core_parts.json": "e64ff765805a0a94b448e6bc980bf7f19aae6be92893f32b360f5ba716d5feb1",
+    "io_parts.json": "a7d2b6cdcfe7eb18e1f40c7dbcddb63814243b2089f848f7bf0dd0b88858af38",
+    "power_parts.json": "b212a7f4c6e02b788b4c444a51c099da400e7bde882c97ab4accf3c65df5dd65"
+  },
+  "historical_terminal_report": "../Assets/review-history/two-sided-four-position-output/v2-terminal-revision.json",
+  "cost_metadata": {
+    "existing_price_snapshot_preserved": true,
+    "new_quote_claimed": false,
+    "component_cost_per_board_usd": 10.9209,
+    "board_quantity": 100
+  },
+  "final_validation": {
+    "status": "PASS: saved-CAD and export checks",
+    "hardware_qualified": false,
+    "native_drc_findings": 0,
+    "unconnected_items": 0,
+    "erc_findings": 0,
+    "schematic_parity_findings": 0,
+    "fitted_components_on_top": 77,
+    "bottom_paste_object_count": 0,
+    "board_mm": [
+      60,
+      20,
+      1.6
+    ],
+    "copper_layers": 4,
+    "minimum_via_drill_mm": 0.3,
+    "electrical_manifest_and_mechanical_anchors_unchanged": true,
+    "RF_crystal_track_geometry_unchanged": true,
+    "USB_continuity_and_reference_geometry_pass": true,
+    "model_coverage_count": 77,
+    "model_solid_count": 190,
+    "evidence_sha256": {
+      "Export/drc.json": "315ff51bbf2abaddd6321f5fcd054412523797f9a74c3aedcac714cbd947a831",
+      "Export/erc.json": "00b2252d4fd1490d5237a6cd69f60682b47bd0c6df366f9c69be58b693015d63",
+      "Export/verification.json": "3ee730444caf30b1e46636cdafe8bdfce6524035e9540d170e18bb78fd9ec273",
+      "Export/manufacturing-geometry-check.json": "4ab0a74d354c793e77546b4cff9754da663011a34b00882c239b25434bec5ddf",
+      "Export/Validation/four-layer-geometry.json": "8428c3462d8314734cb822268b452bed221eb905c11b398a9a7c2f22fbbd1e62",
+      "Export/Validation/usb-layout.json": "f73a9afc2e637a3e2fe9fc908b32748f55bca9318ae4b926b04b71430b7def92",
+      "Export/Validation/usb-power-top-only-review.json": "5e10feaf5a17eaadda6fdcb683322c11524df064416cf5bcb3cedadeff0b526c",
+      "Export/assembled-export-verification.json": "e463a3f37f2e0bbe0a3406042338c94ee0384be9e0f654560731138a526df01c",
+      "Export/render-verification.json": "a19b64022cb22432fdc9657c69ae22bb62d518059167d1086bb0486d42992aba",
+      "Export/current-path-model/current-copper-results.json": "50f6cbbfda73503cc42bb4c39a4b1d46c22f195b9724ed98ac90877666504464",
+      "Export/current-path-model/usb-copper-results.json": "9e55104741db609c6ffff1ed55a8753616506324a27d64d7b7d2b26b296c8251",
+      "Export/current-path-model/tvs-copper-results.json": "dc0e9751616ef7cb6b96c8ae8c736e33ba4535658312914c23e1e2017514a975",
+      "Assets/reviews/schematic-visual-review.json": "5688768f726608c135edee1ec014d171692bac25fd40674c5a1c3d442c20477b",
+      "Source/connector-models.json": "b5187873eae17cca91d90c5c2b13f6dadfa8a42f18f2dc8385ad161eb66e0b70"
+    },
+    "scope": "Native and independent CAD checks plus copper-resistance estimates; no physical electrical, thermal, USB or RF qualification claimed."
+  },
+  "footprint_pad_net_maps_unchanged": true,
+  "footprint_values_and_library_ids_unchanged": true,
+  "connector_button_hole_mcu_crystal_antenna_anchors_unchanged": true,
+  "rf_and_crystal_tracks_unchanged": true,
+  "placement_changes": [
+    {
+      "ref": "R18",
+      "before": [
+        50.81,
+        1.04,
+        0.0,
+        "Bottom"
+      ],
+      "after": [
+        49.5,
+        5.4,
+        0.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "C6",
+      "before": [
+        1.3,
+        6.2,
+        90.0,
+        "Bottom"
+      ],
+      "after": [
+        13.1,
+        11.4,
+        -90.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "C18",
+      "before": [
+        4.099999,
+        4.0,
+        0.0,
+        "Bottom"
+      ],
+      "after": [
+        14.1,
+        13.8,
+        0.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "C9",
+      "before": [
+        31.5,
+        9.2,
+        0.0,
+        "Bottom"
+      ],
+      "after": [
+        36.2,
+        8.9,
+        180.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "C10",
+      "before": [
+        39.8,
+        9.5,
+        90.0,
+        "Bottom"
+      ],
+      "after": [
+        29.5,
+        1.8,
+        0.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "U8",
+      "before": [
+        51.0,
+        4.0,
+        180.0,
+        "Bottom"
+      ],
+      "after": [
+        49.5,
+        2.7,
+        180.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "U4",
+      "before": [
+        4.5,
+        6.5,
+        0.0,
+        "Bottom"
+      ],
+      "after": [
+        13.3,
+        8.3,
+        90.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "Q2",
+      "before": [
+        9.2,
+        3.45,
+        0.0,
+        "Top"
+      ],
+      "after": [
+        13.35,
+        4.7,
+        0.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "C11",
+      "before": [
+        39.8,
+        13.1,
+        -90.0,
+        "Bottom"
+      ],
+      "after": [
+        33.1,
+        1.8,
+        0.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "R12",
+      "before": [
+        13.3,
+        4.099999,
+        0.0,
+        "Top"
+      ],
+      "after": [
+        9.3,
+        16.399999,
+        0.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "D4",
+      "before": [
+        30.64,
+        14.18,
+        0.0,
+        "Bottom"
+      ],
+      "after": [
+        30.8,
+        13.65,
+        0.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "Q1",
+      "before": [
+        22.0,
+        17.5,
+        0.0,
+        "Top"
+      ],
+      "after": [
+        22.0,
+        17.7,
+        0.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "R24",
+      "before": [
+        29.5,
+        11.5,
+        0.0,
+        "Bottom"
+      ],
+      "after": [
+        40.3,
+        10.5,
+        180.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "R23",
+      "before": [
+        27.9,
+        9.0,
+        -90.0,
+        "Bottom"
+      ],
+      "after": [
+        40.3,
+        8.5,
+        0.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "R15",
+      "before": [
+        49.0,
+        18.7,
+        0.0,
+        "Bottom"
+      ],
+      "after": [
+        43.5,
+        8.199999,
+        0.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "U7",
+      "before": [
+        45.5,
+        15.5,
+        180.0,
+        "Bottom"
+      ],
+      "after": [
+        45.0,
+        11.0,
+        180.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "C13",
+      "before": [
+        50.5,
+        17.5,
+        180.0,
+        "Top"
+      ],
+      "after": [
+        43.8,
+        15.1,
+        90.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "L2",
+      "before": [
+        50.0,
+        12.0,
+        180.0,
+        "Bottom"
+      ],
+      "after": [
+        49.6,
+        11.0,
+        180.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "R27",
+      "before": [
+        47.77,
+        6.65,
+        0.0,
+        "Bottom"
+      ],
+      "after": [
+        41.7,
+        17.8,
+        -90.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "Q3",
+      "before": [
+        24.5,
+        17.0,
+        0.0,
+        "Bottom"
+      ],
+      "after": [
+        26.25,
+        17.8,
+        0.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "R3",
+      "before": [
+        25.2,
+        15.7,
+        90.0,
+        "Top"
+      ],
+      "after": [
+        24.2,
+        14.95,
+        180.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "C108",
+      "before": [
+        27.4,
+        13.6,
+        0.0,
+        "Top"
+      ],
+      "after": [
+        27.4,
+        13.5,
+        0.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "R22",
+      "before": [
+        27.9,
+        5.6,
+        90.0,
+        "Bottom"
+      ],
+      "after": [
+        40.3,
+        6.5,
+        180.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "C17",
+      "before": [
+        50.8,
+        5.8,
+        180.0,
+        "Top"
+      ],
+      "after": [
+        41.5,
+        13.3,
+        -90.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "R4",
+      "before": [
+        27.0,
+        15.7,
+        90.0,
+        "Top"
+      ],
+      "after": [
+        27.36,
+        14.95,
+        180.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "C109",
+      "before": [
+        27.6,
+        13.2,
+        0.0,
+        "Bottom"
+      ],
+      "after": [
+        27.4,
+        12.35,
+        0.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "D3",
+      "before": [
+        32.0,
+        15.6,
+        90.0,
+        "Top"
+      ],
+      "after": [
+        37.2,
+        17.4,
+        180.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "R13",
+      "before": [
+        18.95,
+        13.75,
+        90.0,
+        "Bottom"
+      ],
+      "after": [
+        28.2,
+        5.5,
+        90.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "C107",
+      "before": [
+        27.0,
+        2.0,
+        90.0,
+        "Top"
+      ],
+      "after": [
+        26.9,
+        2.0,
+        90.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "L1",
+      "before": [
+        35.5,
+        10.0,
+        0.0,
+        "Bottom"
+      ],
+      "after": [
+        31.65,
+        5.65,
+        180.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "R30",
+      "before": [
+        33.68,
+        14.79,
+        90.0,
+        "Bottom"
+      ],
+      "after": [
+        33.8,
+        13.2,
+        90.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "R103",
+      "before": [
+        23.0,
+        3.4,
+        0.0,
+        "Bottom"
+      ],
+      "after": [
+        27.5,
+        7.6,
+        0.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "U5",
+      "before": [
+        20.0,
+        17.0,
+        0.0,
+        "Bottom"
+      ],
+      "after": [
+        30.4,
+        17.8,
+        180.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "D1",
+      "before": [
+        30.09,
+        17.87,
+        0.0,
+        "Bottom"
+      ],
+      "after": [
+        10.1,
+        14.15,
+        0.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "R28",
+      "before": [
+        58.7,
+        18.1,
+        90.0,
+        "Bottom"
+      ],
+      "after": [
+        57.8,
+        0.95,
+        0.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "U9",
+      "before": [
+        53.2,
+        8.0,
+        180.0,
+        "Bottom"
+      ],
+      "after": [
+        37.8,
+        13.3,
+        0.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "R29",
+      "before": [
+        46.3,
+        1.5,
+        0.0,
+        "Bottom"
+      ],
+      "after": [
+        34.9,
+        10.75,
+        180.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "U3",
+      "before": [
+        15.5,
+        17.0,
+        180.0,
+        "Bottom"
+      ],
+      "after": [
+        12.95,
+        17.5,
+        0.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "R14",
+      "before": [
+        45.5,
+        18.7,
+        0.0,
+        "Bottom"
+      ],
+      "after": [
+        43.5,
+        6.3,
+        180.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "R1",
+      "before": [
+        13.3,
+        5.9,
+        0.0,
+        "Top"
+      ],
+      "after": [
+        9.3,
+        11.8,
+        0.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "C8",
+      "before": [
+        31.0,
+        3.25,
+        180.0,
+        "Bottom"
+      ],
+      "after": [
+        37.2,
+        2.4,
+        0.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "D2",
+      "before": [
+        51.25,
+        16.0,
+        180.0,
+        "Bottom"
+      ],
+      "after": [
+        48.5,
+        15.2,
+        0.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "L104",
+      "before": [
+        11.1,
+        1.5,
+        0.0,
+        "Top"
+      ],
+      "after": [
+        11.1,
+        0.65,
+        0.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "R2",
+      "before": [
+        16.45,
+        14.1,
+        0.0,
+        "Bottom"
+      ],
+      "after": [
+        48.5,
+        18.4,
+        0.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "R17",
+      "before": [
+        54.44,
+        3.25,
+        90.0,
+        "Bottom"
+      ],
+      "after": [
+        54.4,
+        0.95,
+        0.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "C111",
+      "before": [
+        26.6,
+        4.8,
+        90.0,
+        "Bottom"
+      ],
+      "after": [
+        26.6,
+        4.8,
+        90.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "U6",
+      "before": [
+        31.0,
+        6.5,
+        0.0,
+        "Bottom"
+      ],
+      "after": [
+        36.2,
+        6.1,
+        180.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "C14",
+      "before": [
+        47.8,
+        4.0,
+        90.0,
+        "Bottom"
+      ],
+      "after": [
+        46.0,
+        3.8,
+        -90.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "R16",
+      "before": [
+        49.4,
+        8.33,
+        0.0,
+        "Bottom"
+      ],
+      "after": [
+        45.8,
+        0.9,
+        180.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "C5",
+      "before": [
+        17.5,
+        15.2,
+        0.0,
+        "Top"
+      ],
+      "after": [
+        10.3,
+        18.2,
+        -90.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "C12",
+      "before": [
+        49.5,
+        11.0,
+        180.0,
+        "Top"
+      ],
+      "after": [
+        49.4,
+        7.4,
+        180.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "U2",
+      "before": [
+        9.75,
+        12.85,
+        0.0,
+        "Bottom"
+      ],
+      "after": [
+        9.1,
+        3.3,
+        90.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "C7",
+      "before": [
+        18.9,
+        19.36,
+        180.0,
+        "Bottom"
+      ],
+      "after": [
+        33.0,
+        17.8,
+        90.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "R10",
+      "before": [
+        3.6,
+        11.0,
+        0.0,
+        "Bottom"
+      ],
+      "after": [
+        44.9,
+        18.4,
+        0.0,
+        "Top"
+      ]
+    },
+    {
+      "ref": "C100",
+      "before": [
+        20.5,
+        6.8,
+        0.0,
+        "Bottom"
+      ],
+      "after": [
+        16.399999,
+        11.7,
+        0.0,
+        "Top"
+      ]
+    }
+  ],
+  "checked_at_utc": "2026-12-04T12:26:24.636882+00:00",
+  "placement_sha256": "24155640e7a8fbec65115732f7eb9ac9b18f1a73263cbef91fefd8064b490b10",
+  "enclosure": {
+    "mechanical_interfaces_unchanged": true,
+    "outer_mm": [
+      63.45,
+      26.3,
+      15.4
+    ],
+    "nominal_component_collision_volume_mm3": 0,
+    "upward_float_check_mm": 0.22,
+    "upward_float_check_pass": true,
+    "mechanical_review_path": "../../../Enclosure/v2.0.0/Export/Case/Validation/mechanical-review.json",
+    "mechanical_review_sha256": "bff4dc3c413ad498cf9f113a6d8dff84e68a72afb59ffb933a1925b3264fcd9d",
+    "scope": "Unchanged enclosure interfaces; reference models refreshed for all-top PCB. Existing design approval carried forward; no new user approval asserted."
+  }
+}

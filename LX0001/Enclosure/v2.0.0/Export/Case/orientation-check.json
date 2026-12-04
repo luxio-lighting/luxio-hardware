@@ -1,11 +1,11 @@
 {
   "pcb_source": "Enclosure/v2.0.0/Assets/LX0001-assembled-mm.stl",
-  "pcb_source_sha256": "961dd50b3f6734c430412b76536446ef0a65a456cd711da83ba4459274c652ed",
+  "pcb_source_sha256": "1042f911fa089415e8115010f2ba0be795909ac0268534bc734f0acb402537c7",
   "base_source": "base-assembly.stl",
   "base_source_sha256": "59bab70aefa9d1c6c2ff53281ebb14bc41880a5ad885aa59c3da2db46e59439d",
   "pcb_source_transform": "Z translation only, 5.198800mm",
   "glb_mapping_if_available": "(X,-Z,Y)*1000 + (0,0,5.198800); determinant positive",
-  "pcb_glb_sha256": "ee0ec2b70cb73b34284095fda8bb95e35e6863765b96172877958db996702d67",
+  "pcb_glb_sha256": "61b1a1d203eae7c8984765454b4d9d37373795d00582501fdd77412c702a3836",
   "camera": {
     "eye": [
       30.225,
@@ -42,5 +42,5 @@
       -15.25
     ]
   },
-  "image_sha256": "637aabc7964b36b1842b2653b91ace030295c47da5b7a302ba62f030eed549a9"
+  "image_sha256": "4d72fd17a97d20e6bdb97f1f5107ba221b23df01d01ed4222a23ac3ec091b643"
 }

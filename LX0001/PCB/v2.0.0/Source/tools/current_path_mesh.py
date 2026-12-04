@@ -74,13 +74,22 @@ result = {
     "actual_copper_layers": board.GetCopperLayerCount(),
     "model_scope": "All four copper layers and saved stackup" if args.full_stack else "Outer copper only; internal parallel paths excluded",
     "geometry": "Saved filled zones plus existing tracks, vias and copper pads; no refill or PCB changes",
-    "terminal_assumption": "All same-net pads of each named terminal component are equipotential; internal component resistance excluded",
+    "terminal_assumption": "Selected same-net terminal pads are ideal equipotential nodes; internal component/contact resistance excluded. U4 USB_5V load sinks are VIN pins1/2 only, excluding VBIAS4. J1 GND terminals are A1/B12/A12/B1 only, excluding shield tabs. Excluded terminal pads remain ordinary copper and plated holes in the mesh.",
     "segments": {},
 }
 for net, (source_ref, sink_ref) in segments.items():
     if args.nets and net not in args.nets:
         continue
-    data = {"source_ref": source_ref, "sink_ref": sink_ref, "masks": [], "vias": [], "source": [], "sink": [], "zones": []}
+    data = {"source_ref": source_ref, "sink_ref": sink_ref, "masks": [], "vias": [], "source": [], "sink": [], "zones": [], "terminal_pad_numbers": {}}
+    terminal_pads = {}
+    for key, ref in [("source", source_ref), ("sink", sink_ref)]:
+        pads = [pad for footprint in board.GetFootprints() if footprint.GetReference() == ref for pad in footprint.Pads() if pad.GetNetname() == net]
+        allowed = {"1", "2"} if net == "USB_5V" and ref == "U4" else {"A1", "B12", "A12", "B1"} if net == "GND" and ref == "J1" else None
+        if allowed is not None:
+            pads = [pad for pad in pads if pad.GetNumber() in allowed]
+            assert {pad.GetNumber() for pad in pads} == allowed, f"Expected load-terminal pads missing on {ref}/{net}"
+        terminal_pads[key] = pads
+        data["terminal_pad_numbers"][key] = sorted({pad.GetNumber() for pad in pads})
     for layer_index, layer in enumerate(layers):
         zones = [z for z in board.Zones() if z.GetNetname() == net and z.IsOnLayer(layer)]
         for zone in zones:
@@ -101,8 +110,8 @@ for net, (source_ref, sink_ref) in segments.items():
                 for by in range(math.floor(pcb.ToMM(bounds.GetTop()) / 2) - 1, math.floor(pcb.ToMM(bounds.GetBottom()) / 2) + 2):
                     bins.setdefault((bx, by), []).append(shape)
         terminals = {}
-        for key, ref in [("source", source_ref), ("sink", sink_ref)]:
-            terminals[key] = [pad.GetEffectiveShape(layer) for footprint in board.GetFootprints() if footprint.GetReference() == ref for pad in footprint.Pads() if pad.GetNetname() == net and pad.IsOnLayer(layer)]
+        for key, pads in terminal_pads.items():
+            terminals[key] = [pad.GetEffectiveShape(layer) for pad in pads if pad.IsOnLayer(layer)]
         mask = []
         for y in range(ny):
             for x in range(nx):

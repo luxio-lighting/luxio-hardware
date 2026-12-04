@@ -1,6 +1,6 @@
 {
   "revision": "v2.0.0",
-  "board_sha256": "26b05afe5ec5695c66389738ab4022d3ab48ddea1d42c7f241ce62a8586f429f",
+  "board_sha256": "902edc254fd2eec6ab2d8afab5c6f06836f287adcf2b13005b6e9f6db82a5fc4",
   "board_mm": [
     60,
     20,
@@ -9,9 +9,10 @@
   "fitted_parts": 77,
   "bom_lines": 45,
   "assembly_faces": {
-    "Bottom": 41,
-    "Top": 36
+    "Top": 77
   },
+  "all_fitted_components_on_top": true,
+  "bottom_paste_object_count": 0,
   "minimum_drill_mm": 0.3,
   "terminal_drill_mm": 1.2,
   "zero_DRC_ERC_and_parity_findings": true,
@@ -20,5 +21,7 @@
   "gerber_archive_matches_directory": true,
   "current_models_match_final_board": true,
   "mechanical_models_match_final_board": true,
+  "USB_layout_matches_final_board": true,
+  "USB_maximum_skew_mm": 1.0,
   "hardware_qualified": false
 }

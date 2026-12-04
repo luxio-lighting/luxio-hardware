@@ -40,18 +40,17 @@ Then run:
 
 ```sh
 python LX0001/Enclosure/v2.0.0/Source/enclosure.py
+python LX0001/Enclosure/v2.0.0/Source/prepare_sketchup_reference.py
 python LX0001/Enclosure/v2.0.0/Source/verify_mechanical.py
 python LX0001/Enclosure/v2.0.0/Source/export_print_3mf.py
-python LX0001/Enclosure/v2.0.0/Source/render_case.py
-python LX0001/Enclosure/v2.0.0/Source/render_orientation_check.py
 python LX0001/Enclosure/v2.0.0/Source/slice_check.py
 clang++ -std=c++17 -O2 LX0001/Enclosure/v2.0.0/Source/export_sketchup.cpp -F /Users/emile/Library/Developer/SDKs/SketchUp-2027 -framework SketchUpAPI -Wl,-rpath,/Users/emile/Library/Developer/SDKs/SketchUp-2027 -o /tmp/lx0001-v2-export-sketchup
-python LX0001/Enclosure/v2.0.0/Source/prepare_sketchup_reference.py
 python LX0001/Enclosure/v2.0.0/Source/export_sketchup_models.py --render
+python LX0001/Enclosure/v2.0.0/Source/render_orientation_check.py
 python LX0001/Enclosure/v2.0.0/Source/package_case.py
 ```
 
-All exports are placed in `Export/Case`. The package step checks the current hashes against the mechanical, slicing, SketchUp and orientation reports.
+All exports are placed in `Export/Case`. Prepare the SketchUp reference before the mechanical audit, which records every reference STL hash. The package step checks the current hashes against the mechanical, slicing, SketchUp and orientation reports.
 
 ## Coordinates and printing
 

@@ -1,0 +1,46 @@
+{
+  "checked_at_utc": "2026-12-04T12:27:18.575180+00:00",
+  "pcb_sha256": "902edc254fd2eec6ab2d8afab5c6f06836f287adcf2b13005b6e9f6db82a5fc4",
+  "scope": "Refresh enclosure reference models and editable/viewing exports for top-only component assembly; retain original printable enclosure geometry.",
+  "case_geometry_changed": false,
+  "print_and_assembly_stls_byte_identical_to_previous_release": true,
+  "unchanged_stl_hashes_sha256": {
+    "base.stl": "023ddf96b01d6b803c5392381165f6f4a95f894d98d90c78a1ceff610da8ec25",
+    "lid.stl": "50cf20e4bbb8fb2ab86f3675fb39bdceaf722ce6bb4b63ab2cc614d8d5faf5cc",
+    "base-assembly.stl": "59bab70aefa9d1c6c2ff53281ebb14bc41880a5ad885aa59c3da2db46e59439d",
+    "lid-assembly.stl": "c567bdfe784a291aa9bbd5eb8e84db567f57ffc85d77c6e25df3e2704e6dc5e3"
+  },
+  "assembled_envelope_mm": [
+    63.45,
+    26.299999999999997,
+    15.399999999999999
+  ],
+  "component_collision_mm3": 0,
+  "nominal_and_plus_0_22mm_pcb_lift_checks_pass": true,
+  "component_solids_checked": 189,
+  "slicing_evidence": {
+    "reused": true,
+    "reason": "Exact base/lid STL hashes match the existing reference slicing audit; geometry, print orientation and print parameters are unchanged. No new slicing run is claimed.",
+    "slice_verification_sha256": "e70bfa6aeb7baaa9e21a10c2835bb83de7200a18f0a878e57551f45772d31b38",
+    "supports_enabled": false,
+    "whole_floating_islands": false
+  },
+  "sketchup_reference": {
+    "previous_mesh_required_preserved_facet_subgroups": 37,
+    "current_mesh_preserved_facet_subgroups": [
+      {
+        "file": "LX0001-case.skp",
+        "preserved_facet_subgroups": 40
+      },
+      {
+        "file": "LX0001-case-exploded.skp",
+        "preserved_facet_subgroups": 40
+      }
+    ],
+    "all_subgroups_verified_after_save_reload": true,
+    "note": "The regenerated/transformed PCB mesh now needs 40 exact-facet subgroups instead of 37. The same preservation algorithm retains facets that the SDK would merge; no simplification was added.",
+    "bidirectional_surface_comparison_pass": true
+  },
+  "physical_fit_tested": false,
+  "approval_note": "Existing approval of unchanged enclosure interfaces is carried forward; no new user review or physical qualification is claimed."
+}
