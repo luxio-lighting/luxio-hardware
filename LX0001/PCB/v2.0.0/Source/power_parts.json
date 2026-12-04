@@ -1,0 +1,332 @@
+[
+  {
+    "ref": "F1",
+    "libname": "Device:Fuse",
+    "value": "8A 32V",
+    "footprint": "LX0001:Fuse_SART_S1206_FA",
+    "lcsc": "C183158",
+    "pins": {
+      "1": "DC_IN",
+      "2": "DC_FUSED"
+    },
+    "sch": [
+      50.8,
+      60.96
+    ],
+    "place": [
+      17.54,
+      18.4,
+      0.0
+    ],
+    "side": "Top",
+    "group": "power"
+  },
+  {
+    "ref": "Q1",
+    "libname": "Transistor_FET:CSD18543Q3A",
+    "value": "CSD18543Q3A",
+    "footprint": "Package_SON:VSON-8_3.3x3.3mm_P0.65mm_NexFET",
+    "lcsc": "C840100",
+    "pins": {
+      "1": "DC_FUSED",
+      "2": "DC_FUSED",
+      "3": "DC_FUSED",
+      "4": "DC_GATE",
+      "5": "VSYS"
+    },
+    "sch": [
+      142.24,
+      60.96
+    ],
+    "place": [
+      22.0,
+      17.5,
+      0.0
+    ],
+    "side": "Top",
+    "group": "power"
+  },
+  {
+    "ref": "U3",
+    "libname": "Power_Management:LM74700",
+    "value": "LM74700QDBVRQ1",
+    "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+    "lcsc": "C2941042",
+    "pins": {
+      "1": "DC_VCAP",
+      "2": "GND",
+      "3": "DC_FUSED",
+      "4": "VSYS",
+      "5": "DC_GATE",
+      "6": "DC_FUSED"
+    },
+    "sch": [
+      233.68,
+      60.96
+    ],
+    "place": [
+      15.5,
+      17.0,
+      180.0
+    ],
+    "side": "Bottom",
+    "group": "power"
+  },
+  {
+    "ref": "C5",
+    "libname": "Device:C",
+    "value": "100nF 50V",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "lcsc": "C307331",
+    "pins": {
+      "1": "DC_VCAP",
+      "2": "DC_FUSED"
+    },
+    "sch": [
+      325.12,
+      60.96
+    ],
+    "place": [
+      17.5,
+      15.2,
+      0.0
+    ],
+    "side": "Top",
+    "group": "power"
+  },
+  {
+    "ref": "U4",
+    "libname": "LX0001:TPS22965DSGR",
+    "value": "TPS22965DSGR",
+    "footprint": "Package_SON:Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm",
+    "lcsc": "C122837",
+    "pins": {
+      "1": "USB_5V",
+      "2": "USB_5V",
+      "3": "USB_ENABLE",
+      "4": "USB_5V",
+      "5": "GND",
+      "6": "USB_SLEW",
+      "7": "USB_SWITCHED",
+      "8": "USB_SWITCHED",
+      "9": "GND"
+    },
+    "sch": [
+      50.8,
+      106.68
+    ],
+    "place": [
+      11.23,
+      6.22,
+      0.0
+    ],
+    "side": "Bottom",
+    "group": "power"
+  },
+  {
+    "ref": "R10",
+    "libname": "Device:R",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "lcsc": "C25803",
+    "pins": {
+      "1": "USB_5V",
+      "2": "USB_ENABLE"
+    },
+    "sch": [
+      142.24,
+      106.68
+    ],
+    "place": [
+      9.47,
+      8.76,
+      0.0
+    ],
+    "side": "Bottom",
+    "group": "power"
+  },
+  {
+    "ref": "Q2",
+    "libname": "Transistor_BJT:MMBT3904",
+    "value": "MMBT3904",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "lcsc": "C20526",
+    "pins": {
+      "1": "DC_SENSE_B",
+      "2": "GND",
+      "3": "USB_ENABLE"
+    },
+    "sch": [
+      325.12,
+      106.68
+    ],
+    "place": [
+      3.0,
+      17.0,
+      0.0
+    ],
+    "side": "Top",
+    "group": "power"
+  },
+  {
+    "ref": "D1",
+    "libname": "Device:D",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "lcsc": "C81598",
+    "pins": {
+      "1": "DC_SENSE_R",
+      "2": "DC_FUSED"
+    },
+    "sch": [
+      50.8,
+      152.4
+    ],
+    "place": [
+      30.09,
+      17.87,
+      0.0
+    ],
+    "side": "Bottom",
+    "group": "power"
+  },
+  {
+    "ref": "R12",
+    "libname": "Device:R",
+    "value": "47k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "lcsc": "C25819",
+    "pins": {
+      "1": "DC_SENSE_R",
+      "2": "DC_SENSE_B"
+    },
+    "sch": [
+      142.24,
+      152.4
+    ],
+    "place": [
+      9.0,
+      2.4,
+      90.0
+    ],
+    "side": "Top",
+    "group": "power"
+  },
+  {
+    "ref": "R13",
+    "libname": "Device:R",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "lcsc": "C25803",
+    "pins": {
+      "1": "DC_SENSE_B",
+      "2": "GND"
+    },
+    "sch": [
+      233.68,
+      152.4
+    ],
+    "place": [
+      18.95,
+      13.75,
+      90.0
+    ],
+    "side": "Bottom",
+    "group": "power"
+  },
+  {
+    "ref": "U5",
+    "libname": "Power_Management:LM74700",
+    "value": "LM74700QDBVRQ1",
+    "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+    "lcsc": "C2941042",
+    "pins": {
+      "1": "USB_VCAP",
+      "2": "GND",
+      "3": "USB_SWITCHED",
+      "4": "VSYS",
+      "5": "USB_GATE",
+      "6": "USB_SWITCHED"
+    },
+    "sch": [
+      325.12,
+      152.4
+    ],
+    "place": [
+      20.0,
+      17.0,
+      0.0
+    ],
+    "side": "Bottom",
+    "group": "power"
+  },
+  {
+    "ref": "Q3",
+    "libname": "Transistor_FET:CSD18543Q3A",
+    "value": "CSD18543Q3A",
+    "footprint": "Package_SON:VSON-8_3.3x3.3mm_P0.65mm_NexFET",
+    "lcsc": "C840100",
+    "pins": {
+      "1": "USB_SWITCHED",
+      "2": "USB_SWITCHED",
+      "3": "USB_SWITCHED",
+      "4": "USB_GATE",
+      "5": "VSYS"
+    },
+    "sch": [
+      50.8,
+      198.12
+    ],
+    "place": [
+      24.5,
+      17.0,
+      0.0
+    ],
+    "side": "Bottom",
+    "group": "power"
+  },
+  {
+    "ref": "C7",
+    "libname": "Device:C",
+    "value": "100nF 50V",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "lcsc": "C307331",
+    "pins": {
+      "1": "USB_VCAP",
+      "2": "USB_SWITCHED"
+    },
+    "sch": [
+      142.24,
+      198.12
+    ],
+    "place": [
+      18.9,
+      19.36,
+      180.0
+    ],
+    "side": "Bottom",
+    "group": "power"
+  },
+  {
+    "ref": "C18",
+    "libname": "Device:C",
+    "value": "1nF 50V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "lcsc": "C1588",
+    "pins": {
+      "1": "USB_SLEW",
+      "2": "GND"
+    },
+    "sch": [
+      50.8,
+      60.96
+    ],
+    "place": [
+      4.1,
+      4,
+      0
+    ],
+    "side": "Bottom",
+    "group": "power"
+  }
+]

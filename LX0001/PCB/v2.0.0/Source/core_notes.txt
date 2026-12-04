@@ -1,0 +1,156 @@
+LX0001 v2.0.0 — ESP32-S3FH4R2 / 4MB flash / 2MB PSRAM / ceramic antenna
+Checked: 2026-12-04
+
+IMPLEMENTED CORE
+25 positions (24 fitted, one DNP antenna tuner) in core_parts.json.
+U1 is ESP32-S3FH4R2, JLCPCB C3013940, with in-package 4MB Quad-SPI flash
+and 2MB Quad-SPI PSRAM. There is no external flash or external PSRAM.
+U10, C110, R105, R110 and the obsolete GPIO45 strap R102 are removed.
+The 7x7mm QFN56 package uses the FH4R2-specific 5.7x5.7mm exposed pad,
+not the ordinary ESP32-S3's 4x4mm exposed pad.
+Core:ESP32_S3FH4R2_QFN56_7x7_EP5p7 follows Espressif datasheet v2.2,
+Figure 7-2: 56 perimeter pads, exposed ground pad 57, and 16 paste windows.
+Nine 0.30mm through vias connect the exposed pad to the ground planes.
+They occupy the gaps between paste windows; no via-in-paste waiver is used.
+The STEP package and its dimensional audit are in Source/libraries/models.
+
+PIN ASSIGNMENT / FIRMWARE CONTRACT
+GPIO0 / physical pin 5 = BOOT, external 10k pullup. SW1 pulls BOOT and GPIO18 low
+through separate BAT54C diodes; BOOT is sampled during reset.
+GPIO16 / physical pin 22 = LED data output 1. The native symbol names this pin
+XTAL_32K_N; it also serves GPIO16. No external 32kHz crystal is populated.
+GPIO17 / physical pin 23 = LED data output 2.
+GPIO18 / physical pin 24 = GPIO18_BUTTON input.
+GPIO19 / physical pin 25 = USB_DM.
+GPIO20 / physical pin 26 = USB_DP. Physical pin 26 must not be confused with GPIO26.
+GPIO21 / physical pin 27: unused, unconnected.
+GPIO26–32 / physical pins 28, 30–35 are occupied by in-package memory and remain
+unconnected on the PCB. VDD_SPI physical pin 29 retains its bypass capacitors.
+U0TXD / physical pin 49 = UART_TX (GPIO43).
+U0RXD / physical pin 50 = UART_RX (GPIO44).
+GPIO45 / physical pin 51 is unconnected. FH4R2 factory eFuses select 3.3V memory
+power; no external GPIO45 strap is needed. GPIO46 / physical pin 52 retains its
+10k pulldown so ROM download is possible when BOOT is held low at reset.
+GPIO3 has no external load. Other unused pins remain unconnected.
+Power selection and data enables operate without firmware. Configure 4MB
+flash and Quad-SPI PSRAM when PSRAM is used; its capacity is 2MB, not Octal.
+Start bring-up at 40MHz DIO flash, then validate any higher speed/QIO setting.
+
+POWER AND RESET
+Provide 3.3V with at least 500mA available at the MCU, including Wi-Fi bursts.
+Do not let VDD3P3_RTC fall below 3.0V. L100 = 2nH, 900mA isolates RF supply
+pins 2/3, with local bypass capacitors. RTC pin20, CPU pin46 and VDDA
+pins 55/56 receive 3.3V with local bypass. Exposed pad 57 connects to ground.
+VDD_SPI pin29 is supplied internally from VDD3P3_RTC through approximately
+14ohm in 3.3V mode. C108=0.1uF and C109=1uF provide local bypass for the
+in-package memory supply. Do not short VDD_SPI to 3.3V or add excessive
+capacitance. A schematic power flag records this internal source for ERC.
+ESP_EN uses 10k/1uF RC. Native USB and UART test points provide programming
+and recovery access. USB termination, ESD, reset access, BOOT/button and
+hardware wired-supply priority retain the LX0001 v1.0.0 circuit topology.
+The wired supply powers VSYS when present; otherwise USB supplies 5V.
+Hardware cannot identify strip voltage. Output voltage follows the source.
+A suitably rated 5V adapter supplies USB power without negotiation or an
+onboard USB current limiter. The LED buffers remain enabled in hardware.
+
+LOCAL PLACEMENT CHANGES
+The saved native PCB and placement.json are authoritative; dimensions below
+use KiCad top-view X-right/Y-down coordinates in millimetres.
+U1 remains (22.2,10.0), top. The button and mounting-hole positions are unchanged.
+C100: (20.5,6.8), bottom; C106: (25.11,3.2), top.
+L101: (20.55,4.8), top. TP11 UART_TX: (22.9,9.3), bottom;
+TP12 UART_RX: (21.5,9.3), bottom.
+These local moves accommodate the larger ground pad and outward UART/strap
+fanouts. The clock stays on top, without vias, over inner-layer ground.
+J2 is a green DORABO 2P screw terminal, C395878; J3 is one green 4P screw
+terminal, C395880. Drawings and model audits are in Assets/connectors.
+Both stand 8.60mm above the PCB. The v2 enclosure is 63.45 x 26.30 x 15.40mm.
+Through-hole terminals require THT insertion/soldering during assembly.
+
+40MHZ CLOCK
+HD7B040000M01 C655034: 40MHz, 12pF load, initial tolerance ±10ppm, stability
+±20ppm over -20..+70C, ESR<=25ohm,100uW maximum drive,3.2x2.5mm, 4-pad.
+Pins 1/3 are active; 2/4 are ground. Manufacturer 1.4x1.2mm lands agree with
+KiCad Crystal_SMD_3225-4Pin_3.2x2.5mm.
+C112/C113 18pF C0G are starting values from CL=C1*C2/(C1+C2)+Cstray,
+assuming about 3pF total stray. Measure and adjust frequency on assembled
+hardware. L101 24nH in series with XTAL_P is Espressif's starting value to
+reduce RF harmonic coupling; qualify changes with RF/clock measurements.
+Keep solid ground below the crystal circuit, with short ground returns.
+
+RF MATCH / ANTENNA / FOUR-LAYER STACKUP
+The RF circuit, antenna position and matching values retain v1.0.0 geometry.
+U1 LNA_IN pin1 -> C114 shunt 1.5pF -> L102 series 2.7nH -> C115 shunt 1.5pF
+-> RF_50 feed -> ANT1. These matching values are initial values, not measured
+values for this board. Ground connections have adjacent ground vias.
+ANT1 is Walsin RFECA3216060A1T C127620, nominal 3.1x1.6x0.6mm,
+manufacturer V09 Type 1 middle-edge pattern. Its manufacturer specifies an
+8x3mm clearance region, PCB length L>30mm and antenna offset D>6mm.
+The 60x20mm PCB satisfies these nominal board limits; the manufacturer's
+90x40mm/0.8mm test board is not equivalent to this design's actual stackup.
+Core:Walsin_RFECA3216060A1T_Type 1 reproduces the V09 page 3 pattern:
+- FEED/GND lands at the marked end: each 0.35x0.65mm, gap 0.30mm.
+- Opposite TUNE land: 0.35x1.60mm; end-land centres 2.95mm apart.
+- Front-copper-only feed/ground fingers 2.7mm and tuning finger 1.8mm;
+  only the intended solder lands have mask/paste apertures.
+- Symbol ports 1=RF_50,2=ANT_TUNE,3=GND describe the three lands.
+- L104 is an optional DNP 0402 position between ANT_TUNE and GND. Its BOM
+  candidate is 0ohm; do not populate it without antenna matching measurements.
+ANT1=(14.5,1.5), rotation 0; L104=(11.1,1.5), rotation 0.
+All-layer clearance x10.5..18.5,y0..3mm allows only the intended top antenna
+pattern. Inner/bottom copper, vias and other components are prohibited.
+FEED=(15.975,1.975), GND=(15.975,1.025), TUNE=(13.025,1.5).
+Feed finger ends at (18.5,1.975); ground finger at (18.5,1.025).
+Do not reapply the historical rf_fanout.py recipe to the routed board.
+RF_50 traces are 0.306mm wide with 0.200mm netclass clearance. C115/L102
+standard 0201 lands retain 0.127mm local clearance at their 0.180mm pad gap.
+JLC's soldermask-covered grounded-coplanar calculation returned 0.3058mm
+for 50ohm on JLC04161H-7628: outer 1oz / inner 0.5oz, L1 referenced to L2,
+dielectric 0.2104mm / Er 4.4, and 0.2mm gap.
+Evidence: Assets/core/four-layer-stackup-and-rf.json.
+Matching pads and antenna-pattern transitions are not claimed to have the
+same impedance as the calculated uniform feed line.
+L2 x14..20,y3..8.5 remains protected GND; some other L2 areas contain signal
+bridges. Evaluate antenna matching with the final enclosure and cables.
+
+VERIFICATION AND LIMITS
+The generated schematic, parts.json and native PCB are checked together.
+Release gates cover ERC, all enabled DRC severities, schematic/PCB parity,
+open nets, minimum 0.30mm via drill, independent drill-to-paste geometry,
+antenna clearance and sampled RF reference-plane continuity.
+The nine thermal vias are checked independently against the paste windows.
+The core's USBLC6-2SC6, AHCT buffers and BAT54C button pin maps retain the
+reviewed circuit. USB remains full-speed 12Mbps with ESD near the connector
+and 22ohm series resistors. Several layer transitions remain; this is not a
+measured 90ohm differential interconnect.
+CAD checks do not replace testing this v2 assembled board. Validate USB
+hosts/cables, flash/PSRAM boot, clock offset, Wi-Fi operation, RF matching,
+emissions and power/thermal behaviour. The antenna datasheet requires
+matching adjustment on the final product. Bare-chip implementation does not
+inherit module radio certification. Use the separate 5A current-path reports.
+
+SOURCING
+Use Source/component-costs-summary.json and Source/bom_sourcing.json for the
+current component-cost snapshot and quantities. Stock is not reserved.
+Historical 2026-11-11 per-part prices and external-flash costs are obsolete
+for this revision. Assembly, THT handling, PCB fabrication, spares, shipping
+and taxes are separate from component prices. Archived alternative datasheets
+are research records, not approved substitutions.
+
+PRIMARY REFERENCES / LOCAL ASSETS
+Espressif ESP32-S3 Series Datasheet v2.2, including FH4R2 Figure 7-2:
+https://documentation.espressif.com/esp32_s3_datasheet_en.pdf
+Saved Assets/core/esp32-s3_datasheet_en.pdf and text.
+Espressif hardware design guidelines:
+https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/schematic-checklist.html
+https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/pcb-layout-design.html
+Saved Assets/core/esp32-s3-hardware-guidelines.pdf and text.
+Espressif factory VDD_SPI settings table (includes FH4R2, force 3.3V):
+https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-2_datasheet_en_0.pdf
+HD crystal approval sheet: Assets/core/Crystal-C655034.pdf and text.
+Walsin RFECA V09, Aug 2018, pages 2–4:
+https://static.chipdip.ru/lib/242/DOC011242636.pdf
+Saved Assets/core/Walsin-RFECA3216060A1T-V09.pdf.
+Murata RF/clock passives: Assets/core/RF-inductor-C98043.pdf,
+RF-capacitor-C161414.pdf, Power-filter-C18216.pdf,
+Crystal-filter-C913699.pdf and their accompanying source records.

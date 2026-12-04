@@ -1,0 +1,4 @@
+Current release: automatic hardware power/data operation, no USB current limiter.
+The saved PCB is the routed source. See Export/drc.json, erc.json, verification.json
+and manufacturing-geometry-check.json for current hash-keyed release evidence.
+RF/crystal/flash tracks are preserved; removed control nets are unrouted from ESP32.

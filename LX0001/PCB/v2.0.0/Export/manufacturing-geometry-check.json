@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-12-04T00:22:01.847912+00:00",
+  "board": "/Users/emile/Git/@luxio-lighting/luxio-hardware/LX0001/PCB/v2.0.0/Source/LX0001.kicad_pcb",
+  "board_sha256": "26b05afe5ec5695c66389738ab4022d3ab48ddea1d42c7f241ce62a8586f429f",
+  "checker_sha256": "30b7bea717c66c8143facf2d8935d8eea8ea4e4e1aa9ba6ea17ed3c917c7a4c4",
+  "kicad_version": "10.0.7",
+  "method": "Independent geometric intersection of each physical drill shape with each actual paste aperture, including pad rotation, inherited/local paste margins, paste-only aperture pads, both board faces and all net combinations. No CAD edits or DRC result reuse.",
+  "geometry_policy": "Routing-via drills must clear paste by the configured minimum; a1nm numerical allowance accepts the nominal boundary. Other component holes are checked for overlap. Unsupported expanded custom/trapezoid/chamfered pads fail explicitly.",
+  "minimum_via_paste_clearance_mm": 0.1,
+  "numerical_clearance_tolerance_mm": 1e-06,
+  "via_in_paste_allowlist": [],
+  "holes_checked": 182,
+  "vias_checked": 168,
+  "paste_apertures_checked": 299,
+  "pair_comparisons": 54418,
+  "reviewed_component_pin_in_paste_features": [
+    {
+      "type": "reviewed_component_pin_in_paste",
+      "required_clearance_mm": 0,
+      "measured_gap_mm": 0.0,
+      "drill_kind": "plated_pad_hole",
+      "drill_uuid": "d9ab4b5a-edb2-4fa3-9ee1-0bedea33a261",
+      "drill_net": "GND",
+      "drill_reference": "J1",
+      "drill_pad": "SH",
+      "drill_position_mm": [
+        5.625,
+        0.925
+      ],
+      "drill_size_mm": [
+        0.8,
+        1.6
+      ],
+      "aperture_uuid": "d9ab4b5a-edb2-4fa3-9ee1-0bedea33a261",
+      "aperture_reference": "J1",
+      "aperture_pad": "SH",
+      "aperture_net": "GND",
+      "paste_layer": "F.Paste",
+      "same_net": true,
+      "source": "Assets/io/C2927038_footprint_notes.txt; DEALON manufacturer drawing Rev A"
+    },
+    {
+      "type": "reviewed_component_pin_in_paste",
+      "required_clearance_mm": 0,
+      "measured_gap_mm": 0.0,
+      "drill_kind": "plated_pad_hole",
+      "drill_uuid": "08d3f6f9-bddc-49df-b487-0c4f3cac7626",
+      "drill_net": "GND",
+      "drill_reference": "J1",
+      "drill_pad": "SH",
+      "drill_position_mm": [
+        1.425,
+        0.925
+      ],
+      "drill_size_mm": [
+        0.8,
+        1.4
+      ],
+      "aperture_uuid": "08d3f6f9-bddc-49df-b487-0c4f3cac7626",
+      "aperture_reference": "J1",
+      "aperture_pad": "SH",
+      "aperture_net": "GND",
+      "paste_layer": "F.Paste",
+      "same_net": true,
+      "source": "Assets/io/C2927038_footprint_notes.txt; DEALON manufacturer drawing Rev A"
+    },
+    {
+      "type": "reviewed_component_pin_in_paste",
+      "required_clearance_mm": 0,
+      "measured_gap_mm": 0.0,
+      "drill_kind": "plated_pad_hole",
+      "drill_uuid": "71e78ba6-3a70-4b75-b4d1-49423875e451",
+      "drill_net": "GND",
+      "drill_reference": "J1",
+      "drill_pad": "SH",
+      "drill_position_mm": [
+        5.625,
+        9.575
+      ],
+      "drill_size_mm": [
+        0.8,
+        1.6
+      ],
+      "aperture_uuid": "71e78ba6-3a70-4b75-b4d1-49423875e451",
+      "aperture_reference": "J1",
+      "aperture_pad": "SH",
+      "aperture_net": "GND",
+      "paste_layer": "F.Paste",
+      "same_net": true,
+      "source": "Assets/io/C2927038_footprint_notes.txt; DEALON manufacturer drawing Rev A"
+    },
+    {
+      "type": "reviewed_component_pin_in_paste",
+      "required_clearance_mm": 0,
+      "measured_gap_mm": 0.0,
+      "drill_kind": "plated_pad_hole",
+      "drill_uuid": "63e9a425-131e-456a-8685-cc3be9af6ea8",
+      "drill_net": "GND",
+      "drill_reference": "J1",
+      "drill_pad": "SH",
+      "drill_position_mm": [
+        1.425,
+        9.575
+      ],
+      "drill_size_mm": [
+        0.8,
+        1.4
+      ],
+      "aperture_uuid": "63e9a425-131e-456a-8685-cc3be9af6ea8",
+      "aperture_reference": "J1",
+      "aperture_pad": "SH",
+      "aperture_net": "GND",
+      "paste_layer": "F.Paste",
+      "same_net": true,
+      "source": "Assets/io/C2927038_footprint_notes.txt; DEALON manufacturer drawing Rev A"
+    }
+  ],
+  "violations": [],
+  "pass": true,
+  "primary_references": [
+    "https://raw.githubusercontent.com/KiCad/kicad-source-mirror/10.0/pcbnew/plot_board_layers.cpp",
+    "https://docs.kicad.org/10.0/en/pcbnew/pcbnew.html#working-with-pads",
+    "https://jlcpcb.com/partdetail/C2927038"
+  ]
+}

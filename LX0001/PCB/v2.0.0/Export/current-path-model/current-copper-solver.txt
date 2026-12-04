@@ -1,0 +1,12 @@
+LX0001 full-stack copper-only DC estimate
+PCB SHA256: 26b05afe5ec5695c66389738ab4022d3ab48ddea1d42c7f241ce62a8586f429f
+Copper layers, um: [35.0, 15.2, 15.2, 35.0]
+20 C resistivity; 20 um via plating; ideal equipotential component terminals.
+Excludes connectors, solder, fuse elements, semiconductor resistance and heating.
+Raster discretization is approximate. This is not thermal or surge qualification.
+
+DC_IN: 2.8472 mOhm; 14.236 mV; 0.07118 W at 5.0 A; residual 8.7e-11
+DC_FUSED: 0.2026 mOhm; 1.013 mV; 0.00506 W at 5.0 A; residual 8.9e-11
+VSYS: 4.7836 mOhm; 23.918 mV; 0.11959 W at 5.0 A; residual 9.9e-11
+GND: 2.1901 mOhm; 10.951 mV; 0.05475 W at 5.0 A; residual 1e-10
+TOTAL: 10.0235 mOhm; 50.118 mV; 0.25059 W

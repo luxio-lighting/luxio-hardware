@@ -1,0 +1,1106 @@
+[
+  {
+    "ref": "J1",
+    "libname": "Connector:USB_C_Receptacle_USB2.0_16P",
+    "value": "USB-TYPE-C-018",
+    "footprint": "LX0001:USB_C_DEALON_USB_TYPE_C_018",
+    "lcsc": "C2927038",
+    "pins": {
+      "A1": "GND",
+      "A4": "USB_5V",
+      "A5": "CC1",
+      "A6": "USB_DP_CONN",
+      "A7": "USB_DM_CONN",
+      "A9": "USB_5V",
+      "A12": "GND",
+      "B1": "GND",
+      "B4": "USB_5V",
+      "B5": "CC2",
+      "B6": "USB_DP_CONN",
+      "B7": "USB_DM_CONN",
+      "B9": "USB_5V",
+      "B12": "GND",
+      "SH": "GND"
+    },
+    "sch": [
+      50.8,
+      60.96
+    ],
+    "place": [
+      2.5,
+      5.25,
+      -90
+    ],
+    "side": "Top",
+    "group": "usb",
+    "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201121330_DEALON-USB-TYPE-C-018_C2927038.pdf"
+  },
+  {
+    "ref": "R1",
+    "libname": "Device:R",
+    "value": "5.1k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "lcsc": "C23186",
+    "pins": {
+      "1": "CC1",
+      "2": "GND"
+    },
+    "sch": [
+      142.24,
+      60.96
+    ],
+    "place": [
+      13.3,
+      5.9,
+      0.0
+    ],
+    "side": "Top",
+    "group": "usb"
+  },
+  {
+    "ref": "R2",
+    "libname": "Device:R",
+    "value": "5.1k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "lcsc": "C23186",
+    "pins": {
+      "1": "CC2",
+      "2": "GND"
+    },
+    "sch": [
+      233.68,
+      60.96
+    ],
+    "place": [
+      16.45,
+      14.1,
+      0.0
+    ],
+    "side": "Bottom",
+    "group": "usb"
+  },
+  {
+    "ref": "R3",
+    "libname": "Device:R",
+    "value": "22",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "lcsc": "C23345",
+    "pins": {
+      "1": "USB_DM_CONN",
+      "2": "USB_DM"
+    },
+    "sch": [
+      325.12,
+      60.96
+    ],
+    "place": [
+      25.2,
+      15.7,
+      90.0
+    ],
+    "side": "Top",
+    "group": "usb"
+  },
+  {
+    "ref": "R4",
+    "libname": "Device:R",
+    "value": "22",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "lcsc": "C23345",
+    "pins": {
+      "1": "USB_DP_CONN",
+      "2": "USB_DP"
+    },
+    "sch": [
+      50.8,
+      111.75999999999999
+    ],
+    "place": [
+      27.0,
+      15.7,
+      90.0
+    ],
+    "side": "Top",
+    "group": "usb"
+  },
+  {
+    "ref": "U2",
+    "libname": "Power_Protection:USBLC6-2SC6",
+    "value": "USBLC6-2SC6",
+    "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+    "lcsc": "C7519",
+    "pins": {
+      "1": "USB_DM_CONN",
+      "2": "GND",
+      "3": "USB_DP_CONN",
+      "4": "USB_DP_CONN",
+      "5": "USB_5V",
+      "6": "USB_DM_CONN"
+    },
+    "sch": [
+      142.24,
+      111.75999999999999
+    ],
+    "place": [
+      9.75,
+      12.85,
+      0.0
+    ],
+    "side": "Bottom",
+    "group": "usb"
+  },
+  {
+    "ref": "C6",
+    "libname": "Device:C",
+    "value": "1uF 50V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "lcsc": "C15849",
+    "pins": {
+      "1": "USB_5V",
+      "2": "GND"
+    },
+    "sch": [
+      233.68,
+      111.75999999999999
+    ],
+    "place": [
+      1.3,
+      6.2,
+      90
+    ],
+    "side": "Bottom",
+    "group": "usb"
+  },
+  {
+    "ref": "U6",
+    "libname": "LX0001:LMR51410YFDBVR",
+    "value": "LMR51410YFDBVR",
+    "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+    "lcsc": "C32347484",
+    "pins": {
+      "1": "BUCK_BST",
+      "2": "GND",
+      "3": "BUCK_FB",
+      "4": "VSYS",
+      "5": "VSYS",
+      "6": "BUCK_SW"
+    },
+    "sch": [
+      50.8,
+      60.96
+    ],
+    "place": [
+      31.0,
+      6.5,
+      0.0
+    ],
+    "side": "Bottom",
+    "group": "regulators"
+  },
+  {
+    "ref": "C8",
+    "libname": "Device:C",
+    "value": "10uF 50V",
+    "footprint": "Capacitor_SMD:C_1206_3216Metric",
+    "lcsc": "C13585",
+    "pins": {
+      "1": "VSYS",
+      "2": "GND"
+    },
+    "sch": [
+      142.24,
+      60.96
+    ],
+    "place": [
+      31.0,
+      3.25,
+      180.0
+    ],
+    "side": "Bottom",
+    "group": "regulators"
+  },
+  {
+    "ref": "C9",
+    "libname": "Device:C",
+    "value": "100nF 50V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "lcsc": "C14663",
+    "pins": {
+      "1": "BUCK_BST",
+      "2": "BUCK_SW"
+    },
+    "sch": [
+      233.68,
+      60.96
+    ],
+    "place": [
+      31.5,
+      9.2,
+      0.0
+    ],
+    "side": "Bottom",
+    "group": "regulators"
+  },
+  {
+    "ref": "L1",
+    "libname": "Device:L",
+    "value": "10uH 1.5A Isat1.95A",
+    "footprint": "Inductor_SMD:L_Sunlord_SWPA4030S",
+    "lcsc": "C38117",
+    "pins": {
+      "1": "BUCK_SW",
+      "2": "+3V3"
+    },
+    "sch": [
+      325.12,
+      60.96
+    ],
+    "place": [
+      35.5,
+      10.0,
+      0.0
+    ],
+    "side": "Bottom",
+    "group": "regulators"
+  },
+  {
+    "ref": "C10",
+    "libname": "Device:C",
+    "value": "22uF 25V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "lcsc": "C45783",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "sch": [
+      50.8,
+      111.75999999999999
+    ],
+    "place": [
+      39.8,
+      9.5,
+      90.0
+    ],
+    "side": "Bottom",
+    "group": "regulators"
+  },
+  {
+    "ref": "C11",
+    "libname": "Device:C",
+    "value": "22uF 25V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "lcsc": "C45783",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "sch": [
+      142.24,
+      111.75999999999999
+    ],
+    "place": [
+      39.8,
+      13.1,
+      -90.0
+    ],
+    "side": "Bottom",
+    "group": "regulators"
+  },
+  {
+    "ref": "U7",
+    "libname": "Regulator_Switching:MT3608",
+    "value": "MT3608",
+    "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+    "lcsc": "C84817",
+    "pins": {
+      "1": "BOOST_SW",
+      "2": "GND",
+      "3": "BOOST_FB",
+      "4": "+3V3",
+      "5": "+3V3"
+    },
+    "sch": [
+      50.8,
+      60.96
+    ],
+    "place": [
+      45.5,
+      15.5,
+      180.0
+    ],
+    "side": "Bottom",
+    "group": "regulators"
+  },
+  {
+    "ref": "L2",
+    "libname": "Device:L",
+    "value": "4.7uH 2A Isat2.9A",
+    "footprint": "Inductor_SMD:L_Sunlord_SWPA4030S",
+    "lcsc": "C57269",
+    "pins": {
+      "1": "+3V3",
+      "2": "BOOST_SW"
+    },
+    "sch": [
+      142.24,
+      60.96
+    ],
+    "place": [
+      50.0,
+      12.0,
+      180.0
+    ],
+    "side": "Bottom",
+    "group": "regulators"
+  },
+  {
+    "ref": "D2",
+    "libname": "Device:D_Schottky",
+    "value": "SS14",
+    "footprint": "Diode_SMD:D_SMA",
+    "lcsc": "C2480",
+    "pins": {
+      "1": "+5V_DATA",
+      "2": "BOOST_SW"
+    },
+    "sch": [
+      233.68,
+      60.96
+    ],
+    "place": [
+      51.25,
+      16.0,
+      180.0
+    ],
+    "side": "Bottom",
+    "group": "regulators"
+  },
+  {
+    "ref": "C12",
+    "libname": "Device:C",
+    "value": "22uF 25V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "lcsc": "C45783",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "sch": [
+      325.12,
+      60.96
+    ],
+    "place": [
+      49.5,
+      11.0,
+      180.0
+    ],
+    "side": "Top",
+    "group": "regulators"
+  },
+  {
+    "ref": "C13",
+    "libname": "Device:C",
+    "value": "22uF 25V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "lcsc": "C45783",
+    "pins": {
+      "1": "+5V_DATA",
+      "2": "GND"
+    },
+    "sch": [
+      50.8,
+      111.75999999999999
+    ],
+    "place": [
+      50.5,
+      17.5,
+      180.0
+    ],
+    "side": "Top",
+    "group": "regulators"
+  },
+  {
+    "ref": "R14",
+    "libname": "Device:R",
+    "value": "73.2k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "lcsc": "C14890",
+    "pins": {
+      "1": "+5V_DATA",
+      "2": "BOOST_FB"
+    },
+    "sch": [
+      142.24,
+      111.75999999999999
+    ],
+    "place": [
+      45.5,
+      18.7,
+      0.0
+    ],
+    "side": "Bottom",
+    "group": "regulators"
+  },
+  {
+    "ref": "R15",
+    "libname": "Device:R",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "lcsc": "C25804",
+    "pins": {
+      "1": "BOOST_FB",
+      "2": "GND"
+    },
+    "sch": [
+      233.68,
+      111.75999999999999
+    ],
+    "place": [
+      49.0,
+      18.7,
+      0.0
+    ],
+    "side": "Bottom",
+    "group": "regulators"
+  },
+  {
+    "ref": "R22",
+    "libname": "Device:R",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "lcsc": "C25803",
+    "pins": {
+      "1": "+3V3",
+      "2": "BUCK_FB"
+    },
+    "sch": [
+      233.68,
+      111.75999999999999
+    ],
+    "place": [
+      27.9,
+      5.6,
+      90.0
+    ],
+    "side": "Bottom",
+    "group": "regulators"
+  },
+  {
+    "ref": "R23",
+    "libname": "Device:R",
+    "value": "22k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "lcsc": "C31850",
+    "pins": {
+      "1": "BUCK_FB",
+      "2": "BUCK_FB_LOW"
+    },
+    "sch": [
+      325.12,
+      111.75999999999999
+    ],
+    "place": [
+      27.9,
+      9.0,
+      -90.0
+    ],
+    "side": "Bottom",
+    "group": "regulators"
+  },
+  {
+    "ref": "R24",
+    "libname": "Device:R",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "lcsc": "C25804",
+    "pins": {
+      "1": "BUCK_FB_LOW",
+      "2": "GND"
+    },
+    "sch": [
+      50.8,
+      162.56
+    ],
+    "place": [
+      29.5,
+      11.5,
+      0.0
+    ],
+    "side": "Bottom",
+    "group": "regulators"
+  },
+  {
+    "ref": "D3",
+    "libname": "LX0001:SMBJ24A",
+    "value": "SMBJ24A",
+    "footprint": "Diode_SMD:D_SMB",
+    "lcsc": "C7470946",
+    "pins": {
+      "1": "VSYS",
+      "2": "GND"
+    },
+    "sch": [
+      142.24,
+      162.56
+    ],
+    "place": [
+      32.0,
+      15.6,
+      90.0
+    ],
+    "side": "Top",
+    "group": "regulators"
+  },
+  {
+    "ref": "U8",
+    "libname": "74xGxx:74AHCT1G125",
+    "value": "SN74AHCT1G125DBVR",
+    "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+    "lcsc": "C7484",
+    "pins": {
+      "1": "GND",
+      "2": "GPIO16",
+      "3": "GND",
+      "4": "DATA16_5V",
+      "5": "+5V_DATA"
+    },
+    "sch": [
+      50.8,
+      60.96
+    ],
+    "place": [
+      51.0,
+      4.0,
+      180.0
+    ],
+    "side": "Bottom",
+    "group": "outputs"
+  },
+  {
+    "ref": "R16",
+    "libname": "Device:R",
+    "value": "100",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "lcsc": "C22775",
+    "pins": {
+      "1": "DATA16_5V",
+      "2": "DATA16_OUT"
+    },
+    "sch": [
+      142.24,
+      60.96
+    ],
+    "place": [
+      49.4,
+      8.33,
+      0.0
+    ],
+    "side": "Bottom",
+    "group": "outputs"
+  },
+  {
+    "ref": "R17",
+    "libname": "Device:R",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "lcsc": "C25803",
+    "pins": {
+      "1": "DATA16_OUT",
+      "2": "GND"
+    },
+    "sch": [
+      233.68,
+      60.96
+    ],
+    "place": [
+      54.44,
+      3.25,
+      90.0
+    ],
+    "side": "Bottom",
+    "group": "outputs"
+  },
+  {
+    "ref": "R18",
+    "libname": "Device:R",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "lcsc": "C25803",
+    "pins": {
+      "1": "GPIO16",
+      "2": "GND"
+    },
+    "sch": [
+      325.12,
+      60.96
+    ],
+    "place": [
+      50.81,
+      1.04,
+      0.0
+    ],
+    "side": "Bottom",
+    "group": "outputs"
+  },
+  {
+    "ref": "C14",
+    "libname": "Device:C",
+    "value": "100nF 50V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "lcsc": "C14663",
+    "pins": {
+      "1": "+5V_DATA",
+      "2": "GND"
+    },
+    "sch": [
+      50.8,
+      111.75999999999999
+    ],
+    "place": [
+      47.8,
+      4.0,
+      90.0
+    ],
+    "side": "Bottom",
+    "group": "outputs"
+  },
+  {
+    "ref": "SW1",
+    "libname": "Switch:SW_Push",
+    "value": "TS-1088-AR02016",
+    "footprint": "LX0001:SW_TS-1088-AR02016",
+    "lcsc": "C720477",
+    "pins": {
+      "1": "BUTTON_COMMON",
+      "2": "GND"
+    },
+    "sch": [
+      325.12,
+      213.35999999999999
+    ],
+    "place": [
+      30.0,
+      10.0,
+      180.0
+    ],
+    "side": "Top",
+    "group": "button"
+  },
+  {
+    "ref": "U9",
+    "libname": "74xGxx:74AHCT1G125",
+    "value": "SN74AHCT1G125DBVR",
+    "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+    "lcsc": "C7484",
+    "pins": {
+      "1": "GND",
+      "2": "GPIO17",
+      "3": "GND",
+      "4": "DATA17_5V",
+      "5": "+5V_DATA"
+    },
+    "sch": [
+      50.8,
+      60.96
+    ],
+    "place": [
+      53.2,
+      8.0,
+      180.0
+    ],
+    "side": "Bottom",
+    "group": "outputs"
+  },
+  {
+    "ref": "R27",
+    "libname": "Device:R",
+    "value": "100",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "lcsc": "C22775",
+    "pins": {
+      "1": "DATA17_5V",
+      "2": "DATA17_OUT"
+    },
+    "sch": [
+      142.24,
+      60.96
+    ],
+    "place": [
+      47.77,
+      6.65,
+      0.0
+    ],
+    "side": "Bottom",
+    "group": "outputs"
+  },
+  {
+    "ref": "R28",
+    "libname": "Device:R",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "lcsc": "C25803",
+    "pins": {
+      "1": "DATA17_OUT",
+      "2": "GND"
+    },
+    "sch": [
+      233.68,
+      60.96
+    ],
+    "place": [
+      58.7,
+      18.1,
+      90.0
+    ],
+    "side": "Bottom",
+    "group": "outputs"
+  },
+  {
+    "ref": "R29",
+    "libname": "Device:R",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "lcsc": "C25803",
+    "pins": {
+      "1": "GPIO17",
+      "2": "GND"
+    },
+    "sch": [
+      325.12,
+      60.96
+    ],
+    "place": [
+      46.3,
+      1.5,
+      0.0
+    ],
+    "side": "Bottom",
+    "group": "outputs"
+  },
+  {
+    "ref": "C17",
+    "libname": "Device:C",
+    "value": "100nF 50V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "lcsc": "C14663",
+    "pins": {
+      "1": "+5V_DATA",
+      "2": "GND"
+    },
+    "sch": [
+      50.8,
+      111.75999999999999
+    ],
+    "place": [
+      50.8,
+      5.8,
+      180.0
+    ],
+    "side": "Top",
+    "group": "outputs"
+  },
+  {
+    "ref": "J2",
+    "libname": "Connector_Generic:Conn_01x02",
+    "value": "DB125-3.81-2P-GN-S",
+    "footprint": "LX0001:DORABO_DB125_3p81_2P_GN_S",
+    "lcsc": "C395878",
+    "pins": {
+      "1": "GND",
+      "2": "DC_IN"
+    },
+    "sch": [
+      0,
+      0
+    ],
+    "place": [
+      3.5,
+      15.25,
+      -90.0
+    ],
+    "side": "Top",
+    "group": "power",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304061030_DORABO-DB125-3-81-2P-GN-S_C395878.pdf"
+  },
+  {
+    "ref": "J3",
+    "libname": "Connector_Generic:Conn_01x04",
+    "value": "DB125-3.81-4P-GN-S",
+    "footprint": "LX0001:DORABO_DB125_3p81_4P_GN_S",
+    "lcsc": "C395880",
+    "pins": {
+      "1": "VSYS",
+      "2": "DATA17_OUT",
+      "3": "DATA16_OUT",
+      "4": "GND"
+    },
+    "sch": [
+      0,
+      0
+    ],
+    "place": [
+      56.5,
+      10,
+      90
+    ],
+    "side": "Top",
+    "group": "outputs",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304061030_DORABO-DB125-3-81-4P-GN-S_C395880.pdf"
+  },
+  {
+    "ref": "D4",
+    "libname": "Diode:BAT54C",
+    "value": "BAT54C",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "lcsc": "C2135",
+    "pins": {
+      "1": "BOOT",
+      "2": "GPIO18_BUTTON",
+      "3": "BUTTON_COMMON"
+    },
+    "sch": [
+      0,
+      0
+    ],
+    "place": [
+      30.64,
+      14.18,
+      0.0
+    ],
+    "side": "Bottom",
+    "group": "button"
+  },
+  {
+    "ref": "R30",
+    "libname": "Device:R",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "lcsc": "C25804",
+    "pins": {
+      "1": "+3V3",
+      "2": "GPIO18_BUTTON"
+    },
+    "sch": [
+      0,
+      0
+    ],
+    "place": [
+      33.68,
+      14.79,
+      90.0
+    ],
+    "side": "Bottom",
+    "group": "button"
+  },
+  {
+    "ref": "TP1",
+    "libname": "Connector:TestPoint",
+    "value": "GND",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "lcsc": "",
+    "pins": {
+      "1": "GND"
+    },
+    "sch": [
+      0,
+      0
+    ],
+    "place": [
+      1.2,
+      11.2,
+      0.0
+    ],
+    "side": "Bottom",
+    "group": "test"
+  },
+  {
+    "ref": "TP2",
+    "libname": "Connector:TestPoint",
+    "value": "+3V3",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "lcsc": "",
+    "pins": {
+      "1": "+3V3"
+    },
+    "sch": [
+      0,
+      0
+    ],
+    "place": [
+      25.3,
+      6.3,
+      0.0
+    ],
+    "side": "Bottom",
+    "group": "test"
+  },
+  {
+    "ref": "TP3",
+    "libname": "Connector:TestPoint",
+    "value": "ESP_EN",
+    "footprint": "LX0001:TestPoint_Pad_D0.5mm",
+    "lcsc": "",
+    "pins": {
+      "1": "ESP_EN"
+    },
+    "sch": [
+      0,
+      0
+    ],
+    "place": [
+      25.55,
+      4.65,
+      0.0
+    ],
+    "side": "Bottom",
+    "group": "test"
+  },
+  {
+    "ref": "TP6",
+    "libname": "Connector:TestPoint",
+    "value": "GPIO16",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "lcsc": "",
+    "pins": {
+      "1": "GPIO16"
+    },
+    "sch": [
+      0,
+      0
+    ],
+    "place": [
+      58.7,
+      8.0,
+      0.0
+    ],
+    "side": "Bottom",
+    "group": "test"
+  },
+  {
+    "ref": "TP7",
+    "libname": "Connector:TestPoint",
+    "value": "GPIO17",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "lcsc": "",
+    "pins": {
+      "1": "GPIO17"
+    },
+    "sch": [
+      0,
+      0
+    ],
+    "place": [
+      58.7,
+      11.0,
+      0.0
+    ],
+    "side": "Bottom",
+    "group": "test"
+  },
+  {
+    "ref": "TP8",
+    "libname": "Connector:TestPoint",
+    "value": "+5V_DATA",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "lcsc": "",
+    "pins": {
+      "1": "+5V_DATA"
+    },
+    "sch": [
+      0,
+      0
+    ],
+    "place": [
+      58.7,
+      15.8,
+      0.0
+    ],
+    "side": "Bottom",
+    "group": "test"
+  },
+  {
+    "ref": "TP9",
+    "libname": "Connector:TestPoint",
+    "value": "VSYS",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "lcsc": "",
+    "pins": {
+      "1": "VSYS"
+    },
+    "sch": [
+      0,
+      0
+    ],
+    "place": [
+      33.4,
+      18.35,
+      0.0
+    ],
+    "side": "Bottom",
+    "group": "test"
+  },
+  {
+    "ref": "TP10",
+    "libname": "Connector:TestPoint",
+    "value": "GPIO18_BUTTON",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "lcsc": "",
+    "pins": {
+      "1": "GPIO18_BUTTON"
+    },
+    "sch": [
+      0,
+      0
+    ],
+    "place": [
+      58.7,
+      1.6,
+      0.0
+    ],
+    "side": "Bottom",
+    "group": "test"
+  },
+  {
+    "ref": "TP11",
+    "libname": "Connector:TestPoint",
+    "value": "UART_TX",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "lcsc": "",
+    "pins": {
+      "1": "UART_TX"
+    },
+    "sch": [
+      0,
+      0
+    ],
+    "place": [
+      22.9,
+      9.3,
+      0
+    ],
+    "side": "Bottom",
+    "group": "test"
+  },
+  {
+    "ref": "TP12",
+    "libname": "Connector:TestPoint",
+    "value": "UART_RX",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "lcsc": "",
+    "pins": {
+      "1": "UART_RX"
+    },
+    "sch": [
+      0,
+      0
+    ],
+    "place": [
+      21.5,
+      9.3,
+      0
+    ],
+    "side": "Bottom",
+    "group": "test"
+  }
+]

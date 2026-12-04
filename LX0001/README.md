@@ -1,140 +1,141 @@
 # LX0001
 
-A compact ESP32-S3 controller for addressable LED strips, with two 5V logic
+An ESP32-S3FH4R2 controller for addressable LED strips, with two 5V logic
 outputs, Wi-Fi, native USB and automatic wired-input priority.
+
+This page describes **v2.0.0**, with 4MB in-package flash, 2MB PSRAM and green
+screw terminals. The assembled v1.0.0 revision remains available below.
 
 ## PCB
 
 | | | |
 | --- | --- | --- |
-| [![Isometric top](PCB/v1.0.0/Export/preview-isometric-top.png)](PCB/v1.0.0/Export/preview-isometric-top.png) | [![Isometric underside](PCB/v1.0.0/Export/preview-isometric-bottom.png)](PCB/v1.0.0/Export/preview-isometric-bottom.png) | [![Input end](PCB/v1.0.0/Export/preview-centered-input-end.png)](PCB/v1.0.0/Export/preview-centered-input-end.png) |
-| [![Top](PCB/v1.0.0/Export/preview-top.png)](PCB/v1.0.0/Export/preview-top.png) | [![Bottom](PCB/v1.0.0/Export/preview-bottom.png)](PCB/v1.0.0/Export/preview-bottom.png) | |
-
-### Hardware
+| [![Isometric top](PCB/v2.0.0/Export/preview-isometric-top.png)](PCB/v2.0.0/Export/preview-isometric-top.png) | [![Isometric underside](PCB/v2.0.0/Export/preview-isometric-bottom.png)](PCB/v2.0.0/Export/preview-isometric-bottom.png) | [![Input end](PCB/v2.0.0/Export/preview-centered-input-end.png)](PCB/v2.0.0/Export/preview-centered-input-end.png) |
+| [![Top](PCB/v2.0.0/Export/preview-top.png)](PCB/v2.0.0/Export/preview-top.png) | [![Bottom](PCB/v2.0.0/Export/preview-bottom.png)](PCB/v2.0.0/Export/preview-bottom.png) | |
 
 | Item | Specification |
 | --- | --- |
-| Board | 60 × 20 mm, 4 layers, 1.6 mm FR-4 |
+| Board | 60 × 20mm, 4 layers, 1.6mm FR-4 |
 | Appearance | Black solder mask, white silkscreen, ENIG |
-| MCU | ESP32-S3, external 4 MB flash, no PSRAM |
-| Wireless | 2.4 GHz Wi-Fi with ceramic antenna |
-| Wired input | 5–24V DC; designed for a 5 A continuous strip load, pending thermal validation |
+| MCU | ESP32-S3FH4R2; 4MB Quad-SPI flash and 2MB Quad-SPI PSRAM in-package |
+| Wireless | 2.4GHz Wi-Fi with ceramic antenna |
+| Wired input | 5V–24V DC; 5A strip design target, pending thermal validation |
 | USB | USB-C, native USB 2.0 data and 5V power; no USB PD |
 | LED signals | GPIO16 and GPIO17 translated from 3.3V to 5V |
 | Button | Centered BOOT / GPIO18 user button |
-| Wire connectors | HDGC 2060-452-HDGC, JLCPCB C55251566 |
+| Wire connectors | Green DORABO screw terminals: 2P input C395878, single 4P output C395880 |
 | USB connector | DEALON USB-TYPE-C-018, JLCPCB C2927038 |
-| Mounting | Two 2.2 mm holes for M2 screws |
-| Fabrication | 0.30 mm minimum via drill; assembly on both sides |
+| Mounting | Two 2.2mm holes for M2 screws or enclosure retention |
+| Fabrication | 0.30mm minimum via drill; SMD assembly on both sides, through-hole terminals on top |
 
-USB-C and the two-wire input sit side by side on top at the same end. The two
-output terminals sit at the opposite end. Viewed from above with input on the
-left, input order is **GND, VCC** and output order is **GND, GPIO16, GPIO17, VCC**
-from top to bottom. GPIO17 can be a second data channel or a clock signal,
-depending on firmware and strip type.
+USB-C and the two-wire input sit side by side on top at the same end.
+The four-wire output sits at the opposite end. Viewed from above with input
+on the left, input order is **GND, VCC** and output order is
+**GND, GPIO16, GPIO17, VCC**, from top to bottom. GPIO17 can be a second data
+channel or a clock signal, depending on firmware and strip type.
 
 ### GPIO
 
 | GPIO | Function | Notes |
 | --- | --- | --- |
-| 0 | BOOT button | 10 kΩ pull-up; hold during reset or power-up to enter download mode |
+| 0 | BOOT button | 10kΩ pull-up; hold during reset or power-up to enter download mode |
 | 16 | LED data 1 | Always-enabled 5V level shifting |
 | 17 | LED data 2 / clock | Always-enabled 5V level shifting |
-| 18 | User button | Active-low; shares the BOOT button through isolation diodes |
+| 18 | User button | Active-low; shares BOOT button through isolation diodes |
 | 19 | USB D− | Native USB |
 | 20 | USB D+ | Native USB |
-| 27–32 | External flash | Reserved |
+| 26–32 | In-package memory | Reserved; no external connections |
 | 43 | UART TX | Recovery test pad |
 | 44 | UART RX | Recovery test pad |
-| 45, 46 | Boot straps | Pulled low; reserved |
+| 45 | Unused | Unconnected; factory eFuses select the memory supply |
+| 46 | Boot strap | 10kΩ pull-down |
 | 1, 2, 4, 5, 6, 21 | Unused | Unconnected; no power or data-enable control required |
 
-### Power behavior
-
-- A powered two-wire input supplies both controller and strip and takes
-  priority over USB. USB remains available for data.
-- USB alone automatically powers both the controller and LED output at 5V.
-- A 12V or 24V strip requires a matching wired supply. The board cannot
-  automatically identify a strip's rated voltage and does not convert the
-  output supply to a different strip voltage.
-- USB has no onboard current limiter or power negotiation. Use a regulated
-  5V adapter and cable rated for the controller plus strip load. The USB
-  connector design ceiling is 3 A total, pending thermal validation; it is
-  not a current clamp. Use the wired input for the 5 A strip design target.
-- Both 5V data buffers are always enabled. Hardware pull-downs hold their
-  inputs low during reset. GPIO5, GPIO6 and GPIO21 are unused.
-- Power selection and data-buffer enables require no firmware changes.
-  Firmware still generates the LED data on GPIO16/17.
-
-Firmware is not included. See the [firmware interface](PCB/v1.0.0/Source/firmware-interface.txt)
-for pin assignments and boot recovery. A computer USB port can be used for
-data with wired power present. USB-only strip loading does not enforce host
-enumeration or suspend current budgets.
+Firmware must use the FH4R2 memory configuration: 4MB flash and 2MB Quad-SPI
+PSRAM. See the [firmware interface](PCB/v2.0.0/Source/firmware-interface.txt).
 Hold the button during reset or power-up to enter ROM download mode; pressing
 it alone does not reset a running controller.
 
+### Power behavior
+
+- A powered two-wire input supplies the controller and strip and takes priority
+  over USB. USB remains available for data.
+- USB alone automatically powers the controller and LED output at 5V.
+- A 12V or 24V strip requires a matching wired supply. The board does not
+  identify the strip voltage or convert the output supply to another voltage.
+- USB has no onboard current limiter or power negotiation. Use a regulated
+  5V adapter and cable rated for the total load. The USB design ceiling is 3A
+  total, pending thermal validation; use wired input for the 5A strip target.
+- Power selection and both data-buffer enables work without firmware control.
+  Firmware generates the LED data on GPIO16/17; pull-downs hold data low at reset.
+
+A computer USB port can be used for data with wired power present. USB-only
+strip loading does not enforce host enumeration or suspend current budgets.
+
 ### Manufacturing and status
 
-[Download the JLCPCB release package](PCB/v1.0.0/Export/LX0001-v1.0.0-JLCPCB.zip).
-Upload the Gerber ZIP, BOM and CPL together, using the included
-[order settings](PCB/v1.0.0/Export/JLCPCB-order-settings.txt). The current
-release contains 83 fitted components; L104 is DNP. The component-only estimate
-is $12.32 per board for 100 boards, excluding PCB and assembly costs.
+**v2.0.0 has not been built or electrically qualified.** The earlier v1.0.0
+boards were flashed and tested controlling LEDs over USB-C and 24V power;
+those results do not qualify the new chip package, terminals or enclosure.
+The [first-article checks](PCB/v2.0.0/Source/first-article-validation.txt) cover
+memory, power, 5A thermal performance, USB and RF operation.
 
-The saved design passes ERC, DRC, schematic/PCB parity and the independent
-drill-to-paste check, with zero open connections or mechanical DRC exceptions.
-All routing vias have 0.30 mm drills. Copper-loss estimates include all
-four layers; they are not thermal qualification.
+[Download the JLCPCB package](PCB/v2.0.0/Export/LX0001-v2.0.0-JLCPCB.zip).
+Upload its Gerber ZIP, BOM and CPL together and use the included
+[order settings](PCB/v2.0.0/Export/JLCPCB-order-settings.txt). The saved design
+passes ERC, DRC, schematic/PCB parity and independent manufacturing geometry
+checks with zero open connections. Release checks bind the fabrication files
+and validation evidence to the same PCB. Copper-loss estimates are not thermal
+qualification.
 
-**Status: assembled prototypes tested; production qualification remains open.**
-Received boards have been flashed and tested controlling LEDs with USB-C and
-24V power. Electrical, 5 A thermal, RF, USB and assembly qualification steps
-are recorded in [first-article validation](PCB/v1.0.0/Source/first-article-validation.txt).
+The BOM has **77 fitted components across 45 component codes**; L104 remains
+DNP. The 2026-12-04 component-only estimate is **$10.92 per board at 100 boards**.
+See the [cost summary](PCB/v2.0.0/Source/component-costs-summary.json) for the
+exact snapshot. PCB fabrication, assembly, through-hole soldering, setup,
+shipping and taxes are additional; stock and prices are not reserved.
 
 ## Casing
 
+Two printed PLA parts with a snap closure, screwless PCB retention and an
+integrated BOOT button. Outside dimensions: **63.45 × 26.30 × 15.40mm**.
+The rounded USB opening follows the connector mouth. Screwdriver access is
+from above, and wire entry remains at the ends. Designed for a 0.4mm nozzle
+without supports; verify first-print fit with the assembled v2 PCB.
+
 | Closed | Exploded | Inside / print orientation |
 | --- | --- | --- |
-| [![Closed casing](Enclosure/v1.0.0/Export/Case/case-closed.png)](Enclosure/v1.0.0/Export/Case/case-closed.png) | [![Exploded casing](Enclosure/v1.0.0/Export/Case/case-exploded.png)](Enclosure/v1.0.0/Export/Case/case-exploded.png) | [![Casing inside](Enclosure/v1.0.0/Export/Case/case-inside.png)](Enclosure/v1.0.0/Export/Case/case-inside.png) |
+| [![Closed casing](Enclosure/v2.0.0/Export/Case/case-closed.png)](Enclosure/v2.0.0/Export/Case/case-closed.png) | [![Exploded casing](Enclosure/v2.0.0/Export/Case/case-exploded.png)](Enclosure/v2.0.0/Export/Case/case-exploded.png) | [![Casing inside](Enclosure/v2.0.0/Export/Case/case-inside.png)](Enclosure/v2.0.0/Export/Case/case-inside.png) |
 
-Two printed PLA parts with a snap closure, screwless PCB retention and an
-integrated BOOT button. Outside dimensions: **63.45 × 26.30 × 11.30 mm**.
-The wire-release tabs remain accessible from above.
+[3MF](Enclosure/v2.0.0/Export/Case/LX0001-case-print-layout.3mf) ·
+[SketchUp](Enclosure/v2.0.0/Export/Case/LX0001-case.skp) ·
+[STEP](Enclosure/v2.0.0/Export/Case/LX0001-case-assembly.step) ·
+[Complete package](Enclosure/v2.0.0/Export/LX0001-case.zip) ·
+[Print instructions](Enclosure/v2.0.0/Export/Case/README.md)
 
-[3MF](Enclosure/v1.0.0/Export/Case/LX0001-case-print-layout.3mf) ·
-[SketchUp](Enclosure/v1.0.0/Export/Case/LX0001-case.skp) ·
-[STEP](Enclosure/v1.0.0/Export/Case/LX0001-case-assembly.step) ·
-[Complete package](Enclosure/v1.0.0/Export/LX0001-case.zip) ·
-[Print and assembly instructions](Enclosure/v1.0.0/Export/Case/README.md)
+The v1 enclosure does not fit the taller v2 screw terminals.
 
-### Mechanical reference
+The button center is **(30, 10)mm**. Mounting-hole centers are **(9.5, 8)mm**
+and **(42, 3)mm**, measured from the top-left board corner. Use screw heads
+or standoffs no larger than 4.4mm in diameter. Keep metal away from the antenna
+and provide cable strain relief. The USB mouth projects 1.175mm beyond the
+input board edge. Connector envelopes are recorded in
+[mechanical.json](PCB/v2.0.0/Source/mechanical.json).
 
-The button center is **(30, 10) mm**. Mounting-hole centers are **(9.5, 8) mm**
-and **(42, 3) mm**, measured from the top-left board corner. Use screw heads
-or standoffs no larger than 4.4 mm in diameter. Keep metal away from the
-antenna and provide cable strain relief.
-
-The USB mouth projects 1.175 mm beyond the input edge; the wire-entry face is
-0.75 mm inside that edge. Account for the 1.925 mm difference when designing
-case openings. Exact coordinates and antenna clearance are in
-[mechanical.json](PCB/v1.0.0/Source/mechanical.json).
-
-Connector STEP models are from the **JLCEDA/EasyEDA Official Library**
-([JLCEDA](https://lceda.cn/), [EasyEDA](https://easyeda.com/)). The HDGC model
-is linked to the exact part. C2927038 links to a shared HRO USB model named
-`USB-C_SMD-TYPE-C-31-M-12`. It approximates the DEALON connector; use its
-[manufacturer drawing](PCB/v1.0.0/Assets/io/C2927038_USB-TYPE-C-018.pdf) for enclosure fit.
-Other custom part models may be simplified.
-[Model provenance and alignment](PCB/v1.0.0/Source/connector-model-update.json).
+Custom terminal models are dimensional approximations. The shared USB model
+from the JLCEDA/EasyEDA library also approximates the selected DEALON connector.
+Use manufacturer drawings for enclosure fit; see
+[model provenance](PCB/v2.0.0/Source/connector-models.json) and the
+[USB drawing](PCB/v2.0.0/Assets/io/C2927038_USB-TYPE-C-018.pdf).
 
 ## Files
 
 | | Source | Assets | Export |
 | --- | --- | --- | --- |
-| PCB v1.0.0 | [KiCad project and tools](PCB/v1.0.0/Source/) | [Datasheets and component models](PCB/v1.0.0/Assets/) | [Manufacturing files and renders](PCB/v1.0.0/Export/) |
-| Enclosure v1.0.0 | [Parametric model and tools](Enclosure/v1.0.0/Source/) | [PCB reference models and dimensions](Enclosure/v1.0.0/Assets/) | [Print files, CAD models and renders](Enclosure/v1.0.0/Export/) |
+| PCB v2.0.0 | [KiCad project and tools](PCB/v2.0.0/Source/) | [Datasheets and models](PCB/v2.0.0/Assets/) | [Manufacturing files and renders](PCB/v2.0.0/Export/) |
+| Enclosure v2.0.0 | [Parametric model and tools](Enclosure/v2.0.0/Source/) | [PCB reference models](Enclosure/v2.0.0/Assets/) | [Print files and renders](Enclosure/v2.0.0/Export/) |
+| PCB v1.0.0 | [KiCad project and tools](PCB/v1.0.0/Source/) | [Datasheets and models](PCB/v1.0.0/Assets/) | [Manufacturing files and renders](PCB/v1.0.0/Export/) |
+| Enclosure v1.0.0 | [Parametric model and tools](Enclosure/v1.0.0/Source/) | [PCB reference models](Enclosure/v1.0.0/Assets/) | [Print files and renders](Enclosure/v1.0.0/Export/) |
 
-Open [LX0001.kicad_pro](PCB/v1.0.0/Source/LX0001.kicad_pro) with KiCad 10.
-The saved PCB is the final routed design; development placement/router scripts
-are not a one-command rebuild recipe. See [tool notes](PCB/v1.0.0/Source/tools/README.txt).
-Historical files under `PCB/v1.0.0/Assets/review-history` are not manufacturing inputs.
+Open [LX0001.kicad_pro](PCB/v2.0.0/Source/LX0001.kicad_pro) with KiCad 10.
+The saved native PCB is authoritative; development placement/router scripts
+are not a complete rebuild recipe. See [tool notes](PCB/v2.0.0/Source/tools/README.txt).

@@ -1,0 +1,46 @@
+{
+  "pcb_source": "Enclosure/v2.0.0/Assets/LX0001-assembled-mm.stl",
+  "pcb_source_sha256": "961dd50b3f6734c430412b76536446ef0a65a456cd711da83ba4459274c652ed",
+  "base_source": "base-assembly.stl",
+  "base_source_sha256": "59bab70aefa9d1c6c2ff53281ebb14bc41880a5ad885aa59c3da2db46e59439d",
+  "pcb_source_transform": "Z translation only, 5.198800mm",
+  "glb_mapping_if_available": "(X,-Z,Y)*1000 + (0,0,5.198800); determinant positive",
+  "pcb_glb_sha256": "ee0ec2b70cb73b34284095fda8bb95e35e6863765b96172877958db996702d67",
+  "camera": {
+    "eye": [
+      30.225,
+      -10,
+      110
+    ],
+    "target": [
+      30.225,
+      -10,
+      5
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "parallel_scale_mm": 16.5
+  },
+  "landmarks_xy_mm": {
+    "H1": [
+      9.5,
+      -8
+    ],
+    "H2": [
+      42,
+      -3
+    ],
+    "USB-C": [
+      0,
+      -5.25
+    ],
+    "wire_input": [
+      0,
+      -15.25
+    ]
+  },
+  "image_sha256": "637aabc7964b36b1842b2653b91ace030295c47da5b7a302ba62f030eed549a9"
+}

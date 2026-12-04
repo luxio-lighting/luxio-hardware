@@ -1,0 +1,141 @@
+{
+  "pages": 13,
+  "render_dpi": 120,
+  "pages_visually_reviewed_after_changes": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "pages_pixel_identical_to_previously_reviewed": [
+    5,
+    6,
+    12,
+    13
+  ],
+  "layout_findings": [],
+  "reviewed_changes": [
+    "root note states 4MB flash and 2MB PSRAM",
+    "MCU sheet title fits its frame",
+    "green C395878 two-position input",
+    "single green C395880 four-position output; J4 removed",
+    "SMBJ24A unidirectional avalanche symbol with existing K=VSYS/A=GND mapping and explicit note"
+  ],
+  "J3_pin_map": {
+    "1": "VSYS",
+    "2": "DATA17_OUT",
+    "3": "DATA16_OUT",
+    "4": "GND"
+  },
+  "D3_pin_map": {
+    "1": "VSYS",
+    "2": "GND"
+  },
+  "source_sha256": {
+    "LX0001.kicad_sch": "46ff834371e19f5b7ecfbc93fb7bec539d11eba4fc57d402403bab88d412b69d",
+    "button.kicad_sch": "d9a751fea9071f22495237954cd0b7b59f7a3d6c368443b8d8f35bae0bb1153c",
+    "core.kicad_sch": "bc6f1401b34156d4451e10267f064b7f22f398cc91912bb695d32ebcf933c316",
+    "core_2.kicad_sch": "f211dfc4610d76b547d2877c4eac09e81278a1658012313d56c035c14f13673d",
+    "flash.kicad_sch": "00c915202279d705843f968b1b6b6ddaa25c0e4e1d9c00eb897f20869f7a3571",
+    "mcu.kicad_sch": "aeb1d2ed2c3d0ea2974196a3054139e5cff65e8383717eae9e9b93f6c96f761b",
+    "outputs.kicad_sch": "3fbd82722690acb5347344b74c7fcb81db0454aacff10e29b5678b8dbf02e35f",
+    "power.kicad_sch": "367e37cf5a21002266e5323521c55bb8ac04294f3f2663e50632506f7c2f83a6",
+    "regulators.kicad_sch": "da87b953ddcb6e4182de30dfef3a157783fe2374ea042c4a4eddcf094d7aed5c",
+    "regulators_2.kicad_sch": "5ecff720cc6c87c6d20eeb36d668789e4900a28c0620924d61cba006e4b42746",
+    "rf.kicad_sch": "ebdf86f4d55d7f7b390ed5252d77f616c8b64954b085c9f9c337d8c3ca019310",
+    "test.kicad_sch": "15d59ab2c8b6ea5dce3fe8c2252af967ff2da6a9a594ff46ebd59370da8c0194",
+    "usb.kicad_sch": "86465fe14a056686d024788af8008ff8fb1e1e4e569c0253a5950b2aa46f84a5"
+  },
+  "native_PCB_modified_by_reviewer": false,
+  "scope": "All 13 final schematic pages render identically to the visually reviewed schematic; metadata-only PDF hash change. Electrical, PCB and manufacturing checks are separate release evidence.",
+  "reviewed_schematic_pdf_sha256": "d834de33349a8b2bea6112db3137f58b54adc4f3967f2bd0d350f00bbb1824b9",
+  "final_schematic_pdf_sha256": "bf0615a3078b44cf1ffb40ebd203b8d6125a1e8950c1e2d31c7804c666da11f9",
+  "board_sha256": "26b05afe5ec5695c66389738ab4022d3ab48ddea1d42c7f241ce62a8586f429f",
+  "checked_at_utc": "2026-12-04T00:24:06.966558+00:00",
+  "final_pdf_render_comparison": [
+    {
+      "page": 1,
+      "reviewed_render_sha256": "a36c57254a7614e12203341ce7fbac379d6c4f05155b28381576b4c39ef4ad2c",
+      "final_render_sha256": "a36c57254a7614e12203341ce7fbac379d6c4f05155b28381576b4c39ef4ad2c",
+      "pixel_identical": true
+    },
+    {
+      "page": 2,
+      "reviewed_render_sha256": "46027fceb7e8b5afb09bbdc34c4c46fa9d684209bc6f974184a9e8a4930f49a6",
+      "final_render_sha256": "46027fceb7e8b5afb09bbdc34c4c46fa9d684209bc6f974184a9e8a4930f49a6",
+      "pixel_identical": true
+    },
+    {
+      "page": 3,
+      "reviewed_render_sha256": "3b386710c9a9e41d15ce720d0a5a308ae7f650d0cae8ad7b29092e2e6b89ba2e",
+      "final_render_sha256": "3b386710c9a9e41d15ce720d0a5a308ae7f650d0cae8ad7b29092e2e6b89ba2e",
+      "pixel_identical": true
+    },
+    {
+      "page": 4,
+      "reviewed_render_sha256": "8c9fc9d47106938e56edcb9451375749e172f73dd3b6c65b68f23c2262fb4741",
+      "final_render_sha256": "8c9fc9d47106938e56edcb9451375749e172f73dd3b6c65b68f23c2262fb4741",
+      "pixel_identical": true
+    },
+    {
+      "page": 5,
+      "reviewed_render_sha256": "ae9554eaccafaf8e74b22dd85a71e4fe6da2d78bc5f3531ccd1c3e87afead176",
+      "final_render_sha256": "ae9554eaccafaf8e74b22dd85a71e4fe6da2d78bc5f3531ccd1c3e87afead176",
+      "pixel_identical": true
+    },
+    {
+      "page": 6,
+      "reviewed_render_sha256": "a8467616351e255e491ac623b297ecf45cf846b84e98f7b0056915f90198c961",
+      "final_render_sha256": "a8467616351e255e491ac623b297ecf45cf846b84e98f7b0056915f90198c961",
+      "pixel_identical": true
+    },
+    {
+      "page": 7,
+      "reviewed_render_sha256": "1976848f241926d15e3f423bb858ccae735b97f304aa500f127cea98dd8303b6",
+      "final_render_sha256": "1976848f241926d15e3f423bb858ccae735b97f304aa500f127cea98dd8303b6",
+      "pixel_identical": true
+    },
+    {
+      "page": 8,
+      "reviewed_render_sha256": "a8b0b2c0c2cc48ec43ad2cddc43b81e1100850a420e81e2f824f1345f85c9722",
+      "final_render_sha256": "a8b0b2c0c2cc48ec43ad2cddc43b81e1100850a420e81e2f824f1345f85c9722",
+      "pixel_identical": true
+    },
+    {
+      "page": 9,
+      "reviewed_render_sha256": "59d8ddc1ecf84d10899854d6226557daaef00cbbc9892dd716b0fa8d20209b76",
+      "final_render_sha256": "59d8ddc1ecf84d10899854d6226557daaef00cbbc9892dd716b0fa8d20209b76",
+      "pixel_identical": true
+    },
+    {
+      "page": 10,
+      "reviewed_render_sha256": "1a0fc8992d80dd07379775e3e4d448ed2cf0b21f5bf38f9776209660176bb72e",
+      "final_render_sha256": "1a0fc8992d80dd07379775e3e4d448ed2cf0b21f5bf38f9776209660176bb72e",
+      "pixel_identical": true
+    },
+    {
+      "page": 11,
+      "reviewed_render_sha256": "868d5012cef8cf96f693904704ee72e6bc5a0cccb40e6925a723771f3f0c0b27",
+      "final_render_sha256": "868d5012cef8cf96f693904704ee72e6bc5a0cccb40e6925a723771f3f0c0b27",
+      "pixel_identical": true
+    },
+    {
+      "page": 12,
+      "reviewed_render_sha256": "4015284a87d07f6f568e0a5e00ada36df253b11e2958a60cddf86bc7caf272c5",
+      "final_render_sha256": "4015284a87d07f6f568e0a5e00ada36df253b11e2958a60cddf86bc7caf272c5",
+      "pixel_identical": true
+    },
+    {
+      "page": 13,
+      "reviewed_render_sha256": "4dfbcd07de032d47b6dc270794d0a3ebfc8e76249bc82ecbfd8fd2fa892914cb",
+      "final_render_sha256": "4dfbcd07de032d47b6dc270794d0a3ebfc8e76249bc82ecbfd8fd2fa892914cb",
+      "pixel_identical": true
+    }
+  ],
+  "all_final_pages_pixel_identical": true
+}

@@ -1,0 +1,2572 @@
+{
+  "retrieved_utc": "2026-12-04T00:21:36.829785+00:00",
+  "source": "JLCPCB public component detail API",
+  "components": {
+    "C127620": {
+      "componentCode": "C127620",
+      "componentBrandEn": "Walsin Tech Corp",
+      "componentModelEn": "RFECA3216060A1T",
+      "componentSpecificationEn": "1206",
+      "stockCount": 16113,
+      "overseasStockCount": 16113,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 99,
+          "productPrice": 0.0472
+        },
+        {
+          "startNumber": 100,
+          "endNumber": 299,
+          "productPrice": 0.0369
+        },
+        {
+          "startNumber": 300,
+          "endNumber": 1999,
+          "productPrice": 0.0317
+        },
+        {
+          "startNumber": 2000,
+          "endNumber": 3999,
+          "productPrice": 0.0274
+        },
+        {
+          "startNumber": 4000,
+          "endNumber": 9999,
+          "productPrice": 0.0259
+        },
+        {
+          "startNumber": 10000,
+          "endNumber": -1,
+          "productPrice": 0.0248
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 5,
+      "lossNumber": 4,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 5,
+      "componentLibraryType": "expand",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1808272258_Walsin-Tech-Corp-RFECA3216060A1T_C127620.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C127620",
+      "retrieved_utc": "2026-12-04T00:21:29.316362+00:00"
+    },
+    "C13585": {
+      "componentCode": "C13585",
+      "componentBrandEn": "Samsung Electro-Mechanics",
+      "componentModelEn": "CL31A106KBHNNNE",
+      "componentSpecificationEn": "1206",
+      "stockCount": 3197076,
+      "overseasStockCount": 3197076,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 99,
+          "productPrice": 0.1062
+        },
+        {
+          "startNumber": 100,
+          "endNumber": 299,
+          "productPrice": 0.0835
+        },
+        {
+          "startNumber": 300,
+          "endNumber": 1999,
+          "productPrice": 0.0718
+        },
+        {
+          "startNumber": 2000,
+          "endNumber": 3999,
+          "productPrice": 0.0622
+        },
+        {
+          "startNumber": 4000,
+          "endNumber": 9999,
+          "productPrice": 0.0589
+        },
+        {
+          "startNumber": 10000,
+          "endNumber": -1,
+          "productPrice": 0.0566
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 5,
+      "lossNumber": 4,
+      "largeUsageLossRatio": 0.002,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 5,
+      "componentLibraryType": "base",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL31A106KBHNNNE_C13585.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C13585",
+      "retrieved_utc": "2026-12-04T00:21:29.187726+00:00"
+    },
+    "C14663": {
+      "componentCode": "C14663",
+      "componentBrandEn": "YAGEO",
+      "componentModelEn": "CC0603KRX7R9BB104",
+      "componentSpecificationEn": "0603",
+      "stockCount": 33888151,
+      "overseasStockCount": 33888151,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 999,
+          "productPrice": 0.0051
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": 3999,
+          "productPrice": 0.0039
+        },
+        {
+          "startNumber": 4000,
+          "endNumber": 7999,
+          "productPrice": 0.0033
+        },
+        {
+          "startNumber": 8000,
+          "endNumber": 47999,
+          "productPrice": 0.0029
+        },
+        {
+          "startNumber": 48000,
+          "endNumber": 99999,
+          "productPrice": 0.0025
+        },
+        {
+          "startNumber": 100000,
+          "endNumber": -1,
+          "productPrice": 0.0023
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 20,
+      "lossNumber": 15,
+      "largeUsageLossRatio": 0.005,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 20,
+      "componentLibraryType": "base",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C14663",
+      "retrieved_utc": "2026-12-04T00:21:29.235012+00:00"
+    },
+    "C14890": {
+      "componentCode": "C14890",
+      "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+      "componentModelEn": "0603WAF7322T5E",
+      "componentSpecificationEn": "0603",
+      "stockCount": 158912,
+      "overseasStockCount": 158912,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 999,
+          "productPrice": 0.002
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": 4999,
+          "productPrice": 0.0016
+        },
+        {
+          "startNumber": 5000,
+          "endNumber": 9999,
+          "productPrice": 0.0014
+        },
+        {
+          "startNumber": 10000,
+          "endNumber": 49999,
+          "productPrice": 0.0013
+        },
+        {
+          "startNumber": 50000,
+          "endNumber": 50199,
+          "productPrice": 0.0012
+        },
+        {
+          "startNumber": 50200,
+          "endNumber": -1,
+          "productPrice": 0.0012
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 20,
+      "lossNumber": 10,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 20,
+      "componentLibraryType": "expand",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0603WAF7322T5E_C14890.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C14890",
+      "retrieved_utc": "2026-12-04T00:21:29.202221+00:00"
+    },
+    "C1525": {
+      "componentCode": "C1525",
+      "componentBrandEn": "Samsung Electro-Mechanics",
+      "componentModelEn": "CL05B104KO5NNNC",
+      "componentSpecificationEn": "0402",
+      "stockCount": 35964328,
+      "overseasStockCount": 35964328,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 999,
+          "productPrice": 0.0021
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": 2999,
+          "productPrice": 0.0016
+        },
+        {
+          "startNumber": 3000,
+          "endNumber": 9999,
+          "productPrice": 0.0014
+        },
+        {
+          "startNumber": 10000,
+          "endNumber": 49999,
+          "productPrice": 0.0012
+        },
+        {
+          "startNumber": 50000,
+          "endNumber": 50199,
+          "productPrice": 0.0011
+        },
+        {
+          "startNumber": 50200,
+          "endNumber": -1,
+          "productPrice": 0.0011
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 20,
+      "lossNumber": 15,
+      "largeUsageLossRatio": 0.005,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 20,
+      "componentLibraryType": "base",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KO5NNNC_C1525.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C1525",
+      "retrieved_utc": "2026-12-04T00:21:29.139306+00:00"
+    },
+    "C1549": {
+      "componentCode": "C1549",
+      "componentBrandEn": "FH (Guangdong Fenghua Advanced Tech)",
+      "componentModelEn": "0402CG180J500NT",
+      "componentSpecificationEn": "0402",
+      "stockCount": 781601,
+      "overseasStockCount": 781601,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 999,
+          "productPrice": 0.0018
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": 2999,
+          "productPrice": 0.0014
+        },
+        {
+          "startNumber": 3000,
+          "endNumber": 9999,
+          "productPrice": 0.0011
+        },
+        {
+          "startNumber": 10000,
+          "endNumber": 49999,
+          "productPrice": 0.0009
+        },
+        {
+          "startNumber": 50000,
+          "endNumber": 50199,
+          "productPrice": 0.0008
+        },
+        {
+          "startNumber": 50200,
+          "endNumber": -1,
+          "productPrice": 0.0008
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 20,
+      "lossNumber": 10,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 20,
+      "componentLibraryType": "base",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0402CG180J500NT_C1549.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C1549",
+      "retrieved_utc": "2026-12-04T00:21:29.113229+00:00"
+    },
+    "C18216": {
+      "componentCode": "C18216",
+      "componentBrandEn": "Murata Electronics",
+      "componentModelEn": "LQG15HS2N0S02D",
+      "componentSpecificationEn": "0402",
+      "stockCount": 28894,
+      "overseasStockCount": 28894,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 499,
+          "productPrice": 0.0228
+        },
+        {
+          "startNumber": 500,
+          "endNumber": 1499,
+          "productPrice": 0.0187
+        },
+        {
+          "startNumber": 1500,
+          "endNumber": 9999,
+          "productPrice": 0.0163
+        },
+        {
+          "startNumber": 10000,
+          "endNumber": 19999,
+          "productPrice": 0.0149
+        },
+        {
+          "startNumber": 20000,
+          "endNumber": 49999,
+          "productPrice": 0.0137
+        },
+        {
+          "startNumber": 50000,
+          "endNumber": -1,
+          "productPrice": 0.013
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 20,
+      "lossNumber": 12,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 20,
+      "componentLibraryType": "expand",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Murata-Electronics-LQG15HS2N0S02D_C18216.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C18216",
+      "retrieved_utc": "2026-12-04T00:21:29.222640+00:00"
+    },
+    "C20526": {
+      "componentCode": "C20526",
+      "componentBrandEn": "Jiangsu Changjing Electronics Technology Co., Ltd.",
+      "componentModelEn": "MMBT3904(RANGE:100-300)",
+      "componentSpecificationEn": "SOT-23",
+      "stockCount": 3794672,
+      "overseasStockCount": 3794672,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 499,
+          "productPrice": 0.0104
+        },
+        {
+          "startNumber": 500,
+          "endNumber": 2999,
+          "productPrice": 0.0079
+        },
+        {
+          "startNumber": 3000,
+          "endNumber": 5999,
+          "productPrice": 0.0069
+        },
+        {
+          "startNumber": 6000,
+          "endNumber": 23999,
+          "productPrice": 0.0061
+        },
+        {
+          "startNumber": 24000,
+          "endNumber": 50999,
+          "productPrice": 0.0058
+        },
+        {
+          "startNumber": 51000,
+          "endNumber": -1,
+          "productPrice": 0.0056
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 10,
+      "lossNumber": 5,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 10,
+      "componentLibraryType": "base",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2207041900_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--MMBT3904-RANGE-100-300_C20526.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C20526",
+      "retrieved_utc": "2026-12-04T00:21:29.537998+00:00"
+    },
+    "C2135": {
+      "componentCode": "C2135",
+      "componentBrandEn": "Jiangsu Changjing Electronics Technology Co., Ltd.",
+      "componentModelEn": "BAT54C",
+      "componentSpecificationEn": "SOT-23",
+      "stockCount": 113856,
+      "overseasStockCount": 113856,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 199,
+          "productPrice": 0.025
+        },
+        {
+          "startNumber": 200,
+          "endNumber": 599,
+          "productPrice": 0.02
+        },
+        {
+          "startNumber": 600,
+          "endNumber": 2999,
+          "productPrice": 0.0174
+        },
+        {
+          "startNumber": 3000,
+          "endNumber": 8999,
+          "productPrice": 0.0153
+        },
+        {
+          "startNumber": 9000,
+          "endNumber": 20999,
+          "productPrice": 0.0139
+        },
+        {
+          "startNumber": 21000,
+          "endNumber": -1,
+          "productPrice": 0.0131
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 10,
+      "lossNumber": 5,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 10,
+      "componentLibraryType": "expand",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--BAT54C_C2135.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2135",
+      "retrieved_utc": "2026-12-04T00:21:29.421580+00:00"
+    },
+    "C22775": {
+      "componentCode": "C22775",
+      "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+      "componentModelEn": "0603WAF1000T5E",
+      "componentSpecificationEn": "0603",
+      "stockCount": 14149549,
+      "overseasStockCount": 14149549,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 999,
+          "productPrice": 0.0016
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": 4999,
+          "productPrice": 0.0013
+        },
+        {
+          "startNumber": 5000,
+          "endNumber": 9999,
+          "productPrice": 0.0011
+        },
+        {
+          "startNumber": 10000,
+          "endNumber": 49999,
+          "productPrice": 0.0009
+        },
+        {
+          "startNumber": 50000,
+          "endNumber": 50199,
+          "productPrice": 0.0008
+        },
+        {
+          "startNumber": 50200,
+          "endNumber": -1,
+          "productPrice": 0.0008
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 20,
+      "lossNumber": 10,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 20,
+      "componentLibraryType": "base",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0603WAF1000T5E_C22775.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C22775",
+      "retrieved_utc": "2026-12-04T00:21:29.434171+00:00"
+    },
+    "C23345": {
+      "componentCode": "C23345",
+      "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+      "componentModelEn": "0603WAF220JT5E",
+      "componentSpecificationEn": "0603",
+      "stockCount": 6052839,
+      "overseasStockCount": 6052839,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 999,
+          "productPrice": 0.0014
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": 4999,
+          "productPrice": 0.0011
+        },
+        {
+          "startNumber": 5000,
+          "endNumber": 9999,
+          "productPrice": 0.0009
+        },
+        {
+          "startNumber": 10000,
+          "endNumber": 49999,
+          "productPrice": 0.0008
+        },
+        {
+          "startNumber": 50000,
+          "endNumber": 50199,
+          "productPrice": 0.0007
+        },
+        {
+          "startNumber": 50200,
+          "endNumber": -1,
+          "productPrice": 0.0007
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 20,
+      "lossNumber": 15,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 20,
+      "componentLibraryType": "base",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0603WAF220JT5E_C23345.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C23345",
+      "retrieved_utc": "2026-12-04T00:21:29.454858+00:00"
+    },
+    "C2480": {
+      "componentCode": "C2480",
+      "componentBrandEn": "MDD(Microdiode Semiconductor)",
+      "componentModelEn": "SS14",
+      "componentSpecificationEn": "SMA(DO-214AC)",
+      "stockCount": 865602,
+      "overseasStockCount": 865602,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 499,
+          "productPrice": 0.0192
+        },
+        {
+          "startNumber": 500,
+          "endNumber": 1499,
+          "productPrice": 0.0152
+        },
+        {
+          "startNumber": 1500,
+          "endNumber": 4999,
+          "productPrice": 0.0135
+        },
+        {
+          "startNumber": 5000,
+          "endNumber": 24999,
+          "productPrice": 0.0096
+        },
+        {
+          "startNumber": 25000,
+          "endNumber": 49999,
+          "productPrice": 0.0091
+        },
+        {
+          "startNumber": 50000,
+          "endNumber": -1,
+          "productPrice": 0.0088
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 5,
+      "lossNumber": 10,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 5,
+      "componentLibraryType": "base",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2407101109_MDD-Microdiode-Semiconductor-SS14_C2480.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2480",
+      "retrieved_utc": "2026-12-04T00:21:29.402677+00:00"
+    },
+    "C307331": {
+      "componentCode": "C307331",
+      "componentBrandEn": "Samsung Electro-Mechanics",
+      "componentModelEn": "CL05B104KB54PNC",
+      "componentSpecificationEn": "0402",
+      "stockCount": 19616729,
+      "overseasStockCount": 19616729,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 999,
+          "productPrice": 0.0101
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": 2999,
+          "productPrice": 0.0079
+        },
+        {
+          "startNumber": 3000,
+          "endNumber": 9999,
+          "productPrice": 0.0069
+        },
+        {
+          "startNumber": 10000,
+          "endNumber": 49999,
+          "productPrice": 0.0061
+        },
+        {
+          "startNumber": 50000,
+          "endNumber": 99999,
+          "productPrice": 0.0059
+        },
+        {
+          "startNumber": 100000,
+          "endNumber": -1,
+          "productPrice": 0.0057
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 20,
+      "lossNumber": 12,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 20,
+      "componentLibraryType": "base",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KB54PNC_C307331.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C307331",
+      "retrieved_utc": "2026-12-04T00:21:29.635014+00:00"
+    },
+    "C31850": {
+      "componentCode": "C31850",
+      "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+      "componentModelEn": "0603WAF2202T5E",
+      "componentSpecificationEn": "0603",
+      "stockCount": 1703614,
+      "overseasStockCount": 1703614,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 999,
+          "productPrice": 0.0039
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": 4999,
+          "productPrice": 0.0029
+        },
+        {
+          "startNumber": 5000,
+          "endNumber": 9999,
+          "productPrice": 0.0024
+        },
+        {
+          "startNumber": 10000,
+          "endNumber": 49999,
+          "productPrice": 0.0022
+        },
+        {
+          "startNumber": 50000,
+          "endNumber": 50199,
+          "productPrice": 0.0019
+        },
+        {
+          "startNumber": 50200,
+          "endNumber": -1,
+          "productPrice": 0.0019
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 20,
+      "lossNumber": 10,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 20,
+      "componentLibraryType": "base",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010030_UNI-ROYAL-Uniroyal-Elec-0603WAF2202T5E_C31850.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C31850",
+      "retrieved_utc": "2026-12-04T00:21:29.642660+00:00"
+    },
+    "C32347484": {
+      "componentCode": "C32347484",
+      "componentBrandEn": "Texas Instruments",
+      "componentModelEn": "LMR51410YFDBVR",
+      "componentSpecificationEn": "SOT-23-6",
+      "stockCount": 972,
+      "overseasStockCount": 972,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 9,
+          "productPrice": 1.2062
+        },
+        {
+          "startNumber": 10,
+          "endNumber": 29,
+          "productPrice": 1.1029
+        },
+        {
+          "startNumber": 30,
+          "endNumber": 99,
+          "productPrice": 1.0062
+        },
+        {
+          "startNumber": 100,
+          "endNumber": 499,
+          "productPrice": 0.9341
+        },
+        {
+          "startNumber": 500,
+          "endNumber": 999,
+          "productPrice": 0.9046
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": -1,
+          "productPrice": 0.8899
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 1,
+      "lossNumber": 0,
+      "largeUsageLossRatio": 0.002,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 0,
+      "componentLibraryType": "expand",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": null,
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C32347484",
+      "retrieved_utc": "2026-12-04T00:21:29.623103+00:00"
+    },
+    "C38117": {
+      "componentCode": "C38117",
+      "componentBrandEn": "Sunlord",
+      "componentModelEn": "SWPA4030S100MT",
+      "componentSpecificationEn": "SMD,4x4mm",
+      "stockCount": 52936,
+      "overseasStockCount": 52936,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 99,
+          "productPrice": 0.0479
+        },
+        {
+          "startNumber": 100,
+          "endNumber": 299,
+          "productPrice": 0.0386
+        },
+        {
+          "startNumber": 300,
+          "endNumber": 1999,
+          "productPrice": 0.0336
+        },
+        {
+          "startNumber": 2000,
+          "endNumber": 3999,
+          "productPrice": 0.0251
+        },
+        {
+          "startNumber": 4000,
+          "endNumber": 9999,
+          "productPrice": 0.0238
+        },
+        {
+          "startNumber": 10000,
+          "endNumber": -1,
+          "productPrice": 0.0228
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 5,
+      "lossNumber": 4,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 5,
+      "componentLibraryType": "expand",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2310251551_Sunlord-SWPA4030S100MT_C38117.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C38117",
+      "retrieved_utc": "2026-12-04T00:21:29.666672+00:00"
+    },
+    "C395878": {
+      "componentCode": "C395878",
+      "componentBrandEn": "DORABO",
+      "componentModelEn": "DB125-3.81-2P-GN-S",
+      "componentSpecificationEn": "Plugin,P=3.81mm",
+      "stockCount": 20131,
+      "overseasStockCount": 20131,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 49,
+          "productPrice": 0.2019
+        },
+        {
+          "startNumber": 50,
+          "endNumber": 149,
+          "productPrice": 0.1647
+        },
+        {
+          "startNumber": 150,
+          "endNumber": 999,
+          "productPrice": 0.1488
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": 1999,
+          "productPrice": 0.1028
+        },
+        {
+          "startNumber": 2000,
+          "endNumber": 4999,
+          "productPrice": 0.0939
+        },
+        {
+          "startNumber": 5000,
+          "endNumber": -1,
+          "productPrice": 0.0885
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 2,
+      "lossNumber": 0,
+      "largeUsageLossRatio": 0.002,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 2,
+      "componentLibraryType": "expand",
+      "assemblyProcess": "THT",
+      "assemblyMode": "manualWeld",
+      "assemblyModeBatch": "manualWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304061030_DORABO-DB125-3-81-2P-GN-S_C395878.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C395878",
+      "retrieved_utc": "2026-12-04T00:21:29.661194+00:00"
+    },
+    "C720477": {
+      "componentCode": "C720477",
+      "componentBrandEn": "XUNPU",
+      "componentModelEn": "TS-1088-AR02016",
+      "componentSpecificationEn": "SMD,4x3mm",
+      "stockCount": 594836,
+      "overseasStockCount": 594836,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 99,
+          "productPrice": 0.0505
+        },
+        {
+          "startNumber": 100,
+          "endNumber": 299,
+          "productPrice": 0.0404
+        },
+        {
+          "startNumber": 300,
+          "endNumber": 999,
+          "productPrice": 0.0351
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": 3999,
+          "productPrice": 0.0309
+        },
+        {
+          "startNumber": 4000,
+          "endNumber": 7999,
+          "productPrice": 0.0286
+        },
+        {
+          "startNumber": 8000,
+          "endNumber": -1,
+          "productPrice": 0.0276
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 5,
+      "lossNumber": 4,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 5,
+      "componentLibraryType": "base",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_XUNPU-TS-1088-AR02016_C720477.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C720477",
+      "retrieved_utc": "2026-12-04T00:21:29.804960+00:00"
+    },
+    "C7470946": {
+      "componentCode": "C7470946",
+      "componentBrandEn": "SURGING",
+      "componentModelEn": "SMBJ24A",
+      "componentSpecificationEn": "DO-214AA",
+      "stockCount": 9942,
+      "overseasStockCount": 9942,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 99,
+          "productPrice": 0.0504
+        },
+        {
+          "startNumber": 100,
+          "endNumber": 299,
+          "productPrice": 0.0404
+        },
+        {
+          "startNumber": 300,
+          "endNumber": 2999,
+          "productPrice": 0.0353
+        },
+        {
+          "startNumber": 3000,
+          "endNumber": 5999,
+          "productPrice": 0.0315
+        },
+        {
+          "startNumber": 6000,
+          "endNumber": 8999,
+          "productPrice": 0.0286
+        },
+        {
+          "startNumber": 9000,
+          "endNumber": -1,
+          "productPrice": 0.0271
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 5,
+      "lossNumber": 2,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 5,
+      "componentLibraryType": "expand",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312311931_SURGING-SMBJ24A_C7470946.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C7470946",
+      "retrieved_utc": "2026-12-04T00:21:29.849179+00:00"
+    },
+    "C7519": {
+      "componentCode": "C7519",
+      "componentBrandEn": "STMicroelectronics",
+      "componentModelEn": "USBLC6-2SC6",
+      "componentSpecificationEn": "SOT-23-6L",
+      "stockCount": 10844,
+      "overseasStockCount": 10844,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 49,
+          "productPrice": 0.1764
+        },
+        {
+          "startNumber": 50,
+          "endNumber": 149,
+          "productPrice": 0.1387
+        },
+        {
+          "startNumber": 150,
+          "endNumber": 499,
+          "productPrice": 0.1203
+        },
+        {
+          "startNumber": 500,
+          "endNumber": 2999,
+          "productPrice": 0.1039
+        },
+        {
+          "startNumber": 3000,
+          "endNumber": 5999,
+          "productPrice": 0.0994
+        },
+        {
+          "startNumber": 6000,
+          "endNumber": -1,
+          "productPrice": 0.0967
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 5,
+      "lossNumber": 2,
+      "largeUsageLossRatio": 0.002,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 5,
+      "componentLibraryType": "expand",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121836_STMicroelectronics-USBLC6-2SC6_C7519.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C7519",
+      "retrieved_utc": "2026-12-04T00:21:29.845917+00:00"
+    },
+    "C81598": {
+      "componentCode": "C81598",
+      "componentBrandEn": "ST(Semtech)",
+      "componentModelEn": "1N4148W",
+      "componentSpecificationEn": "SOD-123",
+      "stockCount": 3761213,
+      "overseasStockCount": 3761213,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 499,
+          "productPrice": 0.0123
+        },
+        {
+          "startNumber": 500,
+          "endNumber": 2999,
+          "productPrice": 0.0097
+        },
+        {
+          "startNumber": 3000,
+          "endNumber": 5999,
+          "productPrice": 0.0075
+        },
+        {
+          "startNumber": 6000,
+          "endNumber": 23999,
+          "productPrice": 0.0066
+        },
+        {
+          "startNumber": 24000,
+          "endNumber": 50999,
+          "productPrice": 0.0062
+        },
+        {
+          "startNumber": 51000,
+          "endNumber": -1,
+          "productPrice": 0.006
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 15,
+      "lossNumber": 14,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 15,
+      "componentLibraryType": "base",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1811061725_ST-Semtech-1N4148W_C81598.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C81598",
+      "retrieved_utc": "2026-12-04T00:21:29.890954+00:00"
+    },
+    "C840100": {
+      "componentCode": "C840100",
+      "componentBrandEn": "Texas Instruments",
+      "componentModelEn": "CSD18543Q3A",
+      "componentSpecificationEn": "VSONP-8(3.3x3.3)",
+      "stockCount": 1663,
+      "overseasStockCount": 1663,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 9,
+          "productPrice": 1.2832
+        },
+        {
+          "startNumber": 10,
+          "endNumber": 29,
+          "productPrice": 1.0308
+        },
+        {
+          "startNumber": 30,
+          "endNumber": 99,
+          "productPrice": 0.9046
+        },
+        {
+          "startNumber": 100,
+          "endNumber": 499,
+          "productPrice": 0.7784
+        },
+        {
+          "startNumber": 500,
+          "endNumber": 999,
+          "productPrice": 0.7031
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": -1,
+          "productPrice": 0.6654
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 2,
+      "lossNumber": 0,
+      "largeUsageLossRatio": 0.002,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 2,
+      "componentLibraryType": "expand",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.ti.com/cn/lit/gpn/csd18543q3a",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C840100",
+      "retrieved_utc": "2026-12-04T00:21:29.844668+00:00"
+    },
+    "C122837": {
+      "componentCode": "C122837",
+      "componentBrandEn": "Texas Instruments",
+      "componentModelEn": "TPS22965DSGR",
+      "componentSpecificationEn": "UDFN-8-EP(2x2)",
+      "stockCount": 6646,
+      "overseasStockCount": 6646,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 49,
+          "productPrice": 0.2557
+        },
+        {
+          "startNumber": 50,
+          "endNumber": 149,
+          "productPrice": 0.2029
+        },
+        {
+          "startNumber": 150,
+          "endNumber": 499,
+          "productPrice": 0.1802
+        },
+        {
+          "startNumber": 500,
+          "endNumber": 2999,
+          "productPrice": 0.152
+        },
+        {
+          "startNumber": 3000,
+          "endNumber": 5999,
+          "productPrice": 0.1393
+        },
+        {
+          "startNumber": 6000,
+          "endNumber": -1,
+          "productPrice": 0.1318
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 1,
+      "lossNumber": 0,
+      "largeUsageLossRatio": 0.002,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 0,
+      "componentLibraryType": "expand",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121901_Texas-Instruments-TPS22965DSGR_C122837.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C122837",
+      "retrieved_utc": "2026-12-04T00:21:31.103304+00:00"
+    },
+    "C15849": {
+      "componentCode": "C15849",
+      "componentBrandEn": "Samsung Electro-Mechanics",
+      "componentModelEn": "CL10A105KB8NNNC",
+      "componentSpecificationEn": "0603",
+      "stockCount": 14636293,
+      "overseasStockCount": 14636293,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 499,
+          "productPrice": 0.0087
+        },
+        {
+          "startNumber": 500,
+          "endNumber": 1499,
+          "productPrice": 0.0067
+        },
+        {
+          "startNumber": 1500,
+          "endNumber": 3999,
+          "productPrice": 0.0058
+        },
+        {
+          "startNumber": 4000,
+          "endNumber": 23999,
+          "productPrice": 0.0051
+        },
+        {
+          "startNumber": 24000,
+          "endNumber": 47999,
+          "productPrice": 0.0048
+        },
+        {
+          "startNumber": 48000,
+          "endNumber": -1,
+          "productPrice": 0.0046
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 20,
+      "lossNumber": 10,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 20,
+      "componentLibraryType": "base",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A105KB8NNNC_C15849.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C15849",
+      "retrieved_utc": "2026-12-04T00:21:31.487892+00:00"
+    },
+    "C1588": {
+      "componentCode": "C1588",
+      "componentBrandEn": "Samsung Electro-Mechanics",
+      "componentModelEn": "CL10B102KB8NNNC",
+      "componentSpecificationEn": "0603",
+      "stockCount": 7215731,
+      "overseasStockCount": 7215731,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 499,
+          "productPrice": 0.0054
+        },
+        {
+          "startNumber": 500,
+          "endNumber": 1499,
+          "productPrice": 0.004
+        },
+        {
+          "startNumber": 1500,
+          "endNumber": 3999,
+          "productPrice": 0.0034
+        },
+        {
+          "startNumber": 4000,
+          "endNumber": 23999,
+          "productPrice": 0.003
+        },
+        {
+          "startNumber": 24000,
+          "endNumber": 47999,
+          "productPrice": 0.0028
+        },
+        {
+          "startNumber": 48000,
+          "endNumber": -1,
+          "productPrice": 0.0027
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 20,
+      "lossNumber": 10,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 20,
+      "componentLibraryType": "base",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10B102KB8NNNC_C1588.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C1588",
+      "retrieved_utc": "2026-12-04T00:21:31.664944+00:00"
+    },
+    "C161414": {
+      "componentCode": "C161414",
+      "componentBrandEn": "Murata Electronics",
+      "componentModelEn": "GRM0335C1H1R5BA01D",
+      "componentSpecificationEn": "0201",
+      "stockCount": 301743,
+      "overseasStockCount": 301743,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 999,
+          "productPrice": 0.0045
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": 2999,
+          "productPrice": 0.0035
+        },
+        {
+          "startNumber": 3000,
+          "endNumber": 14999,
+          "productPrice": 0.003
+        },
+        {
+          "startNumber": 15000,
+          "endNumber": 44999,
+          "productPrice": 0.0028
+        },
+        {
+          "startNumber": 45000,
+          "endNumber": 45199,
+          "productPrice": 0.0024
+        },
+        {
+          "startNumber": 45200,
+          "endNumber": -1,
+          "productPrice": 0.0024
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 20,
+      "lossNumber": 10,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 20,
+      "componentLibraryType": "expand",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1811081521_Murata-Electronics-GRM0335C1H1R5BA01D_C161414.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C161414",
+      "retrieved_utc": "2026-12-04T00:21:31.906105+00:00"
+    },
+    "C183158": {
+      "componentCode": "C183158",
+      "componentBrandEn": "SART(Nanjing Sart Tech)",
+      "componentModelEn": "S1206-FA-8.0A",
+      "componentSpecificationEn": "1206",
+      "stockCount": 3108,
+      "overseasStockCount": 3108,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 49,
+          "productPrice": 0.1077
+        },
+        {
+          "startNumber": 50,
+          "endNumber": 149,
+          "productPrice": 0.0846
+        },
+        {
+          "startNumber": 150,
+          "endNumber": 499,
+          "productPrice": 0.0731
+        },
+        {
+          "startNumber": 500,
+          "endNumber": 2499,
+          "productPrice": 0.0645
+        },
+        {
+          "startNumber": 2500,
+          "endNumber": 4999,
+          "productPrice": 0.0564
+        },
+        {
+          "startNumber": 5000,
+          "endNumber": -1,
+          "productPrice": 0.053
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 5,
+      "lossNumber": 4,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 5,
+      "componentLibraryType": "expand",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_SART-Nanjing-Sart-Tech-S1206-FA-8-0A_C183158.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C183158",
+      "retrieved_utc": "2026-12-04T00:21:32.149535+00:00"
+    },
+    "C19702": {
+      "componentCode": "C19702",
+      "componentBrandEn": "Samsung Electro-Mechanics",
+      "componentModelEn": "CL10A106KP8NNNC",
+      "componentSpecificationEn": "0603",
+      "stockCount": 10645388,
+      "overseasStockCount": 10645388,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 199,
+          "productPrice": 0.0111
+        },
+        {
+          "startNumber": 200,
+          "endNumber": 599,
+          "productPrice": 0.0084
+        },
+        {
+          "startNumber": 600,
+          "endNumber": 3999,
+          "productPrice": 0.0072
+        },
+        {
+          "startNumber": 4000,
+          "endNumber": 7999,
+          "productPrice": 0.0063
+        },
+        {
+          "startNumber": 8000,
+          "endNumber": 19999,
+          "productPrice": 0.006
+        },
+        {
+          "startNumber": 20000,
+          "endNumber": -1,
+          "productPrice": 0.0058
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 20,
+      "lossNumber": 10,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 20,
+      "componentLibraryType": "base",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A106KP8NNNC_C19702.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C19702",
+      "retrieved_utc": "2026-12-04T00:21:32.394490+00:00"
+    },
+    "C23186": {
+      "componentCode": "C23186",
+      "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+      "componentModelEn": "0603WAF5101T5E",
+      "componentSpecificationEn": "0603",
+      "stockCount": 15645974,
+      "overseasStockCount": 15645974,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 999,
+          "productPrice": 0.0015
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": 4999,
+          "productPrice": 0.0011
+        },
+        {
+          "startNumber": 5000,
+          "endNumber": 9999,
+          "productPrice": 0.0009
+        },
+        {
+          "startNumber": 10000,
+          "endNumber": 49999,
+          "productPrice": 0.0008
+        },
+        {
+          "startNumber": 50000,
+          "endNumber": 50199,
+          "productPrice": 0.0007
+        },
+        {
+          "startNumber": 50200,
+          "endNumber": -1,
+          "productPrice": 0.0007
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 20,
+      "lossNumber": 10,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 20,
+      "componentLibraryType": "base",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF5101T5E_C23186.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C23186",
+      "retrieved_utc": "2026-12-04T00:21:32.640606+00:00"
+    },
+    "C25744": {
+      "componentCode": "C25744",
+      "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+      "componentModelEn": "0402WGF1002TCE",
+      "componentSpecificationEn": "0402",
+      "stockCount": 26884310,
+      "overseasStockCount": 26884310,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 999,
+          "productPrice": 0.001
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": 2999,
+          "productPrice": 0.0007
+        },
+        {
+          "startNumber": 3000,
+          "endNumber": 9999,
+          "productPrice": 0.0006
+        },
+        {
+          "startNumber": 10000,
+          "endNumber": 49999,
+          "productPrice": 0.0005
+        },
+        {
+          "startNumber": 50000,
+          "endNumber": 50199,
+          "productPrice": 0.0005
+        },
+        {
+          "startNumber": 50200,
+          "endNumber": -1,
+          "productPrice": 0.0005
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 20,
+      "lossNumber": 15,
+      "largeUsageLossRatio": 0.005,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 20,
+      "componentLibraryType": "base",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C25744",
+      "retrieved_utc": "2026-12-04T00:21:32.916943+00:00"
+    },
+    "C25803": {
+      "componentCode": "C25803",
+      "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+      "componentModelEn": "0603WAF1003T5E",
+      "componentSpecificationEn": "0603",
+      "stockCount": 15697010,
+      "overseasStockCount": 15697010,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 999,
+          "productPrice": 0.002
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": 4999,
+          "productPrice": 0.0016
+        },
+        {
+          "startNumber": 5000,
+          "endNumber": 9999,
+          "productPrice": 0.0014
+        },
+        {
+          "startNumber": 10000,
+          "endNumber": 49999,
+          "productPrice": 0.0011
+        },
+        {
+          "startNumber": 50000,
+          "endNumber": 50199,
+          "productPrice": 0.001
+        },
+        {
+          "startNumber": 50200,
+          "endNumber": -1,
+          "productPrice": 0.001
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 20,
+      "lossNumber": 10,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 20,
+      "componentLibraryType": "base",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1003T5E_C25803.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C25803",
+      "retrieved_utc": "2026-12-04T00:21:33.173739+00:00"
+    },
+    "C25804": {
+      "componentCode": "C25804",
+      "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+      "componentModelEn": "0603WAF1002T5E",
+      "componentSpecificationEn": "0603",
+      "stockCount": 51871285,
+      "overseasStockCount": 51871285,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 999,
+          "productPrice": 0.0017
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": 4999,
+          "productPrice": 0.0013
+        },
+        {
+          "startNumber": 5000,
+          "endNumber": 9999,
+          "productPrice": 0.0012
+        },
+        {
+          "startNumber": 10000,
+          "endNumber": 49999,
+          "productPrice": 0.0011
+        },
+        {
+          "startNumber": 50000,
+          "endNumber": 50199,
+          "productPrice": 0.001
+        },
+        {
+          "startNumber": 50200,
+          "endNumber": -1,
+          "productPrice": 0.001
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 20,
+      "lossNumber": 10,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 20,
+      "componentLibraryType": "base",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C25804",
+      "retrieved_utc": "2026-12-04T00:21:33.452747+00:00"
+    },
+    "C25819": {
+      "componentCode": "C25819",
+      "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+      "componentModelEn": "0603WAF4702T5E",
+      "componentSpecificationEn": "0603",
+      "stockCount": 5008280,
+      "overseasStockCount": 5008280,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 999,
+          "productPrice": 0.0036
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": 4999,
+          "productPrice": 0.0032
+        },
+        {
+          "startNumber": 5000,
+          "endNumber": 9999,
+          "productPrice": 0.003
+        },
+        {
+          "startNumber": 10000,
+          "endNumber": 49999,
+          "productPrice": 0.0029
+        },
+        {
+          "startNumber": 50000,
+          "endNumber": 50199,
+          "productPrice": 0.0028
+        },
+        {
+          "startNumber": 50200,
+          "endNumber": -1,
+          "productPrice": 0.0028
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 20,
+      "lossNumber": 10,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 20,
+      "componentLibraryType": "base",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF4702T5E_C25819.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C25819",
+      "retrieved_utc": "2026-12-04T00:21:33.624310+00:00"
+    },
+    "C2927038": {
+      "componentCode": "C2927038",
+      "componentBrandEn": "DEALON",
+      "componentModelEn": "USB-TYPE-C-018",
+      "componentSpecificationEn": "SMD",
+      "stockCount": 163909,
+      "overseasStockCount": 163909,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 99,
+          "productPrice": 0.0636
+        },
+        {
+          "startNumber": 100,
+          "endNumber": 299,
+          "productPrice": 0.0507
+        },
+        {
+          "startNumber": 300,
+          "endNumber": 1499,
+          "productPrice": 0.0441
+        },
+        {
+          "startNumber": 1500,
+          "endNumber": 4499,
+          "productPrice": 0.0394
+        },
+        {
+          "startNumber": 4500,
+          "endNumber": 10499,
+          "productPrice": 0.0354
+        },
+        {
+          "startNumber": 10500,
+          "endNumber": -1,
+          "productPrice": 0.0335
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 1,
+      "lossNumber": 2,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 0,
+      "componentLibraryType": "expand",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201121330_DEALON-USB-TYPE-C-018_C2927038.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2927038",
+      "retrieved_utc": "2026-12-04T00:21:33.877602+00:00"
+    },
+    "C2941042": {
+      "componentCode": "C2941042",
+      "componentBrandEn": "Texas Instruments",
+      "componentModelEn": "LM74700QDBVRQ1",
+      "componentSpecificationEn": "SOT-23-6",
+      "stockCount": 4216,
+      "overseasStockCount": 4216,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 9,
+          "productPrice": 2.6155
+        },
+        {
+          "startNumber": 10,
+          "endNumber": 29,
+          "productPrice": 2.3402
+        },
+        {
+          "startNumber": 30,
+          "endNumber": 99,
+          "productPrice": 2.1681
+        },
+        {
+          "startNumber": 100,
+          "endNumber": 499,
+          "productPrice": 1.937
+        },
+        {
+          "startNumber": 500,
+          "endNumber": 999,
+          "productPrice": 1.8584
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": -1,
+          "productPrice": 1.824
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 2,
+      "lossNumber": 0,
+      "largeUsageLossRatio": 0.002,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 2,
+      "componentLibraryType": "expand",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302220108_Texas-Instruments-LM74700QDBVRQ1_C2941042.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2941042",
+      "retrieved_utc": "2026-12-04T00:21:34.131832+00:00"
+    },
+    "C3013940": {
+      "componentCode": "C3013940",
+      "componentBrandEn": "Espressif Systems",
+      "componentModelEn": "ESP32-S3FH4R2",
+      "componentSpecificationEn": "QFN-56(7x7)",
+      "stockCount": 4495,
+      "overseasStockCount": 4495,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 9,
+          "productPrice": 3.2955
+        },
+        {
+          "startNumber": 10,
+          "endNumber": 29,
+          "productPrice": 2.8826
+        },
+        {
+          "startNumber": 30,
+          "endNumber": 99,
+          "productPrice": 2.6728
+        },
+        {
+          "startNumber": 100,
+          "endNumber": 499,
+          "productPrice": 2.391
+        },
+        {
+          "startNumber": 500,
+          "endNumber": 999,
+          "productPrice": 2.2894
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": -1,
+          "productPrice": 2.2451
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 1,
+      "lossNumber": 0,
+      "largeUsageLossRatio": 0.002,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 0,
+      "componentLibraryType": "expand",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410301608_Espressif-Systems-ESP32-S3FH4R2_C3013940.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C3013940",
+      "retrieved_utc": "2026-12-04T00:21:34.396262+00:00"
+    },
+    "C395880": {
+      "componentCode": "C395880",
+      "componentBrandEn": "DORABO",
+      "componentModelEn": "DB125-3.81-4P-GN-S",
+      "componentSpecificationEn": "Plugin,P=3.81mm",
+      "stockCount": 50020,
+      "overseasStockCount": 50020,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 49,
+          "productPrice": 0.3888
+        },
+        {
+          "startNumber": 50,
+          "endNumber": 149,
+          "productPrice": 0.3147
+        },
+        {
+          "startNumber": 150,
+          "endNumber": 499,
+          "productPrice": 0.2786
+        },
+        {
+          "startNumber": 500,
+          "endNumber": 2499,
+          "productPrice": 0.189
+        },
+        {
+          "startNumber": 2500,
+          "endNumber": 4999,
+          "productPrice": 0.1801
+        },
+        {
+          "startNumber": 5000,
+          "endNumber": -1,
+          "productPrice": 0.1748
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 2,
+      "lossNumber": 0,
+      "largeUsageLossRatio": 0.002,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 2,
+      "componentLibraryType": "expand",
+      "assemblyProcess": "THT",
+      "assemblyMode": "manualWeld",
+      "assemblyModeBatch": "manualWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304061030_DORABO-DB125-3-81-4P-GN-S_C395880.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C395880",
+      "retrieved_utc": "2026-12-04T00:21:34.644695+00:00"
+    },
+    "C45783": {
+      "componentCode": "C45783",
+      "componentBrandEn": "Samsung Electro-Mechanics",
+      "componentModelEn": "CL21A226MAQNNNE",
+      "componentSpecificationEn": "0805",
+      "stockCount": 4593698,
+      "overseasStockCount": 4593698,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 199,
+          "productPrice": 0.0928
+        },
+        {
+          "startNumber": 200,
+          "endNumber": 599,
+          "productPrice": 0.0731
+        },
+        {
+          "startNumber": 600,
+          "endNumber": 1999,
+          "productPrice": 0.063
+        },
+        {
+          "startNumber": 2000,
+          "endNumber": 9999,
+          "productPrice": 0.0548
+        },
+        {
+          "startNumber": 10000,
+          "endNumber": 19999,
+          "productPrice": 0.0518
+        },
+        {
+          "startNumber": 20000,
+          "endNumber": -1,
+          "productPrice": 0.0499
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 5,
+      "lossNumber": 4,
+      "largeUsageLossRatio": 0.002,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 5,
+      "componentLibraryType": "base",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A226MAQNNNE_C45783.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C45783",
+      "retrieved_utc": "2026-12-04T00:21:35.023034+00:00"
+    },
+    "C52923": {
+      "componentCode": "C52923",
+      "componentBrandEn": "Samsung Electro-Mechanics",
+      "componentModelEn": "CL05A105KA5NQNC",
+      "componentSpecificationEn": "0402",
+      "stockCount": 9613522,
+      "overseasStockCount": 9613522,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 999,
+          "productPrice": 0.0047
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": 2999,
+          "productPrice": 0.0035
+        },
+        {
+          "startNumber": 3000,
+          "endNumber": 9999,
+          "productPrice": 0.003
+        },
+        {
+          "startNumber": 10000,
+          "endNumber": 49999,
+          "productPrice": 0.0026
+        },
+        {
+          "startNumber": 50000,
+          "endNumber": 99999,
+          "productPrice": 0.0025
+        },
+        {
+          "startNumber": 100000,
+          "endNumber": -1,
+          "productPrice": 0.0023
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 20,
+      "lossNumber": 12,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 20,
+      "componentLibraryType": "base",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05A105KA5NQNC_C52923.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C52923",
+      "retrieved_utc": "2026-12-04T00:21:35.268572+00:00"
+    },
+    "C57269": {
+      "componentCode": "C57269",
+      "componentBrandEn": "Sunlord",
+      "componentModelEn": "SWPA4030S4R7MT",
+      "componentSpecificationEn": "SMD,4x4mm",
+      "stockCount": 33012,
+      "overseasStockCount": 33012,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 99,
+          "productPrice": 0.0531
+        },
+        {
+          "startNumber": 100,
+          "endNumber": 299,
+          "productPrice": 0.0433
+        },
+        {
+          "startNumber": 300,
+          "endNumber": 1999,
+          "productPrice": 0.0384
+        },
+        {
+          "startNumber": 2000,
+          "endNumber": 3999,
+          "productPrice": 0.0312
+        },
+        {
+          "startNumber": 4000,
+          "endNumber": 9999,
+          "productPrice": 0.0282
+        },
+        {
+          "startNumber": 10000,
+          "endNumber": -1,
+          "productPrice": 0.0268
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 5,
+      "lossNumber": 5,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 5,
+      "componentLibraryType": "expand",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2310251551_Sunlord-SWPA4030S4R7MT_C57269.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C57269",
+      "retrieved_utc": "2026-12-04T00:21:35.525633+00:00"
+    },
+    "C655034": {
+      "componentCode": "C655034",
+      "componentBrandEn": "HD",
+      "componentModelEn": "7B040000M01",
+      "componentSpecificationEn": "SMD3225-4P",
+      "stockCount": 2569,
+      "overseasStockCount": 2569,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 99,
+          "productPrice": 0.0682
+        },
+        {
+          "startNumber": 100,
+          "endNumber": 299,
+          "productPrice": 0.0533
+        },
+        {
+          "startNumber": 300,
+          "endNumber": 2999,
+          "productPrice": 0.0459
+        },
+        {
+          "startNumber": 3000,
+          "endNumber": 5999,
+          "productPrice": 0.0433
+        },
+        {
+          "startNumber": 6000,
+          "endNumber": 8999,
+          "productPrice": 0.0389
+        },
+        {
+          "startNumber": 9000,
+          "endNumber": -1,
+          "productPrice": 0.0366
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 5,
+      "lossNumber": 4,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 5,
+      "componentLibraryType": "expand",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2202231630_HD-7B040000M01_C655034.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C655034",
+      "retrieved_utc": "2026-12-04T00:21:35.888683+00:00"
+    },
+    "C7484": {
+      "componentCode": "C7484",
+      "componentBrandEn": "Texas Instruments",
+      "componentModelEn": "SN74AHCT1G125DBVR",
+      "componentSpecificationEn": "SOT-23-5",
+      "stockCount": 22138,
+      "overseasStockCount": 22138,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 49,
+          "productPrice": 0.1338
+        },
+        {
+          "startNumber": 50,
+          "endNumber": 149,
+          "productPrice": 0.1084
+        },
+        {
+          "startNumber": 150,
+          "endNumber": 499,
+          "productPrice": 0.0956
+        },
+        {
+          "startNumber": 500,
+          "endNumber": 2999,
+          "productPrice": 0.0861
+        },
+        {
+          "startNumber": 3000,
+          "endNumber": 5999,
+          "productPrice": 0.0736
+        },
+        {
+          "startNumber": 6000,
+          "endNumber": -1,
+          "productPrice": 0.0699
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 5,
+      "lossNumber": 2,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 5,
+      "componentLibraryType": "expand",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1809192136_Texas-Instruments-SN74AHCT1G125DBVR_C7484.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C7484",
+      "retrieved_utc": "2026-12-04T00:21:36.143151+00:00"
+    },
+    "C84817": {
+      "componentCode": "C84817",
+      "componentBrandEn": "XI'AN Aerosemi Tech",
+      "componentModelEn": "MT3608",
+      "componentSpecificationEn": "SOT-23-6",
+      "stockCount": 125074,
+      "overseasStockCount": 125074,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 9,
+          "productPrice": 0.0546
+        },
+        {
+          "startNumber": 10,
+          "endNumber": 29,
+          "productPrice": 0.0479
+        },
+        {
+          "startNumber": 30,
+          "endNumber": 99,
+          "productPrice": 0.0445
+        },
+        {
+          "startNumber": 100,
+          "endNumber": 499,
+          "productPrice": 0.0415
+        },
+        {
+          "startNumber": 500,
+          "endNumber": 999,
+          "productPrice": 0.0405
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": -1,
+          "productPrice": 0.0399
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 5,
+      "lossNumber": 1,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 5,
+      "componentLibraryType": "expand",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1811151539_XI-AN-Aerosemi-Tech-MT3608_C84817.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C84817",
+      "retrieved_utc": "2026-12-04T00:21:36.301030+00:00"
+    },
+    "C913699": {
+      "componentCode": "C913699",
+      "componentBrandEn": "Murata Electronics",
+      "componentModelEn": "LQW15AN24NH00D",
+      "componentSpecificationEn": "0402",
+      "stockCount": 2630,
+      "overseasStockCount": 2630,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 49,
+          "productPrice": 0.1182
+        },
+        {
+          "startNumber": 50,
+          "endNumber": 149,
+          "productPrice": 0.0946
+        },
+        {
+          "startNumber": 150,
+          "endNumber": 499,
+          "productPrice": 0.0828
+        },
+        {
+          "startNumber": 500,
+          "endNumber": 2499,
+          "productPrice": 0.074
+        },
+        {
+          "startNumber": 2500,
+          "endNumber": 4999,
+          "productPrice": 0.0669
+        },
+        {
+          "startNumber": 5000,
+          "endNumber": -1,
+          "productPrice": 0.0633
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 5,
+      "lossNumber": 4,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 5,
+      "componentLibraryType": "expand",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Murata-Electronics-LQW15AN24NH00D_C913699.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C913699",
+      "retrieved_utc": "2026-12-04T00:21:36.574523+00:00"
+    },
+    "C98043": {
+      "componentCode": "C98043",
+      "componentBrandEn": "Murata Electronics",
+      "componentModelEn": "LQP03TN2N7B02D",
+      "componentSpecificationEn": "0201",
+      "stockCount": 45093,
+      "overseasStockCount": 45093,
+      "prices": [
+        {
+          "startNumber": 1,
+          "endNumber": 999,
+          "productPrice": 0.0166
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": 2999,
+          "productPrice": 0.0135
+        },
+        {
+          "startNumber": 3000,
+          "endNumber": 29999,
+          "productPrice": 0.0118
+        },
+        {
+          "startNumber": 30000,
+          "endNumber": 59999,
+          "productPrice": 0.0108
+        },
+        {
+          "startNumber": 60000,
+          "endNumber": 89999,
+          "productPrice": 0.0099
+        },
+        {
+          "startNumber": 90000,
+          "endNumber": -1,
+          "productPrice": 0.0094
+        }
+      ],
+      "buyPrices": null,
+      "jlcPrices": null,
+      "leastNumber": 20,
+      "lossNumber": 10,
+      "largeUsageLossRatio": 0.004,
+      "minPurchaseNum": 1,
+      "leastPatchNumber": 20,
+      "componentLibraryType": "expand",
+      "assemblyProcess": "SMT",
+      "assemblyMode": "smtWeld",
+      "assemblyModeBatch": "smtWeld",
+      "specialComponentFee": 0.0,
+      "orderInstructionEnglish": "",
+      "componentStatus": "yes",
+      "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Murata-Electronics-LQP03TN2N7B02D_C98043.pdf",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C98043",
+      "retrieved_utc": "2026-12-04T00:21:36.825318+00:00"
+    }
+  },
+  "fetch_errors": {}
+}

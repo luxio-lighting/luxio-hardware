@@ -1,0 +1,8 @@
+PASS: independent drill / solder-paste geometry check.
+Board: /Users/emile/Git/@luxio-lighting/luxio-hardware/LX0001/PCB/v2.0.0/Source/LX0001.kicad_pcb
+SHA256: 26b05afe5ec5695c66389738ab4022d3ab48ddea1d42c7f241ce62a8586f429f
+182 drilled items (168 vias), 299 paste apertures, 54418 comparisons.
+Via-in-paste allowlist: empty. Net equality does not suppress any intersection.
+Minimum routing-via drill/paste clearance: 0.100 mm (1nm numerical allowance).
+Reviewed connector pin-in-paste slots: 4. These are J1 component stakes, not routing vias.
+Violations: 0.

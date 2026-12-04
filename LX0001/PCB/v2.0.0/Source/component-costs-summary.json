@@ -1,0 +1,704 @@
+{
+  "model": "LX0001",
+  "revision": "v2.0.0",
+  "retrieved_utc": "2026-12-04T00:21:36.829785+00:00",
+  "currency": "USD",
+  "board_quantity": 100,
+  "price_basis": "JLCPCB public prices tier covering fitted quantity per board \u00d7100; no inventory account discounts or bundled assembler pricing.",
+  "fitted_parts_per_board": 77,
+  "unique_fitted_component_codes": 45,
+  "component_total_usd_for_100_boards": 1092.09,
+  "component_cost_per_board_usd": 10.9209,
+  "complete_prices": true,
+  "unknown_prices": [],
+  "fetch_errors": {},
+  "stock_shortages": [],
+  "all_required_parts_in_stock": true,
+  "excluded_costs": [
+    "bare PCB fabrication",
+    "SMT assembly",
+    "extended-part loading/setup fees",
+    "THT insertion and manual/wave soldering",
+    "stencil/tooling/fixtures",
+    "assembly wastage and spare components",
+    "MOQ/pack quantity uplift",
+    "shipping",
+    "taxes",
+    "testing/programming"
+  ],
+  "tht_connectors": {
+    "parts": [
+      {
+        "ref": "J2",
+        "lcsc": "C395878",
+        "quantity_per_board": 1
+      },
+      {
+        "ref": "J3",
+        "lcsc": "C395880",
+        "quantity_per_board": 1
+      }
+    ],
+    "quantity_per_board": 2,
+    "jlc_api_process": "THT",
+    "jlc_api_mode": "manualWeld",
+    "fee": "Excluded; no fee estimate. Use final JLCPCB Standard PCBA quotation."
+  },
+  "overrides": {},
+  "removed_refs": [
+    "C110",
+    "J4",
+    "R102",
+    "R105",
+    "R110",
+    "U10"
+  ],
+  "excluded_references": [
+    {
+      "ref": "L104",
+      "value": "DNP 0R antenna tune",
+      "reason": "DNP"
+    },
+    {
+      "ref": "TP1",
+      "value": "GND",
+      "reason": "PCB feature, no purchased part"
+    },
+    {
+      "ref": "TP2",
+      "value": "+3V3",
+      "reason": "PCB feature, no purchased part"
+    },
+    {
+      "ref": "TP3",
+      "value": "ESP_EN",
+      "reason": "PCB feature, no purchased part"
+    },
+    {
+      "ref": "TP6",
+      "value": "GPIO16",
+      "reason": "PCB feature, no purchased part"
+    },
+    {
+      "ref": "TP7",
+      "value": "GPIO17",
+      "reason": "PCB feature, no purchased part"
+    },
+    {
+      "ref": "TP8",
+      "value": "+5V_DATA",
+      "reason": "PCB feature, no purchased part"
+    },
+    {
+      "ref": "TP9",
+      "value": "VSYS",
+      "reason": "PCB feature, no purchased part"
+    },
+    {
+      "ref": "TP10",
+      "value": "GPIO18_BUTTON",
+      "reason": "PCB feature, no purchased part"
+    },
+    {
+      "ref": "TP11",
+      "value": "UART_TX",
+      "reason": "PCB feature, no purchased part"
+    },
+    {
+      "ref": "TP12",
+      "value": "UART_RX",
+      "reason": "PCB feature, no purchased part"
+    }
+  ],
+  "fitted_manifest": [
+    {
+      "ref": "ANT1",
+      "lcsc": "C127620",
+      "value": "RFECA3216060A1T",
+      "side": "Top"
+    },
+    {
+      "ref": "C10",
+      "lcsc": "C45783",
+      "value": "22uF 25V",
+      "side": "Bottom"
+    },
+    {
+      "ref": "C100",
+      "lcsc": "C19702",
+      "value": "10uF 10V",
+      "side": "Bottom"
+    },
+    {
+      "ref": "C101",
+      "lcsc": "C1525",
+      "value": "100nF 16V",
+      "side": "Top"
+    },
+    {
+      "ref": "C102",
+      "lcsc": "C1525",
+      "value": "100nF 16V",
+      "side": "Top"
+    },
+    {
+      "ref": "C103",
+      "lcsc": "C1525",
+      "value": "100nF 16V",
+      "side": "Top"
+    },
+    {
+      "ref": "C104",
+      "lcsc": "C1525",
+      "value": "100nF 16V",
+      "side": "Top"
+    },
+    {
+      "ref": "C105",
+      "lcsc": "C1525",
+      "value": "100nF 16V",
+      "side": "Top"
+    },
+    {
+      "ref": "C106",
+      "lcsc": "C52923",
+      "value": "1uF 25V",
+      "side": "Top"
+    },
+    {
+      "ref": "C107",
+      "lcsc": "C19702",
+      "value": "10uF 10V",
+      "side": "Top"
+    },
+    {
+      "ref": "C108",
+      "lcsc": "C1525",
+      "value": "100nF 16V",
+      "side": "Top"
+    },
+    {
+      "ref": "C109",
+      "lcsc": "C52923",
+      "value": "1uF 25V",
+      "side": "Bottom"
+    },
+    {
+      "ref": "C11",
+      "lcsc": "C45783",
+      "value": "22uF 25V",
+      "side": "Bottom"
+    },
+    {
+      "ref": "C111",
+      "lcsc": "C52923",
+      "value": "1uF 25V",
+      "side": "Bottom"
+    },
+    {
+      "ref": "C112",
+      "lcsc": "C1549",
+      "value": "18pF 50V C0G",
+      "side": "Top"
+    },
+    {
+      "ref": "C113",
+      "lcsc": "C1549",
+      "value": "18pF 50V C0G",
+      "side": "Top"
+    },
+    {
+      "ref": "C114",
+      "lcsc": "C161414",
+      "value": "1.5pF 50V C0G",
+      "side": "Top"
+    },
+    {
+      "ref": "C115",
+      "lcsc": "C161414",
+      "value": "1.5pF 50V C0G",
+      "side": "Top"
+    },
+    {
+      "ref": "C12",
+      "lcsc": "C45783",
+      "value": "22uF 25V",
+      "side": "Top"
+    },
+    {
+      "ref": "C13",
+      "lcsc": "C45783",
+      "value": "22uF 25V",
+      "side": "Top"
+    },
+    {
+      "ref": "C14",
+      "lcsc": "C14663",
+      "value": "100nF 50V",
+      "side": "Bottom"
+    },
+    {
+      "ref": "C17",
+      "lcsc": "C14663",
+      "value": "100nF 50V",
+      "side": "Top"
+    },
+    {
+      "ref": "C18",
+      "lcsc": "C1588",
+      "value": "1nF 50V",
+      "side": "Bottom"
+    },
+    {
+      "ref": "C5",
+      "lcsc": "C307331",
+      "value": "100nF 50V",
+      "side": "Top"
+    },
+    {
+      "ref": "C6",
+      "lcsc": "C15849",
+      "value": "1uF 50V",
+      "side": "Bottom"
+    },
+    {
+      "ref": "C7",
+      "lcsc": "C307331",
+      "value": "100nF 50V",
+      "side": "Bottom"
+    },
+    {
+      "ref": "C8",
+      "lcsc": "C13585",
+      "value": "10uF 50V",
+      "side": "Bottom"
+    },
+    {
+      "ref": "C9",
+      "lcsc": "C14663",
+      "value": "100nF 50V",
+      "side": "Bottom"
+    },
+    {
+      "ref": "D1",
+      "lcsc": "C81598",
+      "value": "1N4148W",
+      "side": "Bottom"
+    },
+    {
+      "ref": "D2",
+      "lcsc": "C2480",
+      "value": "SS14",
+      "side": "Bottom"
+    },
+    {
+      "ref": "D3",
+      "lcsc": "C7470946",
+      "value": "SMBJ24A",
+      "side": "Top"
+    },
+    {
+      "ref": "D4",
+      "lcsc": "C2135",
+      "value": "BAT54C",
+      "side": "Bottom"
+    },
+    {
+      "ref": "F1",
+      "lcsc": "C183158",
+      "value": "8A 32V",
+      "side": "Top"
+    },
+    {
+      "ref": "J1",
+      "lcsc": "C2927038",
+      "value": "USB-TYPE-C-018",
+      "side": "Top"
+    },
+    {
+      "ref": "J2",
+      "lcsc": "C395878",
+      "value": "DB125-3.81-2P-GN-S",
+      "side": "Top"
+    },
+    {
+      "ref": "J3",
+      "lcsc": "C395880",
+      "value": "DB125-3.81-4P-GN-S",
+      "side": "Top"
+    },
+    {
+      "ref": "L1",
+      "lcsc": "C38117",
+      "value": "10uH 1.5A Isat1.95A",
+      "side": "Bottom"
+    },
+    {
+      "ref": "L100",
+      "lcsc": "C18216",
+      "value": "2nH 900mA",
+      "side": "Top"
+    },
+    {
+      "ref": "L101",
+      "lcsc": "C913699",
+      "value": "24nH",
+      "side": "Top"
+    },
+    {
+      "ref": "L102",
+      "lcsc": "C98043",
+      "value": "2.7nH",
+      "side": "Top"
+    },
+    {
+      "ref": "L2",
+      "lcsc": "C57269",
+      "value": "4.7uH 2A Isat2.9A",
+      "side": "Bottom"
+    },
+    {
+      "ref": "Q1",
+      "lcsc": "C840100",
+      "value": "CSD18543Q3A",
+      "side": "Top"
+    },
+    {
+      "ref": "Q2",
+      "lcsc": "C20526",
+      "value": "MMBT3904",
+      "side": "Top"
+    },
+    {
+      "ref": "Q3",
+      "lcsc": "C840100",
+      "value": "CSD18543Q3A",
+      "side": "Bottom"
+    },
+    {
+      "ref": "R1",
+      "lcsc": "C23186",
+      "value": "5.1k",
+      "side": "Top"
+    },
+    {
+      "ref": "R10",
+      "lcsc": "C25803",
+      "value": "100k",
+      "side": "Bottom"
+    },
+    {
+      "ref": "R100",
+      "lcsc": "C25744",
+      "value": "10k",
+      "side": "Top"
+    },
+    {
+      "ref": "R101",
+      "lcsc": "C25744",
+      "value": "10k",
+      "side": "Top"
+    },
+    {
+      "ref": "R103",
+      "lcsc": "C25744",
+      "value": "10k",
+      "side": "Bottom"
+    },
+    {
+      "ref": "R12",
+      "lcsc": "C25819",
+      "value": "47k",
+      "side": "Top"
+    },
+    {
+      "ref": "R13",
+      "lcsc": "C25803",
+      "value": "100k",
+      "side": "Bottom"
+    },
+    {
+      "ref": "R14",
+      "lcsc": "C14890",
+      "value": "73.2k",
+      "side": "Bottom"
+    },
+    {
+      "ref": "R15",
+      "lcsc": "C25804",
+      "value": "10k",
+      "side": "Bottom"
+    },
+    {
+      "ref": "R16",
+      "lcsc": "C22775",
+      "value": "100",
+      "side": "Bottom"
+    },
+    {
+      "ref": "R17",
+      "lcsc": "C25803",
+      "value": "100k",
+      "side": "Bottom"
+    },
+    {
+      "ref": "R18",
+      "lcsc": "C25803",
+      "value": "100k",
+      "side": "Bottom"
+    },
+    {
+      "ref": "R2",
+      "lcsc": "C23186",
+      "value": "5.1k",
+      "side": "Bottom"
+    },
+    {
+      "ref": "R22",
+      "lcsc": "C25803",
+      "value": "100k",
+      "side": "Bottom"
+    },
+    {
+      "ref": "R23",
+      "lcsc": "C31850",
+      "value": "22k",
+      "side": "Bottom"
+    },
+    {
+      "ref": "R24",
+      "lcsc": "C25804",
+      "value": "10k",
+      "side": "Bottom"
+    },
+    {
+      "ref": "R27",
+      "lcsc": "C22775",
+      "value": "100",
+      "side": "Bottom"
+    },
+    {
+      "ref": "R28",
+      "lcsc": "C25803",
+      "value": "100k",
+      "side": "Bottom"
+    },
+    {
+      "ref": "R29",
+      "lcsc": "C25803",
+      "value": "100k",
+      "side": "Bottom"
+    },
+    {
+      "ref": "R3",
+      "lcsc": "C23345",
+      "value": "22",
+      "side": "Top"
+    },
+    {
+      "ref": "R30",
+      "lcsc": "C25804",
+      "value": "10k",
+      "side": "Bottom"
+    },
+    {
+      "ref": "R4",
+      "lcsc": "C23345",
+      "value": "22",
+      "side": "Top"
+    },
+    {
+      "ref": "SW1",
+      "lcsc": "C720477",
+      "value": "TS-1088-AR02016",
+      "side": "Top"
+    },
+    {
+      "ref": "U1",
+      "lcsc": "C3013940",
+      "value": "ESP32-S3FH4R2",
+      "side": "Top"
+    },
+    {
+      "ref": "U2",
+      "lcsc": "C7519",
+      "value": "USBLC6-2SC6",
+      "side": "Bottom"
+    },
+    {
+      "ref": "U3",
+      "lcsc": "C2941042",
+      "value": "LM74700QDBVRQ1",
+      "side": "Bottom"
+    },
+    {
+      "ref": "U4",
+      "lcsc": "C122837",
+      "value": "TPS22965DSGR",
+      "side": "Bottom"
+    },
+    {
+      "ref": "U5",
+      "lcsc": "C2941042",
+      "value": "LM74700QDBVRQ1",
+      "side": "Bottom"
+    },
+    {
+      "ref": "U6",
+      "lcsc": "C32347484",
+      "value": "LMR51410YFDBVR",
+      "side": "Bottom"
+    },
+    {
+      "ref": "U7",
+      "lcsc": "C84817",
+      "value": "MT3608",
+      "side": "Bottom"
+    },
+    {
+      "ref": "U8",
+      "lcsc": "C7484",
+      "value": "SN74AHCT1G125DBVR",
+      "side": "Bottom"
+    },
+    {
+      "ref": "U9",
+      "lcsc": "C7484",
+      "value": "SN74AHCT1G125DBVR",
+      "side": "Bottom"
+    },
+    {
+      "ref": "Y1",
+      "lcsc": "C655034",
+      "value": "40MHz 12pF 10ppm",
+      "side": "Top"
+    }
+  ],
+  "source_urls": [
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C122837",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C127620",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C13585",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C14663",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C14890",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C1525",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C1549",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C15849",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C1588",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C161414",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C18216",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C183158",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C19702",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C20526",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2135",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C22775",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C23186",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C23345",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2480",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C25744",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C25803",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C25804",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C25819",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2927038",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2941042",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C3013940",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C307331",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C31850",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C32347484",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C38117",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C395878",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C395880",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C45783",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C52923",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C57269",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C655034",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C720477",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C7470946",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C7484",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C7519",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C81598",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C840100",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C84817",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C913699",
+    "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C98043"
+  ],
+  "source_parts_hashes_sha256": {
+    "core_parts.json": "ced87ea84747fdff0d177d697e2c1990f3774c5c1ca49f6262e8df0c95ae43a6",
+    "io_parts.json": "1fdca7799afb19590e6f6daec3f9061004de183c920ca0ebfc2577274f23cf6a",
+    "power_parts.json": "b45666af1feb45b997b4e94d2d77a9f3c2d8153e90eae9d800b065b9a6df8d16"
+  },
+  "snapshot_asset": "../Assets/components/jlcpcb-component-cost-snapshot.json",
+  "largest_component_costs_per_board": [
+    {
+      "lcsc": "C2941042",
+      "mpn": "LM74700QDBVRQ1",
+      "refs": "U3,U5",
+      "cost_per_board_usd": 3.874
+    },
+    {
+      "lcsc": "C3013940",
+      "mpn": "ESP32-S3FH4R2",
+      "refs": "U1",
+      "cost_per_board_usd": 2.391
+    },
+    {
+      "lcsc": "C840100",
+      "mpn": "CSD18543Q3A",
+      "refs": "Q1,Q3",
+      "cost_per_board_usd": 1.5568
+    },
+    {
+      "lcsc": "C32347484",
+      "mpn": "LMR51410YFDBVR",
+      "refs": "U6",
+      "cost_per_board_usd": 0.9341
+    },
+    {
+      "lcsc": "C395880",
+      "mpn": "DB125-3.81-4P-GN-S",
+      "refs": "J3",
+      "cost_per_board_usd": 0.3147
+    },
+    {
+      "lcsc": "C45783",
+      "mpn": "CL21A226MAQNNNE",
+      "refs": "C10,C11,C12,C13",
+      "cost_per_board_usd": 0.2924
+    },
+    {
+      "lcsc": "C122837",
+      "mpn": "TPS22965DSGR",
+      "refs": "U4",
+      "cost_per_board_usd": 0.2029
+    },
+    {
+      "lcsc": "C7484",
+      "mpn": "SN74AHCT1G125DBVR",
+      "refs": "U8,U9",
+      "cost_per_board_usd": 0.1912
+    },
+    {
+      "lcsc": "C395878",
+      "mpn": "DB125-3.81-2P-GN-S",
+      "refs": "J2",
+      "cost_per_board_usd": 0.1647
+    },
+    {
+      "lcsc": "C7519",
+      "mpn": "USBLC6-2SC6",
+      "refs": "U2",
+      "cost_per_board_usd": 0.1387
+    },
+    {
+      "lcsc": "C913699",
+      "mpn": "LQW15AN24NH00D",
+      "refs": "L101",
+      "cost_per_board_usd": 0.0946
+    },
+    {
+      "lcsc": "C183158",
+      "mpn": "S1206-FA-8.0A",
+      "refs": "F1",
+      "cost_per_board_usd": 0.0846
+    }
+  ]
+}

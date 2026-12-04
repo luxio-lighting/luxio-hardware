@@ -1,0 +1,56 @@
+LX0001 v2.0.0 screw terminals
+
+J2 input: DORABO DB125-3.81-2P-GN-S, JLCPCB C395878, green, two positions.
+J3 output: DORABO DB125-3.81-4P-GN-S, JLCPCB C395880, green, four positions
+in one connector body. Both are rated 10A/300V with 3.81mm pitch.
+The terminal rating is not the PCB's qualified current rating; the wired
+strip design target is 5A and still requires assembled thermal validation.
+
+Viewed from above with input at the left, input order from top to bottom is
+GND, VCC. Output order is GND, GPIO16, GPIO17, VCC. VCC follows the selected
+input supply; GPIO16/17 are always-enabled 5V logic signals.
+
+DIMENSIONS AND PIN MAPPING
+Both bodies are 7.40mm deep and 8.60mm tall above the PCB seating plane.
+J2 is 7.62mm wide; J3 is 15.24mm wide. Each has a 0.42mm side interlock.
+Pins are 0.50 x 0.85mm; footprints use 1.20mm finished holes and 2.20mm lands.
+J2's drawing specifies 3.50 +/- 0.30mm leads; J3 specifies 3.40 +/- 0.30mm.
+With a nominal 1.6mm PCB, the maximum lead projection is 2.2mm for J2 and
+2.1mm for J3, excluding board-thickness tolerance and solder. The enclosure
+must include those tolerances and allow at least 2.5mm below the PCB for pins.
+
+Footprint origins are the centres of their pin rows, not their body centroids.
+Wire entry is local +Y. Pin 1 has a square land.
+J2 local pins: 1 at X=-1.905mm, 2 at X=+1.905mm.
+J3 local pins: 1 at X=-5.715mm, 2 at -1.905mm, 3 at +1.905mm, 4 at +5.715mm.
+
+CAD coordinates use X-right/Y-down from the top-left board corner:
+J2: (3.50, 15.25)mm, rotation -90 degrees; wire-entry face X=0mm.
+    Pin 1 = GND; pin 2 = DC_IN. Pin Y positions: 13.345, 17.155mm.
+J3: (56.50, 10.00)mm, rotation +90 degrees; wire-entry face X=60mm.
+    Pin 1 = VSYS; pin 2 = DATA17_OUT; pin 3 = DATA16_OUT; pin 4 = GND.
+    Pin Y positions, top to bottom: 4.285, 8.095, 11.905, 15.715mm.
+J1 USB-C remains at (2.50, 5.25)mm; its mouth projects 1.175mm past X=0mm.
+The v2 enclosure is 63.45 x 26.30 x 15.40mm and provides top screw access.
+
+MODELS
+The STEP models use right-handed Z-up coordinates, with Y opposite KiCad Y.
+They are dimension-based approximations, not supplier CAD. Body, pin pitch,
+lead projection and key envelope follow the drawings; screws and wire recess
+shapes are illustrative. Manufacturer drawings govern fit. See
+connector-models.json and the dimensional audits in Assets/connectors.
+
+ASSEMBLY
+Use Standard PCBA: SMD assembly on both sides and through-hole terminal
+soldering on top. Include THT insertion/soldering in the quote. Check the
+assembler's library origin and pin numbering against the final native PCB,
+CPL and drawings before approving placement. Check screw access and wire-clamp
+operation on the first assembled board in the printed enclosure.
+
+MANUFACTURER DRAWINGS
+Input: ../Assets/connectors/DORABO_DB125-3.81-2P-GN-S_C395878.pdf
+https://www.lcsc.com/datasheet/lcsc_datasheet_2304061030_DORABO-DB125-3-81-2P-GN-S_C395878.pdf
+Output: ../Assets/connectors/DORABO_DB125-3.81-4P-GN-S_C395880.pdf
+https://www.lcsc.com/datasheet/lcsc_datasheet_2304061030_DORABO-DB125-3-81-4P-GN-S_C395880.pdf
+Audits: ../Assets/connectors/DORABO_C395878_mechanical_validation.json
+        ../Assets/connectors/DORABO_C395880_mechanical_validation.json

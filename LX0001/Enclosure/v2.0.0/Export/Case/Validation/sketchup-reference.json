@@ -1,0 +1,36 @@
+{
+  "purpose": "Viewing-only SketchUp PCB reference; no printable geometry or native PCB STEP changes.",
+  "source_file": "pcb-reference.stl",
+  "source_sha256": "74b79ef6b0612543ed7f821fa4c44560716e6a80b9329edbdee1946b0c74ab02",
+  "preview_file": "pcb-sketchup-reference.stl",
+  "preview_sha256": "77815049139173ed269fbcda3986d2ee7f7adcbba964fc2573cb2a01ce575968",
+  "source_faces": 382416,
+  "preview_faces": 377129,
+  "omitted_faces": 5287,
+  "sliver_altitude_limit_mm": 0.0001,
+  "sliver_faces": 3341,
+  "sliver_surface_area_mm2": 0.0004518503641368419,
+  "coincident_faces_removed": 1946,
+  "coincident_surface_area_mm2": 15.741689064089515,
+  "source_surface_area_mm2": 6217.052737435764,
+  "retained_facets_unchanged": true,
+  "bounds_mm": [
+    [
+      -1.1749999523162842,
+      -20.0,
+      2.113800048828125
+    ],
+    [
+      60.0,
+      0.0,
+      15.399999618530273
+    ]
+  ],
+  "maximum_bound_difference_mm": 0.0,
+  "distance_method": "Exact retained facets; omitted slivers sampled on barycentric grid <=0.01mm spacing against VTK cell locator. Coincident-facet coordinate bound sqrt(3)*0.000001mm. Distance function is1-Lipschitz.",
+  "surface_samples": 13873,
+  "maximum_sampled_surface_deviation_mm": 4.777152497403107e-05,
+  "conservative_surface_deviation_bound_mm": 0.0100495035757816,
+  "maximum_allowed_deviation_mm": 0.02,
+  "source_script_sha256": "0f63daf497531f4a6c224b0f18313e33a839cb0658ace8266d77e07a6c387b61"
+}

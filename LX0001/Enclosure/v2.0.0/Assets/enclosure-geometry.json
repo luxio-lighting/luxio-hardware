@@ -1,0 +1,122 @@
+{
+  "status": "Current green 2P input / single 4P output PCB reference and manufacturer-envelope datums. Validation is recorded in Export/Case/Validation/mechanical-review.json.",
+  "pcb_source": "PCB/v2.0.0/Source/LX0001.kicad_pcb",
+  "pcb_sha256": "26b05afe5ec5695c66389738ab4022d3ab48ddea1d42c7f241ce62a8586f429f",
+  "units": "mm",
+  "datum": "Top-left PCB corner in top view; X right, Y down. Z=0 nominal PCB top.",
+  "pcb_size_mm": [
+    60,
+    20,
+    1.6
+  ],
+  "mounting_holes": [
+    {
+      "ref": "H1",
+      "xy": [
+        9.5,
+        8.0
+      ],
+      "drill": 2.2,
+      "support_diameter_max": 4.4
+    },
+    {
+      "ref": "H2",
+      "xy": [
+        42.0,
+        3.0
+      ],
+      "drill": 2.2,
+      "support_diameter_max": 4.4
+    }
+  ],
+  "nominal_key_body_bounds_xy": {
+    "J1": [
+      -1.175,
+      0.78,
+      6.175,
+      9.72
+    ],
+    "J2": [
+      0,
+      11.02,
+      7.4,
+      19.06
+    ],
+    "J3": [
+      52.6,
+      2.38,
+      60,
+      18.04
+    ],
+    "SW1": [
+      28.05,
+      8.5,
+      31.95,
+      11.5
+    ]
+  },
+  "heights_from_mounting_face_mm": {
+    "J1": 3.16,
+    "J2": 8.6,
+    "J3": 8.6,
+    "SW1": 2.0
+  },
+  "terminal": {
+    "part": "DORABO DB125-3.81-2P-GN-S input / DB125-3.81-4P-GN-S output",
+    "jlcpcb": {
+      "J2": "C395878",
+      "J3": "C395880"
+    },
+    "body_mm": {
+      "J2": [
+        7.62,
+        7.4,
+        8.6
+      ],
+      "J3": [
+        15.24,
+        7.4,
+        8.6
+      ]
+    },
+    "side_key_projection_mm": 0.42,
+    "pin_length_mm": {
+      "J2": [
+        3.2,
+        3.8
+      ],
+      "J3": [
+        3.1,
+        3.7
+      ]
+    },
+    "drawing": "PCB/v2.0.0/Assets/connectors/DORABO_DB125-3.81-4P-GN-S_C395880.pdf",
+    "proposed_footprint_positions": {
+      "J2": [
+        3.5,
+        15.25,
+        -90
+      ],
+      "J3": [
+        56.5,
+        10,
+        90
+      ]
+    },
+    "body_bounds_include_interlock": true,
+    "below_pcb_allowance_mm": 2.5,
+    "pin_below_1p6_pcb_max_mm": {
+      "J2": 2.2,
+      "J3": 2.1
+    }
+  },
+  "notes": [
+    "Terminal dimensions and local pad datum verified against manufacturer drawing by component-selection agent.",
+    "Terminal placements and mounting datums match the current PCB mechanical.json. User approved the layout with a single green 4P output.",
+    "USB shell corner radius remains inferred from supplier visualization model."
+  ],
+  "output_terminal_refs": [
+    "J3"
+  ],
+  "mechanical_source_sha256": "3a80b0785b4856f213341f100adc2713f704d291b743068c2366b64e79543d98"
+}

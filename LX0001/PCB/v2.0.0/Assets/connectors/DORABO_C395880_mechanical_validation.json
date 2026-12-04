@@ -1,0 +1,76 @@
+{
+  "code": "C395880",
+  "n": 4,
+  "name": "DORABO_DB125_3p81_4P_GN_S",
+  "part": "DB125-3.81-4P-GN-S",
+  "pitch": 3.81,
+  "width": 15.24,
+  "rear": 3.9,
+  "front": 3.5,
+  "height": 8.6,
+  "key": 0.42,
+  "keyside": -1,
+  "pinx": 0.85,
+  "piny": 0.5,
+  "lead": 3.4,
+  "hole": 1.2,
+  "pad": 2.2,
+  "color": [
+    0.04,
+    0.28,
+    0.1
+  ],
+  "rating": "10A/300V UL",
+  "drawing": "DB125-3.81-XXP-C-S T0-1 2022-04-06",
+  "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304061030_DORABO-DB125-3-81-4P-GN-S_C395880.pdf",
+  "provenance": "Custom mechanical approximation; documented body/pin envelopes, illustrative screw heads/recesses/clamp geometry. Not manufacturer CAD.",
+  "pin_centres_mm": [
+    [
+      -5.715,
+      0
+    ],
+    [
+      -1.905,
+      0
+    ],
+    [
+      1.905,
+      0
+    ],
+    [
+      5.715,
+      0
+    ]
+  ],
+  "footprint_body_xy_mm": [
+    [
+      -8.040000000000001,
+      7.62
+    ],
+    [
+      -3.9,
+      3.5
+    ]
+  ],
+  "mouth": "+Y in footprint; -Y in STEP",
+  "step_bounds_mm": [
+    [
+      -8.040000000000001,
+      7.620000000000001
+    ],
+    [
+      -3.5,
+      3.9000000000000004
+    ],
+    [
+      -3.4,
+      8.6
+    ]
+  ],
+  "valid": true,
+  "solids": 13,
+  "volume_mm3": 709.9999692613255,
+  "step_sha256": "d9aa7be73a9133e3eed429403dacf9a5ca0002b6e9e0d5b54d5320c7b7f32579",
+  "footprint_sha256": "3174c80d7cccf5fd8bef5c76a50ee1e655503d5455f7a6570832fc4d2a49ed44",
+  "pin_below_1p6_pcb_max_mm": 2.0999999999999996
+}

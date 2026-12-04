@@ -1,0 +1,24 @@
+{
+  "revision": "v2.0.0",
+  "board_sha256": "26b05afe5ec5695c66389738ab4022d3ab48ddea1d42c7f241ce62a8586f429f",
+  "board_mm": [
+    60,
+    20,
+    1.6
+  ],
+  "fitted_parts": 77,
+  "bom_lines": 45,
+  "assembly_faces": {
+    "Bottom": 41,
+    "Top": 36
+  },
+  "minimum_drill_mm": 0.3,
+  "terminal_drill_mm": 1.2,
+  "zero_DRC_ERC_and_parity_findings": true,
+  "independent_drill_paste_check_pass": true,
+  "BOM_CPL_match_fitted_parts": true,
+  "gerber_archive_matches_directory": true,
+  "current_models_match_final_board": true,
+  "mechanical_models_match_final_board": true,
+  "hardware_qualified": false
+}

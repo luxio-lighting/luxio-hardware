@@ -1,0 +1,1 @@
+Copied v1 development and validation references. These do not describe the v2 release and must not be used as manufacturing inputs. Current native CAD, fresh Export reports and current_path_review.txt govern v2.

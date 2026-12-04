@@ -1,0 +1,4035 @@
+{
+  "schema_version": 1,
+  "project": "LX0001",
+  "revision": "1.0.0",
+  "batch_boards": 100,
+  "currency": "USD",
+  "generated_at_utc": "2026-11-11T13:00:23Z",
+  "input_sha256": {
+    "core_parts.json": "517b370f442e53849ad6dc550ffa11624f7c0afd2e904741ca0b73316c151ac0",
+    "io_parts.json": "8d33fbc216bf79d9986130bb6a5d3e29a875823af987f0066a8d94ef4f1f1aba",
+    "power_parts.json": "b45666af1feb45b997b4e94d2d77a9f3c2d8153e90eae9d800b065b9a6df8d16"
+  },
+  "designator_count": 94,
+  "purchased_placements_per_board": 83,
+  "unique_purchased_components": 46,
+  "excluded_pcb_features": 10,
+  "price_method": "For each unique LCSC code, aggregate the populated quantity per board times 100; select the official JLCPCB public prices interval covering that exact quantity. Apply that unit price to every matching designator. No attrition purchases included.",
+  "stock_method": "Use canPresaleNumber when supplied, otherwise overseasStockCount. Stock is not reserved; compare against aggregate requirement.",
+  "exclusions": [
+    "PCB fabrication",
+    "assembly placement",
+    "feeder/setup fees",
+    "stencil",
+    "component attrition and spares",
+    "shipping",
+    "tax",
+    "currency conversion",
+    "external cables or case"
+  ],
+  "subtotal_is_complete": true,
+  "component_subtotal_per_board_usd": 12.317,
+  "component_subtotal_100_boards_usd": 1231.7,
+  "component_subtotal_per_board_usd_exact": "12.3170",
+  "component_subtotal_100_boards_usd_exact": "1231.7000",
+  "all_required_stock_sufficient": true,
+  "unverified_components": [],
+  "stock_shortages": [],
+  "purchase_unavailable_components": [],
+  "components": [
+    {
+      "lcsc": "C122837",
+      "manufacturer": "Texas Instruments",
+      "manufacturer_part_number": "TPS22965DSGR",
+      "package": "UDFN-8-EP(2x2)",
+      "library_type": "expand",
+      "available_stock": 12099,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 12305,
+      "total_stock": 12305,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "observed_at_utc": "2026-11-11T22:44:12.739354+00:00",
+      "verification_status": "verified_live",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C122837",
+      "part_url": "https://jlcpcb.com/partdetail/-/C122837",
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 49,
+          "unit_usd": 0.2482
+        },
+        {
+          "min_quantity": 50,
+          "max_quantity": 149,
+          "unit_usd": 0.1969
+        },
+        {
+          "min_quantity": 150,
+          "max_quantity": 499,
+          "unit_usd": 0.1749
+        },
+        {
+          "min_quantity": 500,
+          "max_quantity": 2999,
+          "unit_usd": 0.1475
+        },
+        {
+          "min_quantity": 3000,
+          "max_quantity": 5999,
+          "unit_usd": 0.1352
+        },
+        {
+          "min_quantity": 6000,
+          "max_quantity": null,
+          "unit_usd": 0.1279
+        }
+      ],
+      "designators": [
+        "U4"
+      ],
+      "design_values": [
+        "TPS22965DSGR"
+      ],
+      "quantity_per_board": 1,
+      "required_quantity_100_boards": 100,
+      "stock_sufficient": true,
+      "selected_tier": {
+        "min_quantity": 50,
+        "max_quantity": 149,
+        "unit_usd": 0.1969
+      },
+      "unit_price_usd": 0.1969,
+      "cost_per_board_usd": 0.1969,
+      "cost_100_boards_usd": 19.69
+    },
+    {
+      "lcsc": "C127620",
+      "manufacturer": "Walsin Tech Corp",
+      "manufacturer_part_number": "RFECA3216060A1T",
+      "package": "1206",
+      "library_type": "expand",
+      "available_stock": 21976,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 22288,
+      "total_stock": 22288,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 4,
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 99,
+          "unit_usd": 0.0545
+        },
+        {
+          "min_quantity": 100,
+          "max_quantity": 299,
+          "unit_usd": 0.0443
+        },
+        {
+          "min_quantity": 300,
+          "max_quantity": 1999,
+          "unit_usd": 0.0391
+        },
+        {
+          "min_quantity": 2000,
+          "max_quantity": 3999,
+          "unit_usd": 0.0349
+        },
+        {
+          "min_quantity": 4000,
+          "max_quantity": 9999,
+          "unit_usd": 0.0332
+        },
+        {
+          "min_quantity": 10000,
+          "max_quantity": null,
+          "unit_usd": 0.0323
+        }
+      ],
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C127620",
+      "part_url": "https://jlcpcb.com/partdetail/-/C127620",
+      "observed_at_utc": "2026-11-11T13:00:22Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [],
+      "designators": [
+        "ANT1"
+      ],
+      "design_values": [
+        "RFECA3216060A1T"
+      ],
+      "quantity_per_board": 1,
+      "required_quantity_100_boards": 100,
+      "selected_tier": {
+        "min_quantity": 100,
+        "max_quantity": 299,
+        "unit_usd": 0.0443
+      },
+      "unit_price_usd": 0.0443,
+      "cost_per_board_usd": 0.0443,
+      "cost_100_boards_usd": 4.43,
+      "stock_sufficient": true
+    },
+    {
+      "lcsc": "C13585",
+      "designators": [
+        "C8"
+      ],
+      "design_values": [
+        "10uF 50V"
+      ],
+      "quantity_per_board": 1,
+      "required_quantity_100_boards": 100,
+      "manufacturer": "Samsung Electro-Mechanics",
+      "manufacturer_part_number": "CL31A106KBHNNNE",
+      "package": "1206",
+      "library_type": "base",
+      "available_stock": 2595851,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 3520024,
+      "total_stock": 3520024,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 4,
+      "selected_tier": {
+        "min_quantity": 100,
+        "max_quantity": 299,
+        "unit_usd": 0.1011
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 99,
+          "unit_usd": 0.1269
+        },
+        {
+          "min_quantity": 100,
+          "max_quantity": 299,
+          "unit_usd": 0.1011
+        },
+        {
+          "min_quantity": 300,
+          "max_quantity": 1999,
+          "unit_usd": 0.0877
+        },
+        {
+          "min_quantity": 2000,
+          "max_quantity": 3999,
+          "unit_usd": 0.0767
+        },
+        {
+          "min_quantity": 4000,
+          "max_quantity": 9999,
+          "unit_usd": 0.073
+        },
+        {
+          "min_quantity": 10000,
+          "max_quantity": null,
+          "unit_usd": 0.0703
+        }
+      ],
+      "unit_price_usd": 0.1011,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C13585",
+      "part_url": "https://jlcpcb.com/partdetail/-/C13585",
+      "observed_at_utc": "2026-11-11T11:47:00Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/io/jlcpcb_evidence.json"
+      ],
+      "cost_per_board_usd": 0.1011,
+      "cost_100_boards_usd": 10.11
+    },
+    {
+      "lcsc": "C14663",
+      "designators": [
+        "C9",
+        "C14",
+        "C17"
+      ],
+      "design_values": [
+        "100nF 50V"
+      ],
+      "quantity_per_board": 3,
+      "required_quantity_100_boards": 300,
+      "manufacturer": "YAGEO",
+      "manufacturer_part_number": "CC0603KRX7R9BB104",
+      "package": "0603",
+      "library_type": "base",
+      "available_stock": 24795240,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 35148541,
+      "total_stock": 35148541,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 15,
+      "selected_tier": {
+        "min_quantity": 1,
+        "max_quantity": 999,
+        "unit_usd": 0.0058
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 999,
+          "unit_usd": 0.0058
+        },
+        {
+          "min_quantity": 1000,
+          "max_quantity": 3999,
+          "unit_usd": 0.0046
+        },
+        {
+          "min_quantity": 4000,
+          "max_quantity": 7999,
+          "unit_usd": 0.0039
+        },
+        {
+          "min_quantity": 8000,
+          "max_quantity": 47999,
+          "unit_usd": 0.0035
+        },
+        {
+          "min_quantity": 48000,
+          "max_quantity": 99999,
+          "unit_usd": 0.0032
+        },
+        {
+          "min_quantity": 100000,
+          "max_quantity": null,
+          "unit_usd": 0.003
+        }
+      ],
+      "unit_price_usd": 0.0058,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C14663",
+      "part_url": "https://jlcpcb.com/partdetail/-/C14663",
+      "observed_at_utc": "2026-11-11T11:47:00Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/io/jlcpcb_evidence.json"
+      ],
+      "cost_per_board_usd": 0.0174,
+      "cost_100_boards_usd": 1.74
+    },
+    {
+      "lcsc": "C14890",
+      "designators": [
+        "R14"
+      ],
+      "design_values": [
+        "73.2k"
+      ],
+      "quantity_per_board": 1,
+      "required_quantity_100_boards": 100,
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "manufacturer_part_number": "0603WAF7322T5E",
+      "package": "0603",
+      "library_type": "expand",
+      "available_stock": 29104,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 34765,
+      "total_stock": 34765,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 10,
+      "selected_tier": {
+        "min_quantity": 1,
+        "max_quantity": 999,
+        "unit_usd": 0.0018
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 999,
+          "unit_usd": 0.0018
+        },
+        {
+          "min_quantity": 1000,
+          "max_quantity": 4999,
+          "unit_usd": 0.0015
+        },
+        {
+          "min_quantity": 5000,
+          "max_quantity": 9999,
+          "unit_usd": 0.0013
+        },
+        {
+          "min_quantity": 10000,
+          "max_quantity": 49999,
+          "unit_usd": 0.0012
+        },
+        {
+          "min_quantity": 50000,
+          "max_quantity": 50199,
+          "unit_usd": 0.0011
+        },
+        {
+          "min_quantity": 50200,
+          "max_quantity": null,
+          "unit_usd": 0.0011
+        }
+      ],
+      "unit_price_usd": 0.0018,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C14890",
+      "part_url": "https://jlcpcb.com/partdetail/-/C14890",
+      "observed_at_utc": "2026-11-11T11:47:00Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/io/jlcpcb_evidence.json"
+      ],
+      "cost_per_board_usd": 0.0018,
+      "cost_100_boards_usd": 0.18
+    },
+    {
+      "lcsc": "C1525",
+      "designators": [
+        "C101",
+        "C102",
+        "C103",
+        "C104",
+        "C105",
+        "C108",
+        "C110"
+      ],
+      "design_values": [
+        "100nF 16V"
+      ],
+      "quantity_per_board": 7,
+      "required_quantity_100_boards": 700,
+      "manufacturer": "Samsung Electro-Mechanics",
+      "manufacturer_part_number": "CL05B104KO5NNNC",
+      "package": "0402",
+      "library_type": "base",
+      "available_stock": 23336222,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 31344297,
+      "total_stock": 31344297,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 15,
+      "selected_tier": {
+        "min_quantity": 1,
+        "max_quantity": 999,
+        "unit_usd": 0.0031
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 999,
+          "unit_usd": 0.0031
+        },
+        {
+          "min_quantity": 1000,
+          "max_quantity": 2999,
+          "unit_usd": 0.0023
+        },
+        {
+          "min_quantity": 3000,
+          "max_quantity": 9999,
+          "unit_usd": 0.002
+        },
+        {
+          "min_quantity": 10000,
+          "max_quantity": 49999,
+          "unit_usd": 0.0017
+        },
+        {
+          "min_quantity": 50000,
+          "max_quantity": 50199,
+          "unit_usd": 0.0016
+        },
+        {
+          "min_quantity": 50200,
+          "max_quantity": null,
+          "unit_usd": 0.0016
+        }
+      ],
+      "unit_price_usd": 0.0031,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C1525",
+      "part_url": "https://jlcpcb.com/partdetail/-/C1525",
+      "observed_at_utc": "2026-11-11T11:46:59Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/core/sourcing-2026-11-11.json"
+      ],
+      "cost_per_board_usd": 0.0217,
+      "cost_100_boards_usd": 2.17
+    },
+    {
+      "lcsc": "C1549",
+      "designators": [
+        "C112",
+        "C113"
+      ],
+      "design_values": [
+        "18pF 50V C0G"
+      ],
+      "quantity_per_board": 2,
+      "required_quantity_100_boards": 200,
+      "manufacturer": "FH (Guangdong Fenghua Advanced Tech)",
+      "manufacturer_part_number": "0402CG180J500NT",
+      "package": "0402",
+      "library_type": "base",
+      "available_stock": 958063,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 1087832,
+      "total_stock": 1087832,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 10,
+      "selected_tier": {
+        "min_quantity": 1,
+        "max_quantity": 999,
+        "unit_usd": 0.0018
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 999,
+          "unit_usd": 0.0018
+        },
+        {
+          "min_quantity": 1000,
+          "max_quantity": 2999,
+          "unit_usd": 0.0014
+        },
+        {
+          "min_quantity": 3000,
+          "max_quantity": 9999,
+          "unit_usd": 0.0012
+        },
+        {
+          "min_quantity": 10000,
+          "max_quantity": 49999,
+          "unit_usd": 0.0009
+        },
+        {
+          "min_quantity": 50000,
+          "max_quantity": 50199,
+          "unit_usd": 0.0008
+        },
+        {
+          "min_quantity": 50200,
+          "max_quantity": null,
+          "unit_usd": 0.0008
+        }
+      ],
+      "unit_price_usd": 0.0018,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C1549",
+      "part_url": "https://jlcpcb.com/partdetail/-/C1549",
+      "observed_at_utc": "2026-11-11T11:46:59Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/core/sourcing-2026-11-11.json"
+      ],
+      "cost_per_board_usd": 0.0036,
+      "cost_100_boards_usd": 0.36
+    },
+    {
+      "lcsc": "C15849",
+      "designators": [
+        "C6"
+      ],
+      "quantity_per_board": 1,
+      "required_quantity_100_boards": 100,
+      "verification_status": "verified_live",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C15849",
+      "previous_evidence_files": [
+        "Assets/io/jlcpcb_evidence.json"
+      ],
+      "design_values": [
+        "1uF 50V"
+      ],
+      "manufacturer": "Samsung Electro-Mechanics",
+      "manufacturer_part_number": "CL10A105KB8NNNC",
+      "package": "0603",
+      "library_type": "base",
+      "available_stock": 8918774,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 12199188,
+      "total_stock": 12199188,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 10,
+      "selected_tier": {
+        "min_quantity": 1,
+        "max_quantity": 499,
+        "unit_usd": 0.0112
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 499,
+          "unit_usd": 0.0112
+        },
+        {
+          "min_quantity": 500,
+          "max_quantity": 1499,
+          "unit_usd": 0.0087
+        },
+        {
+          "min_quantity": 1500,
+          "max_quantity": 3999,
+          "unit_usd": 0.0076
+        },
+        {
+          "min_quantity": 4000,
+          "max_quantity": 23999,
+          "unit_usd": 0.0068
+        },
+        {
+          "min_quantity": 24000,
+          "max_quantity": 47999,
+          "unit_usd": 0.0065
+        },
+        {
+          "min_quantity": 48000,
+          "max_quantity": null,
+          "unit_usd": 0.0062
+        }
+      ],
+      "unit_price_usd": 0.0112,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at 100 boards",
+      "part_url": "https://jlcpcb.com/partdetail/-/C15849",
+      "observed_at_utc": "2026-11-11T11:47:44Z",
+      "cost_per_board_usd": 0.0112,
+      "cost_100_boards_usd": 1.12
+    },
+    {
+      "lcsc": "C1588",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "manufacturer_part_number": "CL10B102KB8NNNC",
+      "package": "0603",
+      "library_type": "base",
+      "available_stock": 4761056,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 6027591,
+      "total_stock": 6027591,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "observed_at_utc": "2026-11-11T22:44:12.739354+00:00",
+      "verification_status": "verified_live",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C1588",
+      "part_url": "https://jlcpcb.com/partdetail/-/C1588",
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 499,
+          "unit_usd": 0.0082
+        },
+        {
+          "min_quantity": 500,
+          "max_quantity": 1499,
+          "unit_usd": 0.0066
+        },
+        {
+          "min_quantity": 1500,
+          "max_quantity": 3999,
+          "unit_usd": 0.0059
+        },
+        {
+          "min_quantity": 4000,
+          "max_quantity": 23999,
+          "unit_usd": 0.0053
+        },
+        {
+          "min_quantity": 24000,
+          "max_quantity": 47999,
+          "unit_usd": 0.0051
+        },
+        {
+          "min_quantity": 48000,
+          "max_quantity": null,
+          "unit_usd": 0.005
+        }
+      ],
+      "designators": [
+        "C18"
+      ],
+      "design_values": [
+        "1nF 50V"
+      ],
+      "quantity_per_board": 1,
+      "required_quantity_100_boards": 100,
+      "stock_sufficient": true,
+      "selected_tier": {
+        "min_quantity": 1,
+        "max_quantity": 499,
+        "unit_usd": 0.0082
+      },
+      "unit_price_usd": 0.0082,
+      "cost_per_board_usd": 0.0082,
+      "cost_100_boards_usd": 0.82
+    },
+    {
+      "lcsc": "C161414",
+      "designators": [
+        "C114",
+        "C115"
+      ],
+      "design_values": [
+        "1.5pF 50V C0G"
+      ],
+      "quantity_per_board": 2,
+      "required_quantity_100_boards": 200,
+      "manufacturer": "Murata Electronics",
+      "manufacturer_part_number": "GRM0335C1H1R5BA01D",
+      "package": "0201",
+      "library_type": "expand",
+      "available_stock": 33848,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 37861,
+      "total_stock": 37861,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 10,
+      "selected_tier": {
+        "min_quantity": 1,
+        "max_quantity": 499,
+        "unit_usd": 0.0125
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 499,
+          "unit_usd": 0.0125
+        },
+        {
+          "min_quantity": 500,
+          "max_quantity": 1499,
+          "unit_usd": 0.0102
+        },
+        {
+          "min_quantity": 1500,
+          "max_quantity": 14999,
+          "unit_usd": 0.0089
+        },
+        {
+          "min_quantity": 15000,
+          "max_quantity": 29999,
+          "unit_usd": 0.0081
+        },
+        {
+          "min_quantity": 30000,
+          "max_quantity": 44999,
+          "unit_usd": 0.0074
+        },
+        {
+          "min_quantity": 45000,
+          "max_quantity": null,
+          "unit_usd": 0.007
+        }
+      ],
+      "unit_price_usd": 0.0125,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C161414",
+      "part_url": "https://jlcpcb.com/partdetail/-/C161414",
+      "observed_at_utc": "2026-11-11T11:47:01Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/core/sourcing-2026-11-11.json"
+      ],
+      "cost_per_board_usd": 0.025,
+      "cost_100_boards_usd": 2.5
+    },
+    {
+      "lcsc": "C17168",
+      "designators": [
+        "R105"
+      ],
+      "design_values": [
+        "0"
+      ],
+      "quantity_per_board": 1,
+      "required_quantity_100_boards": 100,
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "manufacturer_part_number": "0402WGF0000TCE",
+      "package": "0402",
+      "library_type": "base",
+      "available_stock": 13890683,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 16053039,
+      "total_stock": 16053039,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 10,
+      "selected_tier": {
+        "min_quantity": 1,
+        "max_quantity": 999,
+        "unit_usd": 0.0012
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 999,
+          "unit_usd": 0.0012
+        },
+        {
+          "min_quantity": 1000,
+          "max_quantity": 2999,
+          "unit_usd": 0.0009
+        },
+        {
+          "min_quantity": 3000,
+          "max_quantity": 9999,
+          "unit_usd": 0.0008
+        },
+        {
+          "min_quantity": 10000,
+          "max_quantity": 49999,
+          "unit_usd": 0.0007
+        },
+        {
+          "min_quantity": 50000,
+          "max_quantity": 50199,
+          "unit_usd": 0.0006
+        },
+        {
+          "min_quantity": 50200,
+          "max_quantity": null,
+          "unit_usd": 0.0006
+        }
+      ],
+      "unit_price_usd": 0.0012,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C17168",
+      "part_url": "https://jlcpcb.com/partdetail/-/C17168",
+      "observed_at_utc": "2026-11-11T11:47:00Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/core/sourcing-2026-11-11.json"
+      ],
+      "cost_per_board_usd": 0.0012,
+      "cost_100_boards_usd": 0.12
+    },
+    {
+      "lcsc": "C179173",
+      "designators": [
+        "U10"
+      ],
+      "design_values": [
+        "W25Q32JVSSIQ"
+      ],
+      "quantity_per_board": 1,
+      "required_quantity_100_boards": 100,
+      "manufacturer": "Winbond Elec",
+      "manufacturer_part_number": "W25Q32JVSSIQ",
+      "package": "SOIC-8-208mil",
+      "library_type": "expand",
+      "available_stock": 2064,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 3349,
+      "total_stock": 3349,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 0,
+      "selected_tier": {
+        "min_quantity": 100,
+        "max_quantity": 499,
+        "unit_usd": 1.0674
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 9,
+          "unit_usd": 1.5464
+        },
+        {
+          "min_quantity": 10,
+          "max_quantity": 29,
+          "unit_usd": 1.3421
+        },
+        {
+          "min_quantity": 30,
+          "max_quantity": 99,
+          "unit_usd": 1.1982
+        },
+        {
+          "min_quantity": 100,
+          "max_quantity": 499,
+          "unit_usd": 1.0674
+        },
+        {
+          "min_quantity": 500,
+          "max_quantity": 999,
+          "unit_usd": 1.0053
+        },
+        {
+          "min_quantity": 1000,
+          "max_quantity": null,
+          "unit_usd": 0.9808
+        }
+      ],
+      "unit_price_usd": 1.0674,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C179173",
+      "part_url": "https://jlcpcb.com/partdetail/-/C179173",
+      "observed_at_utc": "2026-11-11T11:47:01Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/core/sourcing-2026-11-11.json"
+      ],
+      "cost_per_board_usd": 1.0674,
+      "cost_100_boards_usd": 106.74
+    },
+    {
+      "lcsc": "C18216",
+      "designators": [
+        "L100"
+      ],
+      "design_values": [
+        "2nH 900mA"
+      ],
+      "quantity_per_board": 1,
+      "required_quantity_100_boards": 100,
+      "manufacturer": "Murata Electronics",
+      "manufacturer_part_number": "LQG15HS2N0S02D",
+      "package": "0402",
+      "library_type": "expand",
+      "available_stock": 50007,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 53955,
+      "total_stock": 53955,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 12,
+      "selected_tier": {
+        "min_quantity": 1,
+        "max_quantity": 499,
+        "unit_usd": 0.0228
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 499,
+          "unit_usd": 0.0228
+        },
+        {
+          "min_quantity": 500,
+          "max_quantity": 1499,
+          "unit_usd": 0.0187
+        },
+        {
+          "min_quantity": 1500,
+          "max_quantity": 9999,
+          "unit_usd": 0.0162
+        },
+        {
+          "min_quantity": 10000,
+          "max_quantity": 19999,
+          "unit_usd": 0.0148
+        },
+        {
+          "min_quantity": 20000,
+          "max_quantity": 49999,
+          "unit_usd": 0.0136
+        },
+        {
+          "min_quantity": 50000,
+          "max_quantity": null,
+          "unit_usd": 0.013
+        }
+      ],
+      "unit_price_usd": 0.0228,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C18216",
+      "part_url": "https://jlcpcb.com/partdetail/-/C18216",
+      "observed_at_utc": "2026-11-11T11:47:00Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/core/sourcing-2026-11-11.json"
+      ],
+      "cost_per_board_usd": 0.0228,
+      "cost_100_boards_usd": 2.28
+    },
+    {
+      "lcsc": "C183158",
+      "designators": [
+        "F1"
+      ],
+      "design_values": [
+        "8A 32V"
+      ],
+      "quantity_per_board": 1,
+      "required_quantity_100_boards": 100,
+      "manufacturer": "SART(Nanjing Sart Tech)",
+      "manufacturer_part_number": "S1206-FA-8.0A",
+      "package": "1206",
+      "library_type": "expand",
+      "available_stock": 2122,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 2166,
+      "total_stock": 2166,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 4,
+      "selected_tier": {
+        "min_quantity": 50,
+        "max_quantity": 149,
+        "unit_usd": 0.0844
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 49,
+          "unit_usd": 0.1074
+        },
+        {
+          "min_quantity": 50,
+          "max_quantity": 149,
+          "unit_usd": 0.0844
+        },
+        {
+          "min_quantity": 150,
+          "max_quantity": 499,
+          "unit_usd": 0.073
+        },
+        {
+          "min_quantity": 500,
+          "max_quantity": 2499,
+          "unit_usd": 0.0643
+        },
+        {
+          "min_quantity": 2500,
+          "max_quantity": 4999,
+          "unit_usd": 0.0563
+        },
+        {
+          "min_quantity": 5000,
+          "max_quantity": null,
+          "unit_usd": 0.0528
+        }
+      ],
+      "unit_price_usd": 0.0844,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C183158",
+      "part_url": "https://jlcpcb.com/partdetail/-/C183158",
+      "observed_at_utc": "2026-11-11T11:47:01Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/power/stock-summary.json"
+      ],
+      "cost_per_board_usd": 0.0844,
+      "cost_100_boards_usd": 8.44
+    },
+    {
+      "lcsc": "C19702",
+      "designators": [
+        "C100",
+        "C107"
+      ],
+      "design_values": [
+        "10uF 10V"
+      ],
+      "quantity_per_board": 2,
+      "required_quantity_100_boards": 200,
+      "manufacturer": "Samsung Electro-Mechanics",
+      "manufacturer_part_number": "CL10A106KP8NNNC",
+      "package": "0603",
+      "library_type": "base",
+      "available_stock": 6970687,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 9413501,
+      "total_stock": 9413501,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 10,
+      "selected_tier": {
+        "min_quantity": 200,
+        "max_quantity": 599,
+        "unit_usd": 0.0177
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 199,
+          "unit_usd": 0.0233
+        },
+        {
+          "min_quantity": 200,
+          "max_quantity": 599,
+          "unit_usd": 0.0177
+        },
+        {
+          "min_quantity": 600,
+          "max_quantity": 3999,
+          "unit_usd": 0.0153
+        },
+        {
+          "min_quantity": 4000,
+          "max_quantity": 7999,
+          "unit_usd": 0.0134
+        },
+        {
+          "min_quantity": 8000,
+          "max_quantity": 19999,
+          "unit_usd": 0.0127
+        },
+        {
+          "min_quantity": 20000,
+          "max_quantity": null,
+          "unit_usd": 0.0122
+        }
+      ],
+      "unit_price_usd": 0.0177,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C19702",
+      "part_url": "https://jlcpcb.com/partdetail/-/C19702",
+      "observed_at_utc": "2026-11-11T11:47:00Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/core/sourcing-2026-11-11.json"
+      ],
+      "cost_per_board_usd": 0.0354,
+      "cost_100_boards_usd": 3.54
+    },
+    {
+      "lcsc": "C20526",
+      "designators": [
+        "Q2"
+      ],
+      "design_values": [
+        "MMBT3904"
+      ],
+      "quantity_per_board": 1,
+      "required_quantity_100_boards": 100,
+      "manufacturer": "Jiangsu Changjing Electronics Technology Co., Ltd.",
+      "manufacturer_part_number": "MMBT3904(RANGE:100-300)",
+      "package": "SOT-23",
+      "library_type": "base",
+      "available_stock": 4111492,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 4229466,
+      "total_stock": 4229466,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 5,
+      "selected_tier": {
+        "min_quantity": 1,
+        "max_quantity": 499,
+        "unit_usd": 0.0103
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 499,
+          "unit_usd": 0.0103
+        },
+        {
+          "min_quantity": 500,
+          "max_quantity": 2999,
+          "unit_usd": 0.0079
+        },
+        {
+          "min_quantity": 3000,
+          "max_quantity": 5999,
+          "unit_usd": 0.0069
+        },
+        {
+          "min_quantity": 6000,
+          "max_quantity": 23999,
+          "unit_usd": 0.0061
+        },
+        {
+          "min_quantity": 24000,
+          "max_quantity": 50999,
+          "unit_usd": 0.0058
+        },
+        {
+          "min_quantity": 51000,
+          "max_quantity": null,
+          "unit_usd": 0.0055
+        }
+      ],
+      "unit_price_usd": 0.0103,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C20526",
+      "part_url": "https://jlcpcb.com/partdetail/-/C20526",
+      "observed_at_utc": "2026-11-11T11:47:00Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/io/jlcpcb_evidence.json"
+      ],
+      "cost_per_board_usd": 0.0103,
+      "cost_100_boards_usd": 1.03
+    },
+    {
+      "lcsc": "C2135",
+      "designators": [
+        "D4"
+      ],
+      "design_values": [
+        "BAT54C"
+      ],
+      "quantity_per_board": 1,
+      "required_quantity_100_boards": 100,
+      "manufacturer": "Jiangsu Changjing Electronics Technology Co., Ltd.",
+      "manufacturer_part_number": "BAT54C",
+      "package": "SOT-23",
+      "library_type": "expand",
+      "available_stock": 165977,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 169214,
+      "total_stock": 169214,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 5,
+      "selected_tier": {
+        "min_quantity": 1,
+        "max_quantity": 199,
+        "unit_usd": 0.0246
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 199,
+          "unit_usd": 0.0246
+        },
+        {
+          "min_quantity": 200,
+          "max_quantity": 599,
+          "unit_usd": 0.0197
+        },
+        {
+          "min_quantity": 600,
+          "max_quantity": 2999,
+          "unit_usd": 0.017
+        },
+        {
+          "min_quantity": 3000,
+          "max_quantity": 8999,
+          "unit_usd": 0.015
+        },
+        {
+          "min_quantity": 9000,
+          "max_quantity": 20999,
+          "unit_usd": 0.0136
+        },
+        {
+          "min_quantity": 21000,
+          "max_quantity": null,
+          "unit_usd": 0.0129
+        }
+      ],
+      "unit_price_usd": 0.0246,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2135",
+      "part_url": "https://jlcpcb.com/partdetail/-/C2135",
+      "observed_at_utc": "2026-11-11T11:47:00Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/io/jlcpcb_evidence.json"
+      ],
+      "cost_per_board_usd": 0.0246,
+      "cost_100_boards_usd": 2.46
+    },
+    {
+      "lcsc": "C22775",
+      "designators": [
+        "R16",
+        "R27"
+      ],
+      "design_values": [
+        "100"
+      ],
+      "quantity_per_board": 2,
+      "required_quantity_100_boards": 200,
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "manufacturer_part_number": "0603WAF1000T5E",
+      "package": "0603",
+      "library_type": "base",
+      "available_stock": 6545386,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 8759903,
+      "total_stock": 8759903,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 10,
+      "selected_tier": {
+        "min_quantity": 1,
+        "max_quantity": 999,
+        "unit_usd": 0.0021
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 999,
+          "unit_usd": 0.0021
+        },
+        {
+          "min_quantity": 1000,
+          "max_quantity": 4999,
+          "unit_usd": 0.0017
+        },
+        {
+          "min_quantity": 5000,
+          "max_quantity": 9999,
+          "unit_usd": 0.0014
+        },
+        {
+          "min_quantity": 10000,
+          "max_quantity": 49999,
+          "unit_usd": 0.0012
+        },
+        {
+          "min_quantity": 50000,
+          "max_quantity": 50199,
+          "unit_usd": 0.0011
+        },
+        {
+          "min_quantity": 50200,
+          "max_quantity": null,
+          "unit_usd": 0.0011
+        }
+      ],
+      "unit_price_usd": 0.0021,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C22775",
+      "part_url": "https://jlcpcb.com/partdetail/-/C22775",
+      "observed_at_utc": "2026-11-11T11:47:00Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/io/jlcpcb_evidence.json"
+      ],
+      "cost_per_board_usd": 0.0042,
+      "cost_100_boards_usd": 0.42
+    },
+    {
+      "lcsc": "C23186",
+      "designators": [
+        "R1",
+        "R2"
+      ],
+      "design_values": [
+        "5.1k"
+      ],
+      "quantity_per_board": 2,
+      "required_quantity_100_boards": 200,
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "manufacturer_part_number": "0603WAF5101T5E",
+      "package": "0603",
+      "library_type": "base",
+      "available_stock": 18434736,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 19803870,
+      "total_stock": 19803870,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 10,
+      "selected_tier": {
+        "min_quantity": 1,
+        "max_quantity": 999,
+        "unit_usd": 0.0015
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 999,
+          "unit_usd": 0.0015
+        },
+        {
+          "min_quantity": 1000,
+          "max_quantity": 4999,
+          "unit_usd": 0.0012
+        },
+        {
+          "min_quantity": 5000,
+          "max_quantity": 9999,
+          "unit_usd": 0.001
+        },
+        {
+          "min_quantity": 10000,
+          "max_quantity": 49999,
+          "unit_usd": 0.0008
+        },
+        {
+          "min_quantity": 50000,
+          "max_quantity": 50199,
+          "unit_usd": 0.0007
+        },
+        {
+          "min_quantity": 50200,
+          "max_quantity": null,
+          "unit_usd": 0.0007
+        }
+      ],
+      "unit_price_usd": 0.0015,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C23186",
+      "part_url": "https://jlcpcb.com/partdetail/-/C23186",
+      "observed_at_utc": "2026-11-11T11:47:00Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/io/jlcpcb_evidence.json"
+      ],
+      "cost_per_board_usd": 0.003,
+      "cost_100_boards_usd": 0.3
+    },
+    {
+      "lcsc": "C23345",
+      "designators": [
+        "R3",
+        "R4"
+      ],
+      "design_values": [
+        "22"
+      ],
+      "quantity_per_board": 2,
+      "required_quantity_100_boards": 200,
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "manufacturer_part_number": "0603WAF220JT5E",
+      "package": "0603",
+      "library_type": "base",
+      "available_stock": 4690688,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 5608617,
+      "total_stock": 5608617,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 15,
+      "selected_tier": {
+        "min_quantity": 1,
+        "max_quantity": 999,
+        "unit_usd": 0.0017
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 999,
+          "unit_usd": 0.0017
+        },
+        {
+          "min_quantity": 1000,
+          "max_quantity": 4999,
+          "unit_usd": 0.0013
+        },
+        {
+          "min_quantity": 5000,
+          "max_quantity": 9999,
+          "unit_usd": 0.0012
+        },
+        {
+          "min_quantity": 10000,
+          "max_quantity": 49999,
+          "unit_usd": 0.001
+        },
+        {
+          "min_quantity": 50000,
+          "max_quantity": 50199,
+          "unit_usd": 0.001
+        },
+        {
+          "min_quantity": 50200,
+          "max_quantity": null,
+          "unit_usd": 0.001
+        }
+      ],
+      "unit_price_usd": 0.0017,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C23345",
+      "part_url": "https://jlcpcb.com/partdetail/-/C23345",
+      "observed_at_utc": "2026-11-11T11:47:00Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/io/jlcpcb_evidence.json"
+      ],
+      "cost_per_board_usd": 0.0034,
+      "cost_100_boards_usd": 0.34
+    },
+    {
+      "lcsc": "C2480",
+      "designators": [
+        "D2"
+      ],
+      "design_values": [
+        "SS14"
+      ],
+      "quantity_per_board": 1,
+      "required_quantity_100_boards": 100,
+      "manufacturer": "MDD(Microdiode Semiconductor)",
+      "manufacturer_part_number": "SS14",
+      "package": "SMA(DO-214AC)",
+      "library_type": "base",
+      "available_stock": 1393158,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 1522301,
+      "total_stock": 1522301,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 10,
+      "selected_tier": {
+        "min_quantity": 1,
+        "max_quantity": 499,
+        "unit_usd": 0.0192
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 499,
+          "unit_usd": 0.0192
+        },
+        {
+          "min_quantity": 500,
+          "max_quantity": 1499,
+          "unit_usd": 0.0152
+        },
+        {
+          "min_quantity": 1500,
+          "max_quantity": 4999,
+          "unit_usd": 0.0135
+        },
+        {
+          "min_quantity": 5000,
+          "max_quantity": 24999,
+          "unit_usd": 0.0096
+        },
+        {
+          "min_quantity": 25000,
+          "max_quantity": 49999,
+          "unit_usd": 0.0091
+        },
+        {
+          "min_quantity": 50000,
+          "max_quantity": null,
+          "unit_usd": 0.0087
+        }
+      ],
+      "unit_price_usd": 0.0192,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2480",
+      "part_url": "https://jlcpcb.com/partdetail/-/C2480",
+      "observed_at_utc": "2026-11-11T11:46:59Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/io/jlcpcb_evidence.json"
+      ],
+      "cost_per_board_usd": 0.0192,
+      "cost_100_boards_usd": 1.92
+    },
+    {
+      "lcsc": "C25744",
+      "designators": [
+        "R100",
+        "R101",
+        "R102",
+        "R103",
+        "R110"
+      ],
+      "design_values": [
+        "10k"
+      ],
+      "quantity_per_board": 5,
+      "required_quantity_100_boards": 500,
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "manufacturer_part_number": "0402WGF1002TCE",
+      "package": "0402",
+      "library_type": "base",
+      "available_stock": 15152057,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 20668422,
+      "total_stock": 20668422,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 15,
+      "selected_tier": {
+        "min_quantity": 1,
+        "max_quantity": 999,
+        "unit_usd": 0.001
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 999,
+          "unit_usd": 0.001
+        },
+        {
+          "min_quantity": 1000,
+          "max_quantity": 2999,
+          "unit_usd": 0.0008
+        },
+        {
+          "min_quantity": 3000,
+          "max_quantity": 9999,
+          "unit_usd": 0.0006
+        },
+        {
+          "min_quantity": 10000,
+          "max_quantity": 49999,
+          "unit_usd": 0.0006
+        },
+        {
+          "min_quantity": 50000,
+          "max_quantity": 50199,
+          "unit_usd": 0.0005
+        },
+        {
+          "min_quantity": 50200,
+          "max_quantity": null,
+          "unit_usd": 0.0005
+        }
+      ],
+      "unit_price_usd": 0.001,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C25744",
+      "part_url": "https://jlcpcb.com/partdetail/-/C25744",
+      "observed_at_utc": "2026-11-11T11:47:00Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/core/sourcing-2026-11-11.json"
+      ],
+      "cost_per_board_usd": 0.005,
+      "cost_100_boards_usd": 0.5
+    },
+    {
+      "lcsc": "C25803",
+      "designators": [
+        "R22",
+        "R17",
+        "R18",
+        "R28",
+        "R29",
+        "R10",
+        "R13"
+      ],
+      "design_values": [
+        "100k"
+      ],
+      "quantity_per_board": 7,
+      "required_quantity_100_boards": 700,
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "manufacturer_part_number": "0603WAF1003T5E",
+      "package": "0603",
+      "library_type": "base",
+      "available_stock": 12927296,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 15290949,
+      "total_stock": 15290949,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 10,
+      "selected_tier": {
+        "min_quantity": 1,
+        "max_quantity": 999,
+        "unit_usd": 0.0029
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 999,
+          "unit_usd": 0.0029
+        },
+        {
+          "min_quantity": 1000,
+          "max_quantity": 4999,
+          "unit_usd": 0.0023
+        },
+        {
+          "min_quantity": 5000,
+          "max_quantity": 9999,
+          "unit_usd": 0.002
+        },
+        {
+          "min_quantity": 10000,
+          "max_quantity": 49999,
+          "unit_usd": 0.0016
+        },
+        {
+          "min_quantity": 50000,
+          "max_quantity": 50199,
+          "unit_usd": 0.0015
+        },
+        {
+          "min_quantity": 50200,
+          "max_quantity": null,
+          "unit_usd": 0.0015
+        }
+      ],
+      "unit_price_usd": 0.0029,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C25803",
+      "part_url": "https://jlcpcb.com/partdetail/-/C25803",
+      "observed_at_utc": "2026-11-11T11:47:00Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/io/jlcpcb_evidence.json"
+      ],
+      "cost_per_board_usd": 0.0203,
+      "cost_100_boards_usd": 2.03
+    },
+    {
+      "lcsc": "C25804",
+      "designators": [
+        "R15",
+        "R24",
+        "R30"
+      ],
+      "design_values": [
+        "10k"
+      ],
+      "quantity_per_board": 3,
+      "required_quantity_100_boards": 300,
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "manufacturer_part_number": "0603WAF1002T5E",
+      "package": "0603",
+      "library_type": "base",
+      "available_stock": 33355199,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 43790626,
+      "total_stock": 43790626,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 10,
+      "selected_tier": {
+        "min_quantity": 1,
+        "max_quantity": 999,
+        "unit_usd": 0.0022
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 999,
+          "unit_usd": 0.0022
+        },
+        {
+          "min_quantity": 1000,
+          "max_quantity": 4999,
+          "unit_usd": 0.0018
+        },
+        {
+          "min_quantity": 5000,
+          "max_quantity": 9999,
+          "unit_usd": 0.0016
+        },
+        {
+          "min_quantity": 10000,
+          "max_quantity": 49999,
+          "unit_usd": 0.0015
+        },
+        {
+          "min_quantity": 50000,
+          "max_quantity": 50199,
+          "unit_usd": 0.0014
+        },
+        {
+          "min_quantity": 50200,
+          "max_quantity": null,
+          "unit_usd": 0.0014
+        }
+      ],
+      "unit_price_usd": 0.0022,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C25804",
+      "part_url": "https://jlcpcb.com/partdetail/-/C25804",
+      "observed_at_utc": "2026-11-11T11:47:00Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/io/jlcpcb_evidence.json"
+      ],
+      "cost_per_board_usd": 0.0066,
+      "cost_100_boards_usd": 0.66
+    },
+    {
+      "lcsc": "C25819",
+      "designators": [
+        "R12"
+      ],
+      "design_values": [
+        "47k"
+      ],
+      "quantity_per_board": 1,
+      "required_quantity_100_boards": 100,
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "manufacturer_part_number": "0603WAF4702T5E",
+      "package": "0603",
+      "library_type": "base",
+      "available_stock": 2253598,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 2918270,
+      "total_stock": 2918270,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 10,
+      "selected_tier": {
+        "min_quantity": 1,
+        "max_quantity": 999,
+        "unit_usd": 0.0016
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 999,
+          "unit_usd": 0.0016
+        },
+        {
+          "min_quantity": 1000,
+          "max_quantity": 4999,
+          "unit_usd": 0.0013
+        },
+        {
+          "min_quantity": 5000,
+          "max_quantity": 9999,
+          "unit_usd": 0.0011
+        },
+        {
+          "min_quantity": 10000,
+          "max_quantity": 49999,
+          "unit_usd": 0.0009
+        },
+        {
+          "min_quantity": 50000,
+          "max_quantity": 50199,
+          "unit_usd": 0.0008
+        },
+        {
+          "min_quantity": 50200,
+          "max_quantity": null,
+          "unit_usd": 0.0008
+        }
+      ],
+      "unit_price_usd": 0.0016,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C25819",
+      "part_url": "https://jlcpcb.com/partdetail/-/C25819",
+      "observed_at_utc": "2026-11-11T11:47:00Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [],
+      "cost_per_board_usd": 0.0016,
+      "cost_100_boards_usd": 0.16
+    },
+    {
+      "lcsc": "C2913192",
+      "designators": [
+        "U1"
+      ],
+      "quantity_per_board": 1,
+      "required_quantity_100_boards": 100,
+      "verification_status": "verified_live",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2913192",
+      "previous_evidence_files": [
+        "Assets/core/sourcing-2026-11-11.json"
+      ],
+      "design_values": [
+        "ESP32-S3"
+      ],
+      "manufacturer": "Espressif Systems",
+      "manufacturer_part_number": "ESP32-S3",
+      "package": "QFN-56-EP(7x7)",
+      "library_type": "expand",
+      "available_stock": 781,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 891,
+      "total_stock": 891,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 0,
+      "selected_tier": {
+        "min_quantity": 100,
+        "max_quantity": 499,
+        "unit_usd": 2.0662
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 9,
+          "unit_usd": 2.8018
+        },
+        {
+          "min_quantity": 10,
+          "max_quantity": 29,
+          "unit_usd": 2.4944
+        },
+        {
+          "min_quantity": 30,
+          "max_quantity": 99,
+          "unit_usd": 2.3016
+        },
+        {
+          "min_quantity": 100,
+          "max_quantity": 499,
+          "unit_usd": 2.0662
+        },
+        {
+          "min_quantity": 500,
+          "max_quantity": 999,
+          "unit_usd": 1.9599
+        },
+        {
+          "min_quantity": 1000,
+          "max_quantity": null,
+          "unit_usd": 1.9125
+        }
+      ],
+      "unit_price_usd": 2.0662,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at 100 boards",
+      "part_url": "https://jlcpcb.com/partdetail/-/C2913192",
+      "observed_at_utc": "2026-11-11T11:47:45Z",
+      "cost_per_board_usd": 2.0662,
+      "cost_100_boards_usd": 206.62
+    },
+    {
+      "lcsc": "C2927038",
+      "manufacturer": "DEALON",
+      "manufacturer_part_number": "USB-TYPE-C-018",
+      "package": "SMD",
+      "library_type": "expand",
+      "available_stock": 194721,
+      "stock_source_field": "stockCount",
+      "overseas_stock": 194721,
+      "total_stock": 194721,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 0,
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 99,
+          "unit_usd": 0.0635
+        },
+        {
+          "min_quantity": 100,
+          "max_quantity": 299,
+          "unit_usd": 0.0506
+        },
+        {
+          "min_quantity": 300,
+          "max_quantity": 1499,
+          "unit_usd": 0.044
+        },
+        {
+          "min_quantity": 1500,
+          "max_quantity": 4499,
+          "unit_usd": 0.0393
+        },
+        {
+          "min_quantity": 4500,
+          "max_quantity": 10499,
+          "unit_usd": 0.0354
+        },
+        {
+          "min_quantity": 10500,
+          "max_quantity": null,
+          "unit_usd": 0.0334
+        }
+      ],
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2927038",
+      "part_url": "https://jlcpcb.com/partdetail/C2927038",
+      "observed_at_utc": "2026-11-12T13:22:00.833419+00:00",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [],
+      "designators": [
+        "J1"
+      ],
+      "design_values": [
+        "USB-TYPE-C-018"
+      ],
+      "quantity_per_board": 1,
+      "required_quantity_100_boards": 100,
+      "selected_tier": {
+        "min_quantity": 100,
+        "max_quantity": 299,
+        "unit_usd": 0.0506
+      },
+      "unit_price_usd": 0.0506,
+      "cost_per_board_usd": 0.0506,
+      "cost_100_boards_usd": 5.06,
+      "stock_sufficient": true
+    },
+    {
+      "lcsc": "C2941042",
+      "designators": [
+        "U3",
+        "U5"
+      ],
+      "design_values": [
+        "LM74700QDBVRQ1"
+      ],
+      "quantity_per_board": 2,
+      "required_quantity_100_boards": 200,
+      "manufacturer": "Texas Instruments",
+      "manufacturer_part_number": "LM74700QDBVRQ1",
+      "package": "SOT-23-6",
+      "library_type": "expand",
+      "available_stock": 18978,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 19915,
+      "total_stock": 19915,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 0,
+      "selected_tier": {
+        "min_quantity": 100,
+        "max_quantity": 499,
+        "unit_usd": 2.0515
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 9,
+          "unit_usd": 2.7282
+        },
+        {
+          "min_quantity": 10,
+          "max_quantity": 29,
+          "unit_usd": 2.4536
+        },
+        {
+          "min_quantity": 30,
+          "max_quantity": 99,
+          "unit_usd": 2.282
+        },
+        {
+          "min_quantity": 100,
+          "max_quantity": 499,
+          "unit_usd": 2.0515
+        },
+        {
+          "min_quantity": 500,
+          "max_quantity": 999,
+          "unit_usd": 1.973
+        },
+        {
+          "min_quantity": 1000,
+          "max_quantity": null,
+          "unit_usd": 1.9387
+        }
+      ],
+      "unit_price_usd": 2.0515,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2941042",
+      "part_url": "https://jlcpcb.com/partdetail/-/C2941042",
+      "observed_at_utc": "2026-11-11T11:47:01Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/power/stock-summary.json"
+      ],
+      "cost_per_board_usd": 4.103,
+      "cost_100_boards_usd": 410.3
+    },
+    {
+      "lcsc": "C307331",
+      "designators": [
+        "C5",
+        "C7"
+      ],
+      "design_values": [
+        "100nF 50V"
+      ],
+      "quantity_per_board": 2,
+      "required_quantity_100_boards": 200,
+      "manufacturer": "Samsung Electro-Mechanics",
+      "manufacturer_part_number": "CL05B104KB54PNC",
+      "package": "0402",
+      "library_type": "base",
+      "available_stock": 15474133,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 20571552,
+      "total_stock": 20571552,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": null,
+      "assembly_attrition_quantity": 12,
+      "selected_tier": {
+        "min_quantity": 1,
+        "max_quantity": 999,
+        "unit_usd": 0.0085
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 999,
+          "unit_usd": 0.0085
+        },
+        {
+          "min_quantity": 1000,
+          "max_quantity": 2999,
+          "unit_usd": 0.0063
+        },
+        {
+          "min_quantity": 3000,
+          "max_quantity": 9999,
+          "unit_usd": 0.0054
+        },
+        {
+          "min_quantity": 10000,
+          "max_quantity": 49999,
+          "unit_usd": 0.0046
+        },
+        {
+          "min_quantity": 50000,
+          "max_quantity": 99999,
+          "unit_usd": 0.0043
+        },
+        {
+          "min_quantity": 100000,
+          "max_quantity": null,
+          "unit_usd": 0.0042
+        }
+      ],
+      "unit_price_usd": 0.0085,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/partdetail/C307331",
+      "part_url": "https://jlcpcb.com/partdetail/C307331",
+      "observed_at_utc": "2026-11-11T19:44:21Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/power/C307331-sourcing.json"
+      ],
+      "cost_per_board_usd": 0.017,
+      "cost_100_boards_usd": 1.7
+    },
+    {
+      "lcsc": "C31850",
+      "designators": [
+        "R23"
+      ],
+      "quantity_per_board": 1,
+      "required_quantity_100_boards": 100,
+      "verification_status": "verified_live",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C31850",
+      "previous_evidence_files": [
+        "Assets/io/jlcpcb_evidence.json"
+      ],
+      "design_values": [
+        "22k"
+      ],
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "manufacturer_part_number": "0603WAF2202T5E",
+      "package": "0603",
+      "library_type": "base",
+      "available_stock": 2239622,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 2562823,
+      "total_stock": 2562823,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 10,
+      "selected_tier": {
+        "min_quantity": 1,
+        "max_quantity": 999,
+        "unit_usd": 0.0042
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 999,
+          "unit_usd": 0.0042
+        },
+        {
+          "min_quantity": 1000,
+          "max_quantity": 4999,
+          "unit_usd": 0.0032
+        },
+        {
+          "min_quantity": 5000,
+          "max_quantity": 9999,
+          "unit_usd": 0.0026
+        },
+        {
+          "min_quantity": 10000,
+          "max_quantity": 49999,
+          "unit_usd": 0.0023
+        },
+        {
+          "min_quantity": 50000,
+          "max_quantity": 50199,
+          "unit_usd": 0.002
+        },
+        {
+          "min_quantity": 50200,
+          "max_quantity": null,
+          "unit_usd": 0.002
+        }
+      ],
+      "unit_price_usd": 0.0042,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at 100 boards",
+      "part_url": "https://jlcpcb.com/partdetail/-/C31850",
+      "observed_at_utc": "2026-11-11T11:47:44Z",
+      "cost_per_board_usd": 0.0042,
+      "cost_100_boards_usd": 0.42
+    },
+    {
+      "lcsc": "C32347484",
+      "designators": [
+        "U6"
+      ],
+      "design_values": [
+        "LMR51410YFDBVR"
+      ],
+      "quantity_per_board": 1,
+      "required_quantity_100_boards": 100,
+      "manufacturer": "Texas Instruments",
+      "manufacturer_part_number": "LMR51410YFDBVR",
+      "package": "SOT-23-6",
+      "library_type": "expand",
+      "available_stock": 813,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 998,
+      "total_stock": 998,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 0,
+      "selected_tier": {
+        "min_quantity": 100,
+        "max_quantity": 499,
+        "unit_usd": 0.85
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 9,
+          "unit_usd": 1.123
+        },
+        {
+          "min_quantity": 10,
+          "max_quantity": 29,
+          "unit_usd": 1.02
+        },
+        {
+          "min_quantity": 30,
+          "max_quantity": 99,
+          "unit_usd": 0.9236
+        },
+        {
+          "min_quantity": 100,
+          "max_quantity": 499,
+          "unit_usd": 0.85
+        },
+        {
+          "min_quantity": 500,
+          "max_quantity": 999,
+          "unit_usd": 0.8206
+        },
+        {
+          "min_quantity": 1000,
+          "max_quantity": null,
+          "unit_usd": 0.8059
+        }
+      ],
+      "unit_price_usd": 0.85,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C32347484",
+      "part_url": "https://jlcpcb.com/partdetail/-/C32347484",
+      "observed_at_utc": "2026-11-11T11:47:01Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/io/jlcpcb_evidence.json"
+      ],
+      "cost_per_board_usd": 0.85,
+      "cost_100_boards_usd": 85.0
+    },
+    {
+      "lcsc": "C38117",
+      "designators": [
+        "L1"
+      ],
+      "design_values": [
+        "10uH 1.5A Isat1.95A"
+      ],
+      "quantity_per_board": 1,
+      "required_quantity_100_boards": 100,
+      "manufacturer": "Sunlord",
+      "manufacturer_part_number": "SWPA4030S100MT",
+      "package": "SMD,4x4mm",
+      "library_type": "expand",
+      "available_stock": 37531,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 38958,
+      "total_stock": 38958,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 4,
+      "selected_tier": {
+        "min_quantity": 100,
+        "max_quantity": 299,
+        "unit_usd": 0.0493
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 99,
+          "unit_usd": 0.0587
+        },
+        {
+          "min_quantity": 100,
+          "max_quantity": 299,
+          "unit_usd": 0.0493
+        },
+        {
+          "min_quantity": 300,
+          "max_quantity": 1999,
+          "unit_usd": 0.0445
+        },
+        {
+          "min_quantity": 2000,
+          "max_quantity": 3999,
+          "unit_usd": 0.036
+        },
+        {
+          "min_quantity": 4000,
+          "max_quantity": 9999,
+          "unit_usd": 0.0345
+        },
+        {
+          "min_quantity": 10000,
+          "max_quantity": null,
+          "unit_usd": 0.0336
+        }
+      ],
+      "unit_price_usd": 0.0493,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C38117",
+      "part_url": "https://jlcpcb.com/partdetail/-/C38117",
+      "observed_at_utc": "2026-11-11T11:47:00Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/io/jlcpcb_evidence.json"
+      ],
+      "cost_per_board_usd": 0.0493,
+      "cost_100_boards_usd": 4.93
+    },
+    {
+      "lcsc": "C45783",
+      "designators": [
+        "C10",
+        "C11",
+        "C12",
+        "C13"
+      ],
+      "quantity_per_board": 4,
+      "required_quantity_100_boards": 400,
+      "verification_status": "verified_live",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C45783",
+      "previous_evidence_files": [
+        "Assets/io/jlcpcb_evidence.json"
+      ],
+      "design_values": [
+        "22uF 25V"
+      ],
+      "manufacturer": "Samsung Electro-Mechanics",
+      "manufacturer_part_number": "CL21A226MAQNNNE",
+      "package": "0805",
+      "library_type": "base",
+      "available_stock": 2799208,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 3761752,
+      "total_stock": 3761752,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 4,
+      "selected_tier": {
+        "min_quantity": 200,
+        "max_quantity": 599,
+        "unit_usd": 0.0842
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 199,
+          "unit_usd": 0.1055
+        },
+        {
+          "min_quantity": 200,
+          "max_quantity": 599,
+          "unit_usd": 0.0842
+        },
+        {
+          "min_quantity": 600,
+          "max_quantity": 1999,
+          "unit_usd": 0.0733
+        },
+        {
+          "min_quantity": 2000,
+          "max_quantity": 9999,
+          "unit_usd": 0.0641
+        },
+        {
+          "min_quantity": 10000,
+          "max_quantity": 19999,
+          "unit_usd": 0.061
+        },
+        {
+          "min_quantity": 20000,
+          "max_quantity": null,
+          "unit_usd": 0.0589
+        }
+      ],
+      "unit_price_usd": 0.0842,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at 100 boards",
+      "part_url": "https://jlcpcb.com/partdetail/-/C45783",
+      "observed_at_utc": "2026-11-11T11:47:44Z",
+      "cost_per_board_usd": 0.3368,
+      "cost_100_boards_usd": 33.68
+    },
+    {
+      "lcsc": "C52923",
+      "designators": [
+        "C106",
+        "C109",
+        "C111"
+      ],
+      "design_values": [
+        "1uF 25V"
+      ],
+      "quantity_per_board": 3,
+      "required_quantity_100_boards": 300,
+      "manufacturer": "Samsung Electro-Mechanics",
+      "manufacturer_part_number": "CL05A105KA5NQNC",
+      "package": "0402",
+      "library_type": "base",
+      "available_stock": 8484075,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 10734322,
+      "total_stock": 10734322,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 12,
+      "selected_tier": {
+        "min_quantity": 1,
+        "max_quantity": 999,
+        "unit_usd": 0.0057
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 999,
+          "unit_usd": 0.0057
+        },
+        {
+          "min_quantity": 1000,
+          "max_quantity": 2999,
+          "unit_usd": 0.0043
+        },
+        {
+          "min_quantity": 3000,
+          "max_quantity": 9999,
+          "unit_usd": 0.0037
+        },
+        {
+          "min_quantity": 10000,
+          "max_quantity": 49999,
+          "unit_usd": 0.0032
+        },
+        {
+          "min_quantity": 50000,
+          "max_quantity": 99999,
+          "unit_usd": 0.003
+        },
+        {
+          "min_quantity": 100000,
+          "max_quantity": null,
+          "unit_usd": 0.0029
+        }
+      ],
+      "unit_price_usd": 0.0057,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C52923",
+      "part_url": "https://jlcpcb.com/partdetail/-/C52923",
+      "observed_at_utc": "2026-11-11T11:47:00Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/core/sourcing-2026-11-11.json"
+      ],
+      "cost_per_board_usd": 0.0171,
+      "cost_100_boards_usd": 1.71
+    },
+    {
+      "lcsc": "C55251566",
+      "designators": [
+        "J2",
+        "J3",
+        "J4"
+      ],
+      "design_values": [
+        "2060-452-HDGC"
+      ],
+      "quantity_per_board": 3,
+      "required_quantity_100_boards": 300,
+      "manufacturer": "HDGC",
+      "manufacturer_part_number": "2060-452-HDGC",
+      "package": "SMD,P=4mm,Surface Mount\uff0cRight Angle",
+      "library_type": "expand",
+      "available_stock": 19989,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 20035,
+      "total_stock": 20035,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 0,
+      "selected_tier": {
+        "min_quantity": 150,
+        "max_quantity": 999,
+        "unit_usd": 0.166
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 49,
+          "unit_usd": 0.2366
+        },
+        {
+          "min_quantity": 50,
+          "max_quantity": 149,
+          "unit_usd": 0.1872
+        },
+        {
+          "min_quantity": 150,
+          "max_quantity": 999,
+          "unit_usd": 0.166
+        },
+        {
+          "min_quantity": 1000,
+          "max_quantity": 1999,
+          "unit_usd": 0.1396
+        },
+        {
+          "min_quantity": 2000,
+          "max_quantity": 4999,
+          "unit_usd": 0.1279
+        },
+        {
+          "min_quantity": 5000,
+          "max_quantity": null,
+          "unit_usd": 0.1207
+        }
+      ],
+      "unit_price_usd": 0.166,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C55251566",
+      "part_url": "https://jlcpcb.com/partdetail/-/C55251566",
+      "observed_at_utc": "2026-11-11T11:47:01Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/io/jlcpcb_evidence.json"
+      ],
+      "cost_per_board_usd": 0.498,
+      "cost_100_boards_usd": 49.8
+    },
+    {
+      "lcsc": "C57269",
+      "designators": [
+        "L2"
+      ],
+      "design_values": [
+        "4.7uH 2A Isat2.9A"
+      ],
+      "quantity_per_board": 1,
+      "required_quantity_100_boards": 100,
+      "manufacturer": "Sunlord",
+      "manufacturer_part_number": "SWPA4030S4R7MT",
+      "package": "SMD,4x4mm",
+      "library_type": "expand",
+      "available_stock": 28128,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 28970,
+      "total_stock": 28970,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 5,
+      "selected_tier": {
+        "min_quantity": 100,
+        "max_quantity": 299,
+        "unit_usd": 0.0466
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 99,
+          "unit_usd": 0.0569
+        },
+        {
+          "min_quantity": 100,
+          "max_quantity": 299,
+          "unit_usd": 0.0466
+        },
+        {
+          "min_quantity": 300,
+          "max_quantity": 1999,
+          "unit_usd": 0.0414
+        },
+        {
+          "min_quantity": 2000,
+          "max_quantity": 3999,
+          "unit_usd": 0.0339
+        },
+        {
+          "min_quantity": 4000,
+          "max_quantity": 9999,
+          "unit_usd": 0.0308
+        },
+        {
+          "min_quantity": 10000,
+          "max_quantity": null,
+          "unit_usd": 0.0291
+        }
+      ],
+      "unit_price_usd": 0.0466,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C57269",
+      "part_url": "https://jlcpcb.com/partdetail/-/C57269",
+      "observed_at_utc": "2026-11-11T11:47:00Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/io/jlcpcb_evidence.json"
+      ],
+      "cost_per_board_usd": 0.0466,
+      "cost_100_boards_usd": 4.66
+    },
+    {
+      "lcsc": "C655034",
+      "designators": [
+        "Y1"
+      ],
+      "quantity_per_board": 1,
+      "required_quantity_100_boards": 100,
+      "verification_status": "verified_live",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C655034",
+      "previous_evidence_files": [
+        "Assets/core/sourcing-2026-11-11.json"
+      ],
+      "design_values": [
+        "40MHz 12pF 10ppm"
+      ],
+      "manufacturer": "HD",
+      "manufacturer_part_number": "7B040000M01",
+      "package": "SMD3225-4P",
+      "library_type": "expand",
+      "available_stock": 2657,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 2714,
+      "total_stock": 2714,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 4,
+      "selected_tier": {
+        "min_quantity": 100,
+        "max_quantity": 299,
+        "unit_usd": 0.0532
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 99,
+          "unit_usd": 0.068
+        },
+        {
+          "min_quantity": 100,
+          "max_quantity": 299,
+          "unit_usd": 0.0532
+        },
+        {
+          "min_quantity": 300,
+          "max_quantity": 2999,
+          "unit_usd": 0.0458
+        },
+        {
+          "min_quantity": 3000,
+          "max_quantity": 5999,
+          "unit_usd": 0.0432
+        },
+        {
+          "min_quantity": 6000,
+          "max_quantity": 8999,
+          "unit_usd": 0.0388
+        },
+        {
+          "min_quantity": 9000,
+          "max_quantity": null,
+          "unit_usd": 0.0365
+        }
+      ],
+      "unit_price_usd": 0.0532,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at 100 boards",
+      "part_url": "https://jlcpcb.com/partdetail/-/C655034",
+      "observed_at_utc": "2026-11-11T11:47:45Z",
+      "cost_per_board_usd": 0.0532,
+      "cost_100_boards_usd": 5.32
+    },
+    {
+      "lcsc": "C720477",
+      "designators": [
+        "SW1"
+      ],
+      "design_values": [
+        "TS-1088-AR02016"
+      ],
+      "quantity_per_board": 1,
+      "required_quantity_100_boards": 100,
+      "manufacturer": "XUNPU",
+      "manufacturer_part_number": "TS-1088-AR02016",
+      "package": "SMD,4x3mm",
+      "library_type": "base",
+      "available_stock": 850648,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 921407,
+      "total_stock": 921407,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 4,
+      "selected_tier": {
+        "min_quantity": 100,
+        "max_quantity": 299,
+        "unit_usd": 0.0414
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 99,
+          "unit_usd": 0.0515
+        },
+        {
+          "min_quantity": 100,
+          "max_quantity": 299,
+          "unit_usd": 0.0414
+        },
+        {
+          "min_quantity": 300,
+          "max_quantity": 999,
+          "unit_usd": 0.0363
+        },
+        {
+          "min_quantity": 1000,
+          "max_quantity": 3999,
+          "unit_usd": 0.0321
+        },
+        {
+          "min_quantity": 4000,
+          "max_quantity": 7999,
+          "unit_usd": 0.0296
+        },
+        {
+          "min_quantity": 8000,
+          "max_quantity": null,
+          "unit_usd": 0.0287
+        }
+      ],
+      "unit_price_usd": 0.0414,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C720477",
+      "part_url": "https://jlcpcb.com/partdetail/-/C720477",
+      "observed_at_utc": "2026-11-11T11:47:01Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/io/jlcpcb_evidence.json"
+      ],
+      "cost_per_board_usd": 0.0414,
+      "cost_100_boards_usd": 4.14
+    },
+    {
+      "lcsc": "C7470946",
+      "designators": [
+        "D3"
+      ],
+      "design_values": [
+        "SMBJ24A"
+      ],
+      "quantity_per_board": 1,
+      "required_quantity_100_boards": 100,
+      "manufacturer": "SURGING",
+      "manufacturer_part_number": "SMBJ24A",
+      "package": "DO-214AA",
+      "library_type": "expand",
+      "available_stock": 10310,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 10517,
+      "total_stock": 10517,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 2,
+      "selected_tier": {
+        "min_quantity": 100,
+        "max_quantity": 299,
+        "unit_usd": 0.0403
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 99,
+          "unit_usd": 0.0502
+        },
+        {
+          "min_quantity": 100,
+          "max_quantity": 299,
+          "unit_usd": 0.0403
+        },
+        {
+          "min_quantity": 300,
+          "max_quantity": 2999,
+          "unit_usd": 0.0352
+        },
+        {
+          "min_quantity": 3000,
+          "max_quantity": 5999,
+          "unit_usd": 0.0314
+        },
+        {
+          "min_quantity": 6000,
+          "max_quantity": 8999,
+          "unit_usd": 0.0285
+        },
+        {
+          "min_quantity": 9000,
+          "max_quantity": null,
+          "unit_usd": 0.027
+        }
+      ],
+      "unit_price_usd": 0.0403,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C7470946",
+      "part_url": "https://jlcpcb.com/partdetail/-/C7470946",
+      "observed_at_utc": "2026-11-11T11:47:01Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/io/jlcpcb_evidence.json"
+      ],
+      "cost_per_board_usd": 0.0403,
+      "cost_100_boards_usd": 4.03
+    },
+    {
+      "lcsc": "C7484",
+      "designators": [
+        "U8",
+        "U9"
+      ],
+      "design_values": [
+        "SN74AHCT1G125DBVR"
+      ],
+      "quantity_per_board": 2,
+      "required_quantity_100_boards": 200,
+      "manufacturer": "Texas Instruments",
+      "manufacturer_part_number": "SN74AHCT1G125DBVR",
+      "package": "SOT-23-5",
+      "library_type": "expand",
+      "available_stock": 18376,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 35234,
+      "total_stock": 35234,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 2,
+      "selected_tier": {
+        "min_quantity": 150,
+        "max_quantity": 499,
+        "unit_usd": 0.0695
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 49,
+          "unit_usd": 0.0999
+        },
+        {
+          "min_quantity": 50,
+          "max_quantity": 149,
+          "unit_usd": 0.0797
+        },
+        {
+          "min_quantity": 150,
+          "max_quantity": 499,
+          "unit_usd": 0.0695
+        },
+        {
+          "min_quantity": 500,
+          "max_quantity": 2999,
+          "unit_usd": 0.0618
+        },
+        {
+          "min_quantity": 3000,
+          "max_quantity": 5999,
+          "unit_usd": 0.0519
+        },
+        {
+          "min_quantity": 6000,
+          "max_quantity": null,
+          "unit_usd": 0.0488
+        }
+      ],
+      "unit_price_usd": 0.0695,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C7484",
+      "part_url": "https://jlcpcb.com/partdetail/-/C7484",
+      "observed_at_utc": "2026-11-11T11:46:59Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/io/jlcpcb_evidence.json"
+      ],
+      "cost_per_board_usd": 0.139,
+      "cost_100_boards_usd": 13.9
+    },
+    {
+      "lcsc": "C7519",
+      "designators": [
+        "U2"
+      ],
+      "design_values": [
+        "USBLC6-2SC6"
+      ],
+      "quantity_per_board": 1,
+      "required_quantity_100_boards": 100,
+      "manufacturer": "STMicroelectronics",
+      "manufacturer_part_number": "USBLC6-2SC6",
+      "package": "SOT-23-6L",
+      "library_type": "expand",
+      "available_stock": 24773,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 26173,
+      "total_stock": 26173,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 2,
+      "selected_tier": {
+        "min_quantity": 50,
+        "max_quantity": 149,
+        "unit_usd": 0.1192
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 49,
+          "unit_usd": 0.1558
+        },
+        {
+          "min_quantity": 50,
+          "max_quantity": 149,
+          "unit_usd": 0.1192
+        },
+        {
+          "min_quantity": 150,
+          "max_quantity": 499,
+          "unit_usd": 0.1012
+        },
+        {
+          "min_quantity": 500,
+          "max_quantity": 2999,
+          "unit_usd": 0.0854
+        },
+        {
+          "min_quantity": 3000,
+          "max_quantity": 5999,
+          "unit_usd": 0.081
+        },
+        {
+          "min_quantity": 6000,
+          "max_quantity": null,
+          "unit_usd": 0.0783
+        }
+      ],
+      "unit_price_usd": 0.1192,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C7519",
+      "part_url": "https://jlcpcb.com/partdetail/-/C7519",
+      "observed_at_utc": "2026-11-11T11:47:00Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/io/jlcpcb_evidence.json"
+      ],
+      "cost_per_board_usd": 0.1192,
+      "cost_100_boards_usd": 11.92
+    },
+    {
+      "lcsc": "C81598",
+      "designators": [
+        "D1"
+      ],
+      "design_values": [
+        "1N4148W"
+      ],
+      "quantity_per_board": 1,
+      "required_quantity_100_boards": 100,
+      "manufacturer": "ST(Semtech)",
+      "manufacturer_part_number": "1N4148W",
+      "package": "SOD-123",
+      "library_type": "base",
+      "available_stock": 3020259,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 3413062,
+      "total_stock": 3413062,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 14,
+      "selected_tier": {
+        "min_quantity": 1,
+        "max_quantity": 499,
+        "unit_usd": 0.0124
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 499,
+          "unit_usd": 0.0124
+        },
+        {
+          "min_quantity": 500,
+          "max_quantity": 2999,
+          "unit_usd": 0.0097
+        },
+        {
+          "min_quantity": 3000,
+          "max_quantity": 5999,
+          "unit_usd": 0.0075
+        },
+        {
+          "min_quantity": 6000,
+          "max_quantity": 23999,
+          "unit_usd": 0.0066
+        },
+        {
+          "min_quantity": 24000,
+          "max_quantity": 50999,
+          "unit_usd": 0.0062
+        },
+        {
+          "min_quantity": 51000,
+          "max_quantity": null,
+          "unit_usd": 0.006
+        }
+      ],
+      "unit_price_usd": 0.0124,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C81598",
+      "part_url": "https://jlcpcb.com/partdetail/-/C81598",
+      "observed_at_utc": "2026-11-11T11:47:01Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [],
+      "cost_per_board_usd": 0.0124,
+      "cost_100_boards_usd": 1.24
+    },
+    {
+      "lcsc": "C840100",
+      "designators": [
+        "Q1",
+        "Q3"
+      ],
+      "design_values": [
+        "CSD18543Q3A"
+      ],
+      "quantity_per_board": 2,
+      "required_quantity_100_boards": 200,
+      "manufacturer": "Texas Instruments",
+      "manufacturer_part_number": "CSD18543Q3A",
+      "package": "VSONP-8(3.3x3.3)",
+      "library_type": "expand",
+      "available_stock": 1755,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 2206,
+      "total_stock": 2206,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 0,
+      "selected_tier": {
+        "min_quantity": 100,
+        "max_quantity": 499,
+        "unit_usd": 0.9694
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 9,
+          "unit_usd": 1.3339
+        },
+        {
+          "min_quantity": 10,
+          "max_quantity": 29,
+          "unit_usd": 1.1524
+        },
+        {
+          "min_quantity": 30,
+          "max_quantity": 99,
+          "unit_usd": 1.0609
+        },
+        {
+          "min_quantity": 100,
+          "max_quantity": 499,
+          "unit_usd": 0.9694
+        },
+        {
+          "min_quantity": 500,
+          "max_quantity": 999,
+          "unit_usd": 0.9154
+        },
+        {
+          "min_quantity": 1000,
+          "max_quantity": null,
+          "unit_usd": 0.8876
+        }
+      ],
+      "unit_price_usd": 0.9694,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C840100",
+      "part_url": "https://jlcpcb.com/partdetail/-/C840100",
+      "observed_at_utc": "2026-11-11T11:47:01Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/power/stock-summary.json"
+      ],
+      "cost_per_board_usd": 1.9388,
+      "cost_100_boards_usd": 193.88
+    },
+    {
+      "lcsc": "C84817",
+      "designators": [
+        "U7"
+      ],
+      "design_values": [
+        "MT3608"
+      ],
+      "quantity_per_board": 1,
+      "required_quantity_100_boards": 100,
+      "manufacturer": "XI'AN Aerosemi Tech",
+      "manufacturer_part_number": "MT3608",
+      "package": "SOT-23-6",
+      "library_type": "expand",
+      "available_stock": 26822,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 27463,
+      "total_stock": 27463,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 1,
+      "selected_tier": {
+        "min_quantity": 100,
+        "max_quantity": 499,
+        "unit_usd": 0.0823
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 9,
+          "unit_usd": 0.0953
+        },
+        {
+          "min_quantity": 10,
+          "max_quantity": 29,
+          "unit_usd": 0.0886
+        },
+        {
+          "min_quantity": 30,
+          "max_quantity": 99,
+          "unit_usd": 0.085
+        },
+        {
+          "min_quantity": 100,
+          "max_quantity": 499,
+          "unit_usd": 0.0823
+        },
+        {
+          "min_quantity": 500,
+          "max_quantity": 999,
+          "unit_usd": 0.0813
+        },
+        {
+          "min_quantity": 1000,
+          "max_quantity": null,
+          "unit_usd": 0.0805
+        }
+      ],
+      "unit_price_usd": 0.0823,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C84817",
+      "part_url": "https://jlcpcb.com/partdetail/-/C84817",
+      "observed_at_utc": "2026-11-11T11:47:01Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/io/jlcpcb_evidence.json"
+      ],
+      "cost_per_board_usd": 0.0823,
+      "cost_100_boards_usd": 8.23
+    },
+    {
+      "lcsc": "C913699",
+      "designators": [
+        "L101"
+      ],
+      "design_values": [
+        "24nH"
+      ],
+      "quantity_per_board": 1,
+      "required_quantity_100_boards": 100,
+      "manufacturer": "Murata Electronics",
+      "manufacturer_part_number": "LQW15AN24NH00D",
+      "package": "0402",
+      "library_type": "expand",
+      "available_stock": 3005,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 3032,
+      "total_stock": 3032,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 4,
+      "selected_tier": {
+        "min_quantity": 50,
+        "max_quantity": 149,
+        "unit_usd": 0.0944
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 49,
+          "unit_usd": 0.1179
+        },
+        {
+          "min_quantity": 50,
+          "max_quantity": 149,
+          "unit_usd": 0.0944
+        },
+        {
+          "min_quantity": 150,
+          "max_quantity": 499,
+          "unit_usd": 0.0826
+        },
+        {
+          "min_quantity": 500,
+          "max_quantity": 2499,
+          "unit_usd": 0.0738
+        },
+        {
+          "min_quantity": 2500,
+          "max_quantity": 4999,
+          "unit_usd": 0.0667
+        },
+        {
+          "min_quantity": 5000,
+          "max_quantity": null,
+          "unit_usd": 0.0631
+        }
+      ],
+      "unit_price_usd": 0.0944,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C913699",
+      "part_url": "https://jlcpcb.com/partdetail/-/C913699",
+      "observed_at_utc": "2026-11-11T11:47:01Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/core/sourcing-2026-11-11.json"
+      ],
+      "cost_per_board_usd": 0.0944,
+      "cost_100_boards_usd": 9.44
+    },
+    {
+      "lcsc": "C98043",
+      "designators": [
+        "L102"
+      ],
+      "design_values": [
+        "2.7nH"
+      ],
+      "quantity_per_board": 1,
+      "required_quantity_100_boards": 100,
+      "manufacturer": "Murata Electronics",
+      "manufacturer_part_number": "LQP03TN2N7B02D",
+      "package": "0201",
+      "library_type": "expand",
+      "available_stock": 6382,
+      "stock_source_field": "canPresaleNumber",
+      "overseas_stock": 6870,
+      "total_stock": 6870,
+      "stock_sufficient": true,
+      "is_buy_component": "1",
+      "no_buy_reason": null,
+      "minimum_purchase_quantity": 1,
+      "assembly_attrition_quantity": 10,
+      "selected_tier": {
+        "min_quantity": 1,
+        "max_quantity": 499,
+        "unit_usd": 0.0166
+      },
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 499,
+          "unit_usd": 0.0166
+        },
+        {
+          "min_quantity": 500,
+          "max_quantity": 1499,
+          "unit_usd": 0.0135
+        },
+        {
+          "min_quantity": 1500,
+          "max_quantity": 14999,
+          "unit_usd": 0.0118
+        },
+        {
+          "min_quantity": 15000,
+          "max_quantity": 29999,
+          "unit_usd": 0.0108
+        },
+        {
+          "min_quantity": 30000,
+          "max_quantity": 44999,
+          "unit_usd": 0.0099
+        },
+        {
+          "min_quantity": 45000,
+          "max_quantity": null,
+          "unit_usd": 0.0094
+        }
+      ],
+      "unit_price_usd": 0.0166,
+      "price_basis": "Exact public quantity tier for aggregate populated quantity at100 boards",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C98043",
+      "part_url": "https://jlcpcb.com/partdetail/-/C98043",
+      "observed_at_utc": "2026-11-11T11:47:01Z",
+      "verification_status": "verified_live",
+      "previous_evidence_files": [
+        "Assets/core/sourcing-2026-11-11.json"
+      ],
+      "cost_per_board_usd": 0.0166,
+      "cost_100_boards_usd": 1.66
+    }
+  ],
+  "designators": [
+    {
+      "designator": "U1",
+      "value": "ESP32-S3",
+      "lcsc": "C2913192",
+      "footprint": "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP4x4mm",
+      "fitted": true
+    },
+    {
+      "designator": "U10",
+      "value": "W25Q32JVSSIQ",
+      "lcsc": "C179173",
+      "footprint": "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm",
+      "fitted": true
+    },
+    {
+      "designator": "L100",
+      "value": "2nH 900mA",
+      "lcsc": "C18216",
+      "footprint": "Inductor_SMD:L_0402_1005Metric",
+      "fitted": true
+    },
+    {
+      "designator": "C100",
+      "value": "10uF 10V",
+      "lcsc": "C19702",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "fitted": true
+    },
+    {
+      "designator": "C101",
+      "value": "100nF 16V",
+      "lcsc": "C1525",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "fitted": true
+    },
+    {
+      "designator": "C102",
+      "value": "100nF 16V",
+      "lcsc": "C1525",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "fitted": true
+    },
+    {
+      "designator": "C103",
+      "value": "100nF 16V",
+      "lcsc": "C1525",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "fitted": true
+    },
+    {
+      "designator": "C104",
+      "value": "100nF 16V",
+      "lcsc": "C1525",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "fitted": true
+    },
+    {
+      "designator": "C105",
+      "value": "100nF 16V",
+      "lcsc": "C1525",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "fitted": true
+    },
+    {
+      "designator": "C106",
+      "value": "1uF 25V",
+      "lcsc": "C52923",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "fitted": true
+    },
+    {
+      "designator": "C107",
+      "value": "10uF 10V",
+      "lcsc": "C19702",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "fitted": true
+    },
+    {
+      "designator": "C108",
+      "value": "100nF 16V",
+      "lcsc": "C1525",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "fitted": true
+    },
+    {
+      "designator": "C109",
+      "value": "1uF 25V",
+      "lcsc": "C52923",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "fitted": true
+    },
+    {
+      "designator": "C110",
+      "value": "100nF 16V",
+      "lcsc": "C1525",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "fitted": true
+    },
+    {
+      "designator": "R100",
+      "value": "10k",
+      "lcsc": "C25744",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "fitted": true
+    },
+    {
+      "designator": "C111",
+      "value": "1uF 25V",
+      "lcsc": "C52923",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "fitted": true
+    },
+    {
+      "designator": "R101",
+      "value": "10k",
+      "lcsc": "C25744",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "fitted": true
+    },
+    {
+      "designator": "R102",
+      "value": "10k",
+      "lcsc": "C25744",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "fitted": true
+    },
+    {
+      "designator": "R103",
+      "value": "10k",
+      "lcsc": "C25744",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "fitted": true
+    },
+    {
+      "designator": "Y1",
+      "value": "40MHz 12pF 10ppm",
+      "lcsc": "C655034",
+      "footprint": "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+      "fitted": true
+    },
+    {
+      "designator": "C112",
+      "value": "18pF 50V C0G",
+      "lcsc": "C1549",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "fitted": true
+    },
+    {
+      "designator": "C113",
+      "value": "18pF 50V C0G",
+      "lcsc": "C1549",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "fitted": true
+    },
+    {
+      "designator": "L101",
+      "value": "24nH",
+      "lcsc": "C913699",
+      "footprint": "Inductor_SMD:L_0402_1005Metric",
+      "fitted": true
+    },
+    {
+      "designator": "C114",
+      "value": "1.5pF 50V C0G",
+      "lcsc": "C161414",
+      "footprint": "Capacitor_SMD:C_0201_0603Metric",
+      "fitted": true
+    },
+    {
+      "designator": "L102",
+      "value": "2.7nH",
+      "lcsc": "C98043",
+      "footprint": "Inductor_SMD:L_0201_0603Metric",
+      "fitted": true
+    },
+    {
+      "designator": "C115",
+      "value": "1.5pF 50V C0G",
+      "lcsc": "C161414",
+      "footprint": "Capacitor_SMD:C_0201_0603Metric",
+      "fitted": true
+    },
+    {
+      "designator": "L104",
+      "value": "DNP 0R antenna tune",
+      "lcsc": "C17168",
+      "footprint": "Core:Walsin_RFECA_Tuner_0402",
+      "fitted": false
+    },
+    {
+      "designator": "ANT1",
+      "value": "RFECA3216060A1T",
+      "lcsc": "C127620",
+      "footprint": "Core:Walsin_RFECA3216060A1T_Type1",
+      "fitted": true
+    },
+    {
+      "designator": "R105",
+      "value": "0",
+      "lcsc": "C17168",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "fitted": true
+    },
+    {
+      "designator": "R110",
+      "value": "10k",
+      "lcsc": "C25744",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "fitted": true
+    },
+    {
+      "designator": "J1",
+      "value": "USB-TYPE-C-018",
+      "lcsc": "C2927038",
+      "footprint": "LX0001:USB_C_DEALON_USB_TYPE_C_018",
+      "fitted": true
+    },
+    {
+      "designator": "R1",
+      "value": "5.1k",
+      "lcsc": "C23186",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "fitted": true
+    },
+    {
+      "designator": "R2",
+      "value": "5.1k",
+      "lcsc": "C23186",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "fitted": true
+    },
+    {
+      "designator": "R3",
+      "value": "22",
+      "lcsc": "C23345",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "fitted": true
+    },
+    {
+      "designator": "R4",
+      "value": "22",
+      "lcsc": "C23345",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "fitted": true
+    },
+    {
+      "designator": "U2",
+      "value": "USBLC6-2SC6",
+      "lcsc": "C7519",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "fitted": true
+    },
+    {
+      "designator": "C6",
+      "value": "1uF 50V",
+      "lcsc": "C15849",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "fitted": true
+    },
+    {
+      "designator": "U6",
+      "value": "LMR51410YFDBVR",
+      "lcsc": "C32347484",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "fitted": true
+    },
+    {
+      "designator": "C8",
+      "value": "10uF 50V",
+      "lcsc": "C13585",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric",
+      "fitted": true
+    },
+    {
+      "designator": "C9",
+      "value": "100nF 50V",
+      "lcsc": "C14663",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "fitted": true
+    },
+    {
+      "designator": "L1",
+      "value": "10uH 1.5A Isat1.95A",
+      "lcsc": "C38117",
+      "footprint": "Inductor_SMD:L_Sunlord_SWPA4030S",
+      "fitted": true
+    },
+    {
+      "designator": "C10",
+      "value": "22uF 25V",
+      "lcsc": "C45783",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "fitted": true
+    },
+    {
+      "designator": "C11",
+      "value": "22uF 25V",
+      "lcsc": "C45783",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "fitted": true
+    },
+    {
+      "designator": "U7",
+      "value": "MT3608",
+      "lcsc": "C84817",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "fitted": true
+    },
+    {
+      "designator": "L2",
+      "value": "4.7uH 2A Isat2.9A",
+      "lcsc": "C57269",
+      "footprint": "Inductor_SMD:L_Sunlord_SWPA4030S",
+      "fitted": true
+    },
+    {
+      "designator": "D2",
+      "value": "SS14",
+      "lcsc": "C2480",
+      "footprint": "Diode_SMD:D_SMA",
+      "fitted": true
+    },
+    {
+      "designator": "C12",
+      "value": "22uF 25V",
+      "lcsc": "C45783",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "fitted": true
+    },
+    {
+      "designator": "C13",
+      "value": "22uF 25V",
+      "lcsc": "C45783",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "fitted": true
+    },
+    {
+      "designator": "R14",
+      "value": "73.2k",
+      "lcsc": "C14890",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "fitted": true
+    },
+    {
+      "designator": "R15",
+      "value": "10k",
+      "lcsc": "C25804",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "fitted": true
+    },
+    {
+      "designator": "R22",
+      "value": "100k",
+      "lcsc": "C25803",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "fitted": true
+    },
+    {
+      "designator": "R23",
+      "value": "22k",
+      "lcsc": "C31850",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "fitted": true
+    },
+    {
+      "designator": "R24",
+      "value": "10k",
+      "lcsc": "C25804",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "fitted": true
+    },
+    {
+      "designator": "D3",
+      "value": "SMBJ24A",
+      "lcsc": "C7470946",
+      "footprint": "Diode_SMD:D_SMB",
+      "fitted": true
+    },
+    {
+      "designator": "U8",
+      "value": "SN74AHCT1G125DBVR",
+      "lcsc": "C7484",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+      "fitted": true
+    },
+    {
+      "designator": "R16",
+      "value": "100",
+      "lcsc": "C22775",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "fitted": true
+    },
+    {
+      "designator": "R17",
+      "value": "100k",
+      "lcsc": "C25803",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "fitted": true
+    },
+    {
+      "designator": "R18",
+      "value": "100k",
+      "lcsc": "C25803",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "fitted": true
+    },
+    {
+      "designator": "C14",
+      "value": "100nF 50V",
+      "lcsc": "C14663",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "fitted": true
+    },
+    {
+      "designator": "SW1",
+      "value": "TS-1088-AR02016",
+      "lcsc": "C720477",
+      "footprint": "LX0001:SW_TS-1088-AR02016",
+      "fitted": true
+    },
+    {
+      "designator": "U9",
+      "value": "SN74AHCT1G125DBVR",
+      "lcsc": "C7484",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+      "fitted": true
+    },
+    {
+      "designator": "R27",
+      "value": "100",
+      "lcsc": "C22775",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "fitted": true
+    },
+    {
+      "designator": "R28",
+      "value": "100k",
+      "lcsc": "C25803",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "fitted": true
+    },
+    {
+      "designator": "R29",
+      "value": "100k",
+      "lcsc": "C25803",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "fitted": true
+    },
+    {
+      "designator": "C17",
+      "value": "100nF 50V",
+      "lcsc": "C14663",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "fitted": true
+    },
+    {
+      "designator": "J2",
+      "value": "2060-452-HDGC",
+      "lcsc": "C55251566",
+      "footprint": "LX0001:HDGC_2060_452",
+      "fitted": true
+    },
+    {
+      "designator": "J3",
+      "value": "2060-452-HDGC",
+      "lcsc": "C55251566",
+      "footprint": "LX0001:HDGC_2060_452",
+      "fitted": true
+    },
+    {
+      "designator": "J4",
+      "value": "2060-452-HDGC",
+      "lcsc": "C55251566",
+      "footprint": "LX0001:HDGC_2060_452",
+      "fitted": true
+    },
+    {
+      "designator": "D4",
+      "value": "BAT54C",
+      "lcsc": "C2135",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "fitted": true
+    },
+    {
+      "designator": "R30",
+      "value": "10k",
+      "lcsc": "C25804",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "fitted": true
+    },
+    {
+      "designator": "TP1",
+      "value": "GND",
+      "lcsc": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+      "fitted": false
+    },
+    {
+      "designator": "TP2",
+      "value": "+3V3",
+      "lcsc": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+      "fitted": false
+    },
+    {
+      "designator": "TP3",
+      "value": "ESP_EN",
+      "lcsc": "",
+      "footprint": "LX0001:TestPoint_Pad_D0.5mm",
+      "fitted": false
+    },
+    {
+      "designator": "TP6",
+      "value": "GPIO16",
+      "lcsc": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+      "fitted": false
+    },
+    {
+      "designator": "TP7",
+      "value": "GPIO17",
+      "lcsc": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+      "fitted": false
+    },
+    {
+      "designator": "TP8",
+      "value": "+5V_DATA",
+      "lcsc": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+      "fitted": false
+    },
+    {
+      "designator": "TP9",
+      "value": "VSYS",
+      "lcsc": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+      "fitted": false
+    },
+    {
+      "designator": "TP10",
+      "value": "GPIO18_BUTTON",
+      "lcsc": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+      "fitted": false
+    },
+    {
+      "designator": "TP11",
+      "value": "UART_TX",
+      "lcsc": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+      "fitted": false
+    },
+    {
+      "designator": "TP12",
+      "value": "UART_RX",
+      "lcsc": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+      "fitted": false
+    },
+    {
+      "designator": "F1",
+      "value": "8A 32V",
+      "lcsc": "C183158",
+      "footprint": "LX0001:Fuse_SART_S1206_FA",
+      "fitted": true
+    },
+    {
+      "designator": "Q1",
+      "value": "CSD18543Q3A",
+      "lcsc": "C840100",
+      "footprint": "Package_SON:VSON-8_3.3x3.3mm_P0.65mm_NexFET",
+      "fitted": true
+    },
+    {
+      "designator": "U3",
+      "value": "LM74700QDBVRQ1",
+      "lcsc": "C2941042",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "fitted": true
+    },
+    {
+      "designator": "C5",
+      "value": "100nF 50V",
+      "lcsc": "C307331",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "fitted": true
+    },
+    {
+      "designator": "U4",
+      "value": "TPS22965DSGR",
+      "lcsc": "C122837",
+      "footprint": "Package_SON:Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm",
+      "fitted": true
+    },
+    {
+      "designator": "R10",
+      "value": "100k",
+      "lcsc": "C25803",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "fitted": true
+    },
+    {
+      "designator": "Q2",
+      "value": "MMBT3904",
+      "lcsc": "C20526",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "fitted": true
+    },
+    {
+      "designator": "D1",
+      "value": "1N4148W",
+      "lcsc": "C81598",
+      "footprint": "Diode_SMD:D_SOD-123",
+      "fitted": true
+    },
+    {
+      "designator": "R12",
+      "value": "47k",
+      "lcsc": "C25819",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "fitted": true
+    },
+    {
+      "designator": "R13",
+      "value": "100k",
+      "lcsc": "C25803",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "fitted": true
+    },
+    {
+      "designator": "U5",
+      "value": "LM74700QDBVRQ1",
+      "lcsc": "C2941042",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "fitted": true
+    },
+    {
+      "designator": "Q3",
+      "value": "CSD18543Q3A",
+      "lcsc": "C840100",
+      "footprint": "Package_SON:VSON-8_3.3x3.3mm_P0.65mm_NexFET",
+      "fitted": true
+    },
+    {
+      "designator": "C7",
+      "value": "100nF 50V",
+      "lcsc": "C307331",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "fitted": true
+    },
+    {
+      "designator": "C18",
+      "value": "1nF 50V",
+      "lcsc": "C1588",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "fitted": true
+    }
+  ],
+  "unknown_stock": [],
+  "refresh_note": "C2927038 price/stock fetched2026-11-12. Other components retain their dated supplier snapshots. Not a reserved quotation.",
+  "dnp_components": 1,
+  "placement_sha256": "b7a4b4a301ad8347436681968a7eed327d9765c0ab3ae97fda1b545f2b0c35ed",
+  "metadata_refreshed_at_utc": "2026-11-12T13:22:00.833419+00:00"
+}

@@ -1,0 +1,165 @@
+{
+  "baseline_v1_board_sha256": "3cc160da4f7fa13ef59384af6bed833262a5ae5767c5308019eb83b8bfa82ea1",
+  "core_input_sha256": "a2d7697edabd5af99d22ca7d8755b92ffce495a16e41c78ca1f376260696222b",
+  "terminal_branch_sha256": "3334fefd3b084e228278f22fb731e8fdac0bf5154e4acab89fca9c81f0eecfb3",
+  "already_removed_exact_duplicates": {
+    "4156f010-41e6-4990-a829-c6bded8ba103": [
+      "092f7d47-eac4-4853-8020-1716ad90454c"
+    ],
+    "30b189eb-b792-4243-9062-67862d9e06a6": [
+      "2ebc4b73-48a0-4840-acb6-5c1a43b564fe"
+    ],
+    "d09a5cc2-0e74-45f8-91bb-d816c6598748": [
+      "378a6668-655a-4c37-bf73-867f3c55aa81"
+    ],
+    "e53128d7-bcc2-460c-8f17-55562ab080a0": [
+      "1819b4d1-58c2-474d-9d41-0a254ce5a14e"
+    ],
+    "e24d63fb-4479-4ffd-9aca-114cb28144d0": [
+      "51490b2e-a12f-41b5-91b3-df58c55d68c4"
+    ],
+    "5e5f872b-c2d3-432e-96da-f86ef1cc5c97": [
+      "505fcc34-5a27-4f0d-aa20-8c0c6c0fd159"
+    ],
+    "a61827d3-161d-4fa9-a43b-e9ef69182eb4": [
+      "67e9e79f-0864-4d83-9608-25b2d03ade97"
+    ],
+    "f81e027f-a88b-4c43-b944-93b2376190b5": [
+      "be126cff-9036-40d6-8279-a37bc2bed01b"
+    ],
+    "9de557ba-608b-44d4-a880-64d4dc248b85": [
+      "89b1d54c-59c9-47a8-ab5c-33209f88c549"
+    ],
+    "598f8443-e04d-43ec-83d4-9f7ffcd954c9": [
+      "2534e792-44a7-451d-ac19-96b7fc16d8a5"
+    ],
+    "b9d87e32-ac4d-4252-b1ee-03c9b00814d0": [
+      "701cb085-150c-46ec-a8ba-c3e9eb4ec475"
+    ],
+    "dc6b5b34-fbbe-48ab-ab95-b02fd2190473": [
+      "53431e74-80f2-4008-bb85-a0b130f356c3"
+    ],
+    "feda071b-a2ee-4fa2-8c42-985540a363a5": [
+      "82e7aea7-67a6-4d35-97a6-1e0973f0bc1f"
+    ],
+    "5fc347eb-0cac-4ad5-bda9-869f51e33576": [
+      "3521f1ef-6a91-47b9-8ee7-e02eb291e241"
+    ],
+    "7e8eb529-2358-4b53-a48d-90336fbe1bed": [
+      "13550043-1c35-4753-8fbd-fdb612d3bad5"
+    ],
+    "b0fe196b-c01e-495d-8751-176df0691a7f": [
+      "3ebf166d-f691-4375-b4cb-a6c0a3683f38"
+    ],
+    "f6e0312e-69b3-423e-b2ff-940fdb0971f5": [
+      "07d81e7a-a96a-4765-a21b-ca5d7e49712a"
+    ],
+    "bc578e12-fd98-47bc-b8d3-8d9fe0f11788": [
+      "32c822cf-f186-4d83-abdc-5813e6879400"
+    ],
+    "d67779d6-ad0b-4426-82da-aae92867e3de": [
+      "38b137d0-347b-4594-b926-b7fb6a62a105"
+    ],
+    "8fed451d-ece2-43c4-94f3-fae008bac9d8": [
+      "01d474b6-b59d-4f45-8e60-eeaf25b676e2"
+    ],
+    "aeec5f6b-13be-43af-af9b-61a270924b72": [
+      "47ba0751-ac41-4930-bc76-cb83f3e6d352"
+    ],
+    "aa1aa843-8199-426e-ae38-ecf163ad8242": [
+      "314efccc-b805-46aa-b055-7ad109243242"
+    ]
+  },
+  "removed_tracks_vias": 375,
+  "added_tracks_vias": 336,
+  "removed_by_net": {
+    "DATA17_OUT": 59,
+    "GPIO17": 64,
+    "DATA17_5V": 20,
+    "GND": 4,
+    "DATA16_5V": 5,
+    "+5V_DATA": 136,
+    "DATA16_OUT": 24,
+    "GPIO16": 51,
+    "USB_5V": 3,
+    "USB_SWITCHED": 6,
+    "+3V3": 2,
+    "VSYS": 1
+  },
+  "added_by_net": {
+    "+5V_DATA": 92,
+    "DATA17_5V": 21,
+    "GPIO17": 58,
+    "DATA17_OUT": 43,
+    "GPIO16": 71,
+    "+3V3": 4,
+    "DATA16_5V": 13,
+    "DATA16_OUT": 24,
+    "USB_5V": 5,
+    "GND": 5
+  },
+  "changed_footprints": {
+    "J2": [
+      3.5,
+      15.25,
+      -90.0,
+      "Top"
+    ],
+    "J3": [
+      56.5,
+      5.7,
+      90.0,
+      "Top"
+    ],
+    "J4": [
+      56.5,
+      14.3,
+      90.0,
+      "Top"
+    ],
+    "C12": [
+      49.5,
+      11.0,
+      180.0,
+      "Top"
+    ],
+    "C13": [
+      50.5,
+      17.5,
+      180.0,
+      "Top"
+    ],
+    "C17": [
+      50.8,
+      5.8,
+      180.0,
+      "Top"
+    ],
+    "U9": [
+      53.2,
+      8.0,
+      180.0,
+      "Bottom"
+    ],
+    "R16": [
+      49.4,
+      8.33,
+      0.0,
+      "Bottom"
+    ],
+    "R28": [
+      58.7,
+      18.1,
+      90.0,
+      "Bottom"
+    ],
+    "TP7": [
+      58.7,
+      11.0,
+      0.0,
+      "Bottom"
+    ]
+  },
+  "method": "Merge only terminal-region track/via UUID deltas and named footprint placements into completed FH4R2 board; net names rebound to destination net table; copper refilled after merge.",
+  "merged_sha256": "820ed18ba35c361559da2e7a2c5977cdca7feebc161f7038fe5c7e875d26eb90"
+}

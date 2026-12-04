@@ -1,0 +1,303 @@
+{
+  "board_sha256": "ffae41406b61e1331b14c6d3b900072f8406d9cf89f0d83baed71bc5eb6b6149",
+  "u1": {
+    "value": "ESP32-S3FH4R2",
+    "footprint": "Core:ESP32_S3FH4R2_QFN56_7x7_EP5p7",
+    "ep_size_mm": [
+      [
+        5.7,
+        5.7
+      ]
+    ],
+    "reserved_pad_nets": {
+      "28": "unconnected-(U1-SPICS1-Pad28)",
+      "30": "unconnected-(U1-SPIHD-Pad30)",
+      "31": "unconnected-(U1-SPIWP-Pad31)",
+      "32": "unconnected-(U1-SPICS0-Pad32)",
+      "33": "unconnected-(U1-SPICLK-Pad33)",
+      "34": "unconnected-(U1-SPIQ-Pad34)",
+      "35": "unconnected-(U1-SPID-Pad35)",
+      "51": "unconnected-(U1-GPIO45-Pad51)"
+    },
+    "paste_windows": 16
+  },
+  "clock_reference": {
+    "XTAL_P": {
+      "length_mm": 1.889,
+      "all_top": true,
+      "via_count": 0,
+      "samples": 42,
+      "missing_ground_reference": []
+    },
+    "XTAL_P_CRYSTAL": {
+      "length_mm": 3.339,
+      "all_top": true,
+      "via_count": 0,
+      "samples": 71,
+      "missing_ground_reference": []
+    },
+    "XTAL_N": {
+      "length_mm": 11.501,
+      "all_top": true,
+      "via_count": 0,
+      "samples": 246,
+      "missing_ground_reference": []
+    },
+    "RF_CHIP": {
+      "length_mm": 2.521,
+      "all_top": true,
+      "via_count": 0,
+      "samples": 59,
+      "missing_ground_reference": []
+    },
+    "RF_50": {
+      "length_mm": 7.758,
+      "all_top": true,
+      "via_count": 0,
+      "samples": 131,
+      "missing_ground_reference": []
+    }
+  },
+  "terminal_pads": {
+    "J2": [
+      {
+        "pad": "1",
+        "net": "GND",
+        "position_mm": [
+          3.5,
+          13.345
+        ],
+        "hole_mm": [
+          1.2,
+          1.2
+        ],
+        "pad_mm": [
+          2.2,
+          2.2
+        ]
+      },
+      {
+        "pad": "2",
+        "net": "DC_IN",
+        "position_mm": [
+          3.5,
+          17.155
+        ],
+        "hole_mm": [
+          1.2,
+          1.2
+        ],
+        "pad_mm": [
+          2.2,
+          2.2
+        ]
+      }
+    ],
+    "J3": [
+      {
+        "pad": "1",
+        "net": "DATA16_OUT",
+        "position_mm": [
+          56.5,
+          7.605
+        ],
+        "hole_mm": [
+          1.2,
+          1.2
+        ],
+        "pad_mm": [
+          2.2,
+          2.2
+        ]
+      },
+      {
+        "pad": "2",
+        "net": "GND",
+        "position_mm": [
+          56.5,
+          3.795
+        ],
+        "hole_mm": [
+          1.2,
+          1.2
+        ],
+        "pad_mm": [
+          2.2,
+          2.2
+        ]
+      }
+    ],
+    "J4": [
+      {
+        "pad": "1",
+        "net": "VSYS",
+        "position_mm": [
+          56.5,
+          16.205
+        ],
+        "hole_mm": [
+          1.2,
+          1.2
+        ],
+        "pad_mm": [
+          2.2,
+          2.2
+        ]
+      },
+      {
+        "pad": "2",
+        "net": "DATA17_OUT",
+        "position_mm": [
+          56.5,
+          12.395
+        ],
+        "hole_mm": [
+          1.2,
+          1.2
+        ],
+        "pad_mm": [
+          2.2,
+          2.2
+        ]
+      }
+    ]
+  },
+  "VDD_SPI": {
+    "length_mm": 2.3835028842544403,
+    "tracks": [
+      [
+        "F.Cu",
+        25.75,
+        12.65,
+        25.95,
+        12.85
+      ],
+      [
+        "F.Cu",
+        25.65,
+        12.6,
+        25.7,
+        12.65
+      ],
+      [
+        "F.Cu",
+        26.1,
+        12.9,
+        26.15,
+        12.9
+      ],
+      [
+        "F.Cu",
+        26.45,
+        13.05,
+        26.5,
+        13.05
+      ],
+      [
+        "F.Cu",
+        26.5,
+        13.05,
+        26.55,
+        13.1
+      ],
+      [
+        "F.Cu",
+        26.9,
+        13.6,
+        26.9,
+        13.45
+      ],
+      [
+        "F.Cu",
+        26.9,
+        13.45,
+        26.55,
+        13.1
+      ],
+      [
+        "F.Cu",
+        26.05,
+        12.85,
+        26.1,
+        12.9
+      ],
+      [
+        "F.Cu",
+        26.2,
+        12.95,
+        26.35,
+        12.95
+      ],
+      [
+        "F.Cu",
+        25.95,
+        12.85,
+        26.05,
+        12.85
+      ],
+      [
+        "F.Cu",
+        26.15,
+        12.9,
+        26.2,
+        12.95
+      ],
+      [
+        "F.Cu",
+        26.92,
+        13.6,
+        26.9,
+        13.6
+      ],
+      [
+        "F.Cu",
+        26.35,
+        12.95,
+        26.45,
+        13.05
+      ],
+      [
+        "F.Cu",
+        25.7,
+        12.65,
+        25.75,
+        12.65
+      ],
+      [
+        "F.Cu",
+        26.55,
+        13.1,
+        26.55,
+        13.1
+      ],
+      [
+        "B.Cu",
+        26.7,
+        13.1,
+        26.8,
+        13.2
+      ],
+      [
+        "B.Cu",
+        27.12,
+        13.2,
+        27.1,
+        13.2
+      ],
+      [
+        "B.Cu",
+        26.55,
+        13.1,
+        26.7,
+        13.1
+      ],
+      [
+        "B.Cu",
+        26.8,
+        13.2,
+        27.1,
+        13.2
+      ]
+    ]
+  }
+}

@@ -1,0 +1,3249 @@
+{
+  "created_utc": "2026-12-03T23:35:35.158842+00:00",
+  "verified_utc": "2026-12-04T00:23:15.652401+00:00",
+  "scope": "Current native PCB STEP model assignments and per-reference provenance. Assembled STEP/GLB/STL hashes and bounds are verified separately in Export/assembled-export-verification.json.",
+  "status": "All current native model references exist and all referenced STEP files reimport as valid solids. No remaining model assignment changes.",
+  "pcb_sha256": "26b05afe5ec5695c66389738ab4022d3ab48ddea1d42c7f241ce62a8586f429f",
+  "source_parts_hashes_sha256": {
+    "core_parts.json": "ced87ea84747fdff0d177d697e2c1990f3774c5c1ca49f6262e8df0c95ae43a6",
+    "io_parts.json": "1fdca7799afb19590e6f6daec3f9061004de183c920ca0ebfc2577274f23cf6a",
+    "power_parts.json": "b45666af1feb45b997b4e94d2d77a9f3c2d8153e90eae9d800b065b9a6df8d16"
+  },
+  "fitted_purchased_component_count": 77,
+  "unique_step_model_count": 26,
+  "all_fitted_models_exist": true,
+  "all_step_imports_valid": true,
+  "all_planned_fitted_models_exist": true,
+  "all_planned_step_imports_valid": true,
+  "empty_or_missing_planned_fitted_models": [],
+  "excluded_board_features": "Test points and mounting holes have no purchased component models. L104 is DNP and remains without a model.",
+  "coordinate_convention": "Model STEP units mm. Native footprint transform handles top/bottom placement. Per-model offset/rotation/scale and PCB position/rotation/side are recorded per reference.",
+  "model_change_instructions": [],
+  "coverage": [
+    {
+      "ref": "ANT1",
+      "value": "RFECA3216060A1T",
+      "lcsc": "C127620",
+      "footprint": "Core:Walsin_RFECA3216060A1T_Type1",
+      "board_position_mm": [
+        14.5,
+        1.5
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Top",
+      "model": "${KIPRJMOD}/libraries/models/Walsin_RFECA3216060A1T_preview.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 4,
+      "sha256": "030b2db61ece624ac4737201dbfd2f0f39c84ee46822e035dab9aa1de096f330"
+    },
+    {
+      "ref": "C10",
+      "value": "22uF 25V",
+      "lcsc": "C45783",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "board_position_mm": [
+        39.8,
+        9.5
+      ],
+      "board_rotation_deg": 90.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c"
+    },
+    {
+      "ref": "C100",
+      "value": "10uF 10V",
+      "lcsc": "C19702",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "board_position_mm": [
+        20.5,
+        6.8
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1"
+    },
+    {
+      "ref": "C101",
+      "value": "100nF 16V",
+      "lcsc": "C1525",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "board_position_mm": [
+        15.7,
+        10.1
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Top",
+      "model": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2"
+    },
+    {
+      "ref": "C102",
+      "value": "100nF 16V",
+      "lcsc": "C1525",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "board_position_mm": [
+        17.25,
+        9.1
+      ],
+      "board_rotation_deg": -90.0,
+      "board_side": "Top",
+      "model": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2"
+    },
+    {
+      "ref": "C103",
+      "value": "100nF 16V",
+      "lcsc": "C1525",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "board_position_mm": [
+        21.12,
+        14.8
+      ],
+      "board_rotation_deg": 180.0,
+      "board_side": "Top",
+      "model": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2"
+    },
+    {
+      "ref": "C104",
+      "value": "100nF 16V",
+      "lcsc": "C1525",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "board_position_mm": [
+        24.4,
+        5.3
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Top",
+      "model": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2"
+    },
+    {
+      "ref": "C105",
+      "value": "100nF 16V",
+      "lcsc": "C1525",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "board_position_mm": [
+        18.4,
+        5.3
+      ],
+      "board_rotation_deg": 180.0,
+      "board_side": "Top",
+      "model": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2"
+    },
+    {
+      "ref": "C106",
+      "value": "1uF 25V",
+      "lcsc": "C52923",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "board_position_mm": [
+        25.11,
+        3.2
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Top",
+      "model": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2"
+    },
+    {
+      "ref": "C107",
+      "value": "10uF 10V",
+      "lcsc": "C19702",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "board_position_mm": [
+        27.0,
+        2.0
+      ],
+      "board_rotation_deg": 90.0,
+      "board_side": "Top",
+      "model": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1"
+    },
+    {
+      "ref": "C108",
+      "value": "100nF 16V",
+      "lcsc": "C1525",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "board_position_mm": [
+        27.4,
+        13.6
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Top",
+      "model": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2"
+    },
+    {
+      "ref": "C109",
+      "value": "1uF 25V",
+      "lcsc": "C52923",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "board_position_mm": [
+        27.6,
+        13.2
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2"
+    },
+    {
+      "ref": "C11",
+      "value": "22uF 25V",
+      "lcsc": "C45783",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "board_position_mm": [
+        39.8,
+        13.1
+      ],
+      "board_rotation_deg": -90.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c"
+    },
+    {
+      "ref": "C111",
+      "value": "1uF 25V",
+      "lcsc": "C52923",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "board_position_mm": [
+        26.6,
+        4.8
+      ],
+      "board_rotation_deg": 90.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2"
+    },
+    {
+      "ref": "C112",
+      "value": "18pF 50V C0G",
+      "lcsc": "C1549",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "board_position_mm": [
+        19.05,
+        3.48
+      ],
+      "board_rotation_deg": 90.0,
+      "board_side": "Top",
+      "model": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2"
+    },
+    {
+      "ref": "C113",
+      "value": "18pF 50V C0G",
+      "lcsc": "C1549",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "board_position_mm": [
+        25.52,
+        1.59
+      ],
+      "board_rotation_deg": 90.0,
+      "board_side": "Top",
+      "model": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2"
+    },
+    {
+      "ref": "C114",
+      "value": "1.5pF 50V C0G",
+      "lcsc": "C161414",
+      "footprint": "Capacitor_SMD:C_0201_0603Metric",
+      "board_position_mm": [
+        17.75,
+        7.4
+      ],
+      "board_rotation_deg": -90.0,
+      "board_side": "Top",
+      "model": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "453afba1c6e8ad718c79c3b370606cdf345221d24ac8202778236e8b3bfb19c7"
+    },
+    {
+      "ref": "C115",
+      "value": "1.5pF 50V C0G",
+      "lcsc": "C161414",
+      "footprint": "Capacitor_SMD:C_0201_0603Metric",
+      "board_position_mm": [
+        15.1,
+        7.4
+      ],
+      "board_rotation_deg": -90.0,
+      "board_side": "Top",
+      "model": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "453afba1c6e8ad718c79c3b370606cdf345221d24ac8202778236e8b3bfb19c7"
+    },
+    {
+      "ref": "C12",
+      "value": "22uF 25V",
+      "lcsc": "C45783",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "board_position_mm": [
+        49.5,
+        11.0
+      ],
+      "board_rotation_deg": 180.0,
+      "board_side": "Top",
+      "model": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c"
+    },
+    {
+      "ref": "C13",
+      "value": "22uF 25V",
+      "lcsc": "C45783",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "board_position_mm": [
+        50.5,
+        17.5
+      ],
+      "board_rotation_deg": 180.0,
+      "board_side": "Top",
+      "model": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c"
+    },
+    {
+      "ref": "C14",
+      "value": "100nF 50V",
+      "lcsc": "C14663",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "board_position_mm": [
+        47.8,
+        4.0
+      ],
+      "board_rotation_deg": 90.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1"
+    },
+    {
+      "ref": "C17",
+      "value": "100nF 50V",
+      "lcsc": "C14663",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "board_position_mm": [
+        50.8,
+        5.8
+      ],
+      "board_rotation_deg": 180.0,
+      "board_side": "Top",
+      "model": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1"
+    },
+    {
+      "ref": "C18",
+      "value": "1nF 50V",
+      "lcsc": "C1588",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "board_position_mm": [
+        4.099999,
+        4.0
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1"
+    },
+    {
+      "ref": "C5",
+      "value": "100nF 50V",
+      "lcsc": "C307331",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "board_position_mm": [
+        17.5,
+        15.2
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Top",
+      "model": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2"
+    },
+    {
+      "ref": "C6",
+      "value": "1uF 50V",
+      "lcsc": "C15849",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "board_position_mm": [
+        1.3,
+        6.2
+      ],
+      "board_rotation_deg": 90.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1"
+    },
+    {
+      "ref": "C7",
+      "value": "100nF 50V",
+      "lcsc": "C307331",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "board_position_mm": [
+        18.9,
+        19.36
+      ],
+      "board_rotation_deg": 180.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2"
+    },
+    {
+      "ref": "C8",
+      "value": "10uF 50V",
+      "lcsc": "C13585",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric",
+      "board_position_mm": [
+        31.0,
+        3.25
+      ],
+      "board_rotation_deg": 180.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "11e948c72c90e2b6322436b72745f40ff4e8ba0da64fb2a0df943dfa61e89c1a"
+    },
+    {
+      "ref": "C9",
+      "value": "100nF 50V",
+      "lcsc": "C14663",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "board_position_mm": [
+        31.5,
+        9.2
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1"
+    },
+    {
+      "ref": "D1",
+      "value": "1N4148W",
+      "lcsc": "C81598",
+      "footprint": "Diode_SMD:D_SOD-123",
+      "board_position_mm": [
+        30.09,
+        17.87
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "b3dc4065573abc72e3d5b4cca0e908f72a24205a41b6284b1f75ccacbe99adf8"
+    },
+    {
+      "ref": "D2",
+      "value": "SS14",
+      "lcsc": "C2480",
+      "footprint": "Diode_SMD:D_SMA",
+      "board_position_mm": [
+        51.25,
+        16.0
+      ],
+      "board_rotation_deg": 180.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMA.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "1cfddd4e3b1bf22b8fc6ee3258c2aade882ed7b85b528e23b9db42437775a1db"
+    },
+    {
+      "ref": "D3",
+      "value": "SMBJ24A",
+      "lcsc": "C7470946",
+      "footprint": "Diode_SMD:D_SMB",
+      "board_position_mm": [
+        32.0,
+        15.6
+      ],
+      "board_rotation_deg": 90.0,
+      "board_side": "Top",
+      "model": "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMB.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "029466277d91e9f5492556be93e46611049e07115c7913880c547afa96058ed4"
+    },
+    {
+      "ref": "D4",
+      "value": "BAT54C",
+      "lcsc": "C2135",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "board_position_mm": [
+        30.64,
+        14.18
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0"
+    },
+    {
+      "ref": "F1",
+      "value": "8A 32V",
+      "lcsc": "C183158",
+      "footprint": "LX0001:Fuse_SART_S1206_FA",
+      "board_position_mm": [
+        17.54,
+        18.4
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Top",
+      "model": "${KIPRJMOD}/libraries/models/Fuse_SART_S1206_FA_preview.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 3,
+      "sha256": "6a3583631c2d41f8b5ecb1be40a6623a2f5f45dc04974f3baa17a2e1e612a450"
+    },
+    {
+      "ref": "J1",
+      "value": "USB-TYPE-C-018",
+      "lcsc": "C2927038",
+      "footprint": "LX0001:USB_C_DEALON_USB_TYPE_C_018",
+      "board_position_mm": [
+        2.5,
+        5.25
+      ],
+      "board_rotation_deg": -90.0,
+      "board_side": "Top",
+      "model": "${KIPRJMOD}/libraries/models/USB_C_C2927038_library.step",
+      "offset_mm": [
+        0.0,
+        -1.075,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 14,
+      "sha256": "b083e67ce4d06850a2c3835a6366f4012b2def64f8f2781636381ebcaa33e9a0"
+    },
+    {
+      "ref": "J2",
+      "value": "DB125-3.81-2P-GN-S",
+      "lcsc": "C395878",
+      "footprint": "LX0001:DORABO_DB125_3p81_2P_GN_S",
+      "board_position_mm": [
+        3.5,
+        15.25
+      ],
+      "board_rotation_deg": -90.0,
+      "board_side": "Top",
+      "model": "${KIPRJMOD}/libraries/models/DORABO_DB125_3p81_2P_GN_S_mechanical.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 7,
+      "sha256": "9c0651902c81ac42c61f047870d9a75bab4c383b3ccff23d94d6a244ad9a8403"
+    },
+    {
+      "ref": "J3",
+      "value": "DB125-3.81-4P-GN-S",
+      "lcsc": "C395880",
+      "footprint": "LX0001:DORABO_DB125_3p81_4P_GN_S",
+      "board_position_mm": [
+        56.5,
+        10.0
+      ],
+      "board_rotation_deg": 90.0,
+      "board_side": "Top",
+      "model": "${KIPRJMOD}/libraries/models/DORABO_DB125_3p81_4P_GN_S_mechanical.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 13,
+      "sha256": "d9aa7be73a9133e3eed429403dacf9a5ca0002b6e9e0d5b54d5320c7b7f32579"
+    },
+    {
+      "ref": "L1",
+      "value": "10uH 1.5A Isat1.95A",
+      "lcsc": "C38117",
+      "footprint": "Inductor_SMD:L_Sunlord_SWPA4030S",
+      "board_position_mm": [
+        35.5,
+        10.0
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Sunlord_SWPA4030S.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 3,
+      "sha256": "d4b86a2358a1aa286e351c21caa2c5e17f7feb88a18fcea01e2ac122a9ea41ce"
+    },
+    {
+      "ref": "L100",
+      "value": "2nH 900mA",
+      "lcsc": "C18216",
+      "footprint": "Inductor_SMD:L_0402_1005Metric",
+      "board_position_mm": [
+        15.7,
+        8.7
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Top",
+      "model": "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0402_1005Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "8bf2ae2bbd9d8b716db21d8d7fb903fac5ba2696150c3ec2e35bcea17b208ff2"
+    },
+    {
+      "ref": "L101",
+      "value": "24nH",
+      "lcsc": "C913699",
+      "footprint": "Inductor_SMD:L_0402_1005Metric",
+      "board_position_mm": [
+        20.55,
+        4.8
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Top",
+      "model": "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0402_1005Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "8bf2ae2bbd9d8b716db21d8d7fb903fac5ba2696150c3ec2e35bcea17b208ff2"
+    },
+    {
+      "ref": "L102",
+      "value": "2.7nH",
+      "lcsc": "C98043",
+      "footprint": "Inductor_SMD:L_0201_0603Metric",
+      "board_position_mm": [
+        16.399999,
+        7.72
+      ],
+      "board_rotation_deg": 180.0,
+      "board_side": "Top",
+      "model": "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0201_0603Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "303a886d7d6d526df33deb11f533d5e25b0f1acdadadb70657d7df635d21352e"
+    },
+    {
+      "ref": "L2",
+      "value": "4.7uH 2A Isat2.9A",
+      "lcsc": "C57269",
+      "footprint": "Inductor_SMD:L_Sunlord_SWPA4030S",
+      "board_position_mm": [
+        50.0,
+        12.0
+      ],
+      "board_rotation_deg": 180.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Sunlord_SWPA4030S.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 3,
+      "sha256": "d4b86a2358a1aa286e351c21caa2c5e17f7feb88a18fcea01e2ac122a9ea41ce"
+    },
+    {
+      "ref": "Q1",
+      "value": "CSD18543Q3A",
+      "lcsc": "C840100",
+      "footprint": "Package_SON:VSON-8_3.3x3.3mm_P0.65mm_NexFET",
+      "board_position_mm": [
+        22.0,
+        17.5
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Top",
+      "model": "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/VSON-8_3.3x3.3mm_P0.65mm_NexFET.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "ef5b6870f2b458d06d1c0f345e493bb17d32ad40b634d8f80fa9a12843fcec86"
+    },
+    {
+      "ref": "Q2",
+      "value": "MMBT3904",
+      "lcsc": "C20526",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "board_position_mm": [
+        9.2,
+        3.45
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Top",
+      "model": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0"
+    },
+    {
+      "ref": "Q3",
+      "value": "CSD18543Q3A",
+      "lcsc": "C840100",
+      "footprint": "Package_SON:VSON-8_3.3x3.3mm_P0.65mm_NexFET",
+      "board_position_mm": [
+        24.5,
+        17.0
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/VSON-8_3.3x3.3mm_P0.65mm_NexFET.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "ef5b6870f2b458d06d1c0f345e493bb17d32ad40b634d8f80fa9a12843fcec86"
+    },
+    {
+      "ref": "R1",
+      "value": "5.1k",
+      "lcsc": "C23186",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "board_position_mm": [
+        13.3,
+        5.9
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Top",
+      "model": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861"
+    },
+    {
+      "ref": "R10",
+      "value": "100k",
+      "lcsc": "C25803",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "board_position_mm": [
+        3.6,
+        11.0
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861"
+    },
+    {
+      "ref": "R100",
+      "value": "10k",
+      "lcsc": "C25744",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "board_position_mm": [
+        24.94,
+        4.22
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Top",
+      "model": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb"
+    },
+    {
+      "ref": "R101",
+      "value": "10k",
+      "lcsc": "C25744",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "board_position_mm": [
+        16.9,
+        13.65
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Top",
+      "model": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb"
+    },
+    {
+      "ref": "R103",
+      "value": "10k",
+      "lcsc": "C25744",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "board_position_mm": [
+        23.0,
+        3.4
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb"
+    },
+    {
+      "ref": "R12",
+      "value": "47k",
+      "lcsc": "C25819",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "board_position_mm": [
+        13.3,
+        4.099999
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Top",
+      "model": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861"
+    },
+    {
+      "ref": "R13",
+      "value": "100k",
+      "lcsc": "C25803",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "board_position_mm": [
+        18.95,
+        13.75
+      ],
+      "board_rotation_deg": 90.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861"
+    },
+    {
+      "ref": "R14",
+      "value": "73.2k",
+      "lcsc": "C14890",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "board_position_mm": [
+        45.5,
+        18.7
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861"
+    },
+    {
+      "ref": "R15",
+      "value": "10k",
+      "lcsc": "C25804",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "board_position_mm": [
+        49.0,
+        18.7
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861"
+    },
+    {
+      "ref": "R16",
+      "value": "100",
+      "lcsc": "C22775",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "board_position_mm": [
+        49.4,
+        8.33
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861"
+    },
+    {
+      "ref": "R17",
+      "value": "100k",
+      "lcsc": "C25803",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "board_position_mm": [
+        54.44,
+        3.25
+      ],
+      "board_rotation_deg": 90.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861"
+    },
+    {
+      "ref": "R18",
+      "value": "100k",
+      "lcsc": "C25803",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "board_position_mm": [
+        50.81,
+        1.04
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861"
+    },
+    {
+      "ref": "R2",
+      "value": "5.1k",
+      "lcsc": "C23186",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "board_position_mm": [
+        16.45,
+        14.1
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861"
+    },
+    {
+      "ref": "R22",
+      "value": "100k",
+      "lcsc": "C25803",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "board_position_mm": [
+        27.9,
+        5.6
+      ],
+      "board_rotation_deg": 90.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861"
+    },
+    {
+      "ref": "R23",
+      "value": "22k",
+      "lcsc": "C31850",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "board_position_mm": [
+        27.9,
+        9.0
+      ],
+      "board_rotation_deg": -90.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861"
+    },
+    {
+      "ref": "R24",
+      "value": "10k",
+      "lcsc": "C25804",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "board_position_mm": [
+        29.5,
+        11.5
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861"
+    },
+    {
+      "ref": "R27",
+      "value": "100",
+      "lcsc": "C22775",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "board_position_mm": [
+        47.77,
+        6.65
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861"
+    },
+    {
+      "ref": "R28",
+      "value": "100k",
+      "lcsc": "C25803",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "board_position_mm": [
+        58.7,
+        18.1
+      ],
+      "board_rotation_deg": 90.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861"
+    },
+    {
+      "ref": "R29",
+      "value": "100k",
+      "lcsc": "C25803",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "board_position_mm": [
+        46.3,
+        1.5
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861"
+    },
+    {
+      "ref": "R3",
+      "value": "22",
+      "lcsc": "C23345",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "board_position_mm": [
+        25.2,
+        15.7
+      ],
+      "board_rotation_deg": 90.0,
+      "board_side": "Top",
+      "model": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861"
+    },
+    {
+      "ref": "R30",
+      "value": "10k",
+      "lcsc": "C25804",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "board_position_mm": [
+        33.68,
+        14.79
+      ],
+      "board_rotation_deg": 90.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861"
+    },
+    {
+      "ref": "R4",
+      "value": "22",
+      "lcsc": "C23345",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "board_position_mm": [
+        27.0,
+        15.7
+      ],
+      "board_rotation_deg": 90.0,
+      "board_side": "Top",
+      "model": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861"
+    },
+    {
+      "ref": "SW1",
+      "value": "TS-1088-AR02016",
+      "lcsc": "C720477",
+      "footprint": "LX0001:SW_TS-1088-AR02016",
+      "board_position_mm": [
+        30.0,
+        10.0
+      ],
+      "board_rotation_deg": 180.0,
+      "board_side": "Top",
+      "model": "${KIPRJMOD}/libraries/models/SW_TS_1088_AR02016_preview.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 5,
+      "sha256": "81e2fa94acf5330119ab44dd77afd90d6d370648eb35d70a56b3cccb9a4cd316"
+    },
+    {
+      "ref": "U1",
+      "value": "ESP32-S3FH4R2",
+      "lcsc": "C3013940",
+      "footprint": "Core:ESP32_S3FH4R2_QFN56_7x7_EP5p7",
+      "board_position_mm": [
+        22.2,
+        10.0
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Top",
+      "model": "${KIPRJMOD}/libraries/models/ESP32_S3FH4R2_QFN56_7x7_EP5p7.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 59,
+      "sha256": "c9cf2e77f2ab5541470bca3e32dc66e7d651ca55f5d84af50aa90a40541a3f02"
+    },
+    {
+      "ref": "U2",
+      "value": "USBLC6-2SC6",
+      "lcsc": "C7519",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "board_position_mm": [
+        9.75,
+        12.85
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "c9fe686b4d1b56927a41fa84a9bc1efb61d8a45a123a3db43bcaa05c2891d635"
+    },
+    {
+      "ref": "U3",
+      "value": "LM74700QDBVRQ1",
+      "lcsc": "C2941042",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "board_position_mm": [
+        15.5,
+        17.0
+      ],
+      "board_rotation_deg": 180.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "c9fe686b4d1b56927a41fa84a9bc1efb61d8a45a123a3db43bcaa05c2891d635"
+    },
+    {
+      "ref": "U4",
+      "value": "TPS22965DSGR",
+      "lcsc": "C122837",
+      "footprint": "Package_SON:Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm",
+      "board_position_mm": [
+        4.5,
+        6.5
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Bottom",
+      "model": "${KIPRJMOD}/libraries/models/TPS22965_DSG0008A_preview.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 11,
+      "sha256": "6c3ea9d0729affe8c04ea6e7b119efb1eb5f9563fcecccd9ae7a23bc20d233c9"
+    },
+    {
+      "ref": "U5",
+      "value": "LM74700QDBVRQ1",
+      "lcsc": "C2941042",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "board_position_mm": [
+        20.0,
+        17.0
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "c9fe686b4d1b56927a41fa84a9bc1efb61d8a45a123a3db43bcaa05c2891d635"
+    },
+    {
+      "ref": "U6",
+      "value": "LMR51410YFDBVR",
+      "lcsc": "C32347484",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "board_position_mm": [
+        31.0,
+        6.5
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "c9fe686b4d1b56927a41fa84a9bc1efb61d8a45a123a3db43bcaa05c2891d635"
+    },
+    {
+      "ref": "U7",
+      "value": "MT3608",
+      "lcsc": "C84817",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "board_position_mm": [
+        45.5,
+        15.5
+      ],
+      "board_rotation_deg": 180.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "c9fe686b4d1b56927a41fa84a9bc1efb61d8a45a123a3db43bcaa05c2891d635"
+    },
+    {
+      "ref": "U8",
+      "value": "SN74AHCT1G125DBVR",
+      "lcsc": "C7484",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+      "board_position_mm": [
+        51.0,
+        4.0
+      ],
+      "board_rotation_deg": 180.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "720a6eab0024069bbee68e7cb4c3ff1149468a34611225cdc852662c5d0ec2b7"
+    },
+    {
+      "ref": "U9",
+      "value": "SN74AHCT1G125DBVR",
+      "lcsc": "C7484",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+      "board_position_mm": [
+        53.2,
+        8.0
+      ],
+      "board_rotation_deg": 180.0,
+      "board_side": "Bottom",
+      "model": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "720a6eab0024069bbee68e7cb4c3ff1149468a34611225cdc852662c5d0ec2b7"
+    },
+    {
+      "ref": "Y1",
+      "value": "40MHz 12pF 10ppm",
+      "lcsc": "C655034",
+      "footprint": "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+      "board_position_mm": [
+        21.8,
+        2.4
+      ],
+      "board_rotation_deg": 0.0,
+      "board_side": "Top",
+      "model": "${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.step",
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exists": true,
+      "step_import_valid": true,
+      "solids": 1,
+      "sha256": "d2a89df82ee5f0f56ef23ee59c8161b8d4e92af2b21959d72778316dde3f9f22"
+    }
+  ],
+  "unique_models": [
+    {
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step",
+      "refs": [
+        "C114",
+        "C115"
+      ],
+      "bounds_mm": [
+        -0.3,
+        -0.15000000000000002,
+        -2.775557561563e-17,
+        0.3,
+        0.15000000000000002,
+        0.3
+      ],
+      "step_import_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 0.04875411500823463,
+      "sha256": "453afba1c6e8ad718c79c3b370606cdf345221d24ac8202778236e8b3bfb19c7",
+      "provenance": {
+        "type": "KiCad installed standard library",
+        "source_path": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Capacitor_SMD.3dshapes/C_0201_0603Metric.step",
+        "source_url": "https://gitlab.com/kicad/libraries/kicad-packages3D",
+        "scope": "Generic package visualization supplied with KiCad; not manufacturer-authenticated part CAD."
+      }
+    },
+    {
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+      "refs": [
+        "C101",
+        "C102",
+        "C103",
+        "C104",
+        "C105",
+        "C106",
+        "C108",
+        "C109",
+        "C111",
+        "C112",
+        "C113",
+        "C5",
+        "C7"
+      ],
+      "bounds_mm": [
+        -0.5,
+        -0.25,
+        0.0,
+        0.5,
+        0.25,
+        0.5
+      ],
+      "step_import_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 0.22661663706143587,
+      "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+      "provenance": {
+        "type": "KiCad installed standard library",
+        "source_path": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+        "source_url": "https://gitlab.com/kicad/libraries/kicad-packages3D",
+        "scope": "Generic package visualization supplied with KiCad; not manufacturer-authenticated part CAD."
+      }
+    },
+    {
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "refs": [
+        "C100",
+        "C107",
+        "C14",
+        "C17",
+        "C18",
+        "C6",
+        "C9"
+      ],
+      "bounds_mm": [
+        -0.8,
+        -0.4,
+        0.0,
+        0.8,
+        0.4,
+        0.8
+      ],
+      "step_import_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 0.9303638934211691,
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "provenance": {
+        "type": "KiCad installed standard library",
+        "source_path": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+        "source_url": "https://gitlab.com/kicad/libraries/kicad-packages3D",
+        "scope": "Generic package visualization supplied with KiCad; not manufacturer-authenticated part CAD."
+      }
+    },
+    {
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "refs": [
+        "C10",
+        "C11",
+        "C12",
+        "C13"
+      ],
+      "bounds_mm": [
+        -1.0,
+        -0.625,
+        0.0,
+        1.0,
+        0.625,
+        1.25
+      ],
+      "step_import_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 2.889933096491487,
+      "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+      "provenance": {
+        "type": "KiCad installed standard library",
+        "source_path": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+        "source_url": "https://gitlab.com/kicad/libraries/kicad-packages3D",
+        "scope": "Generic package visualization supplied with KiCad; not manufacturer-authenticated part CAD."
+      }
+    },
+    {
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step",
+      "refs": [
+        "C8"
+      ],
+      "bounds_mm": [
+        -1.6,
+        -0.8,
+        0.0,
+        1.6,
+        0.8,
+        1.6
+      ],
+      "step_import_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 7.588564954386379,
+      "sha256": "11e948c72c90e2b6322436b72745f40ff4e8ba0da64fb2a0df943dfa61e89c1a",
+      "provenance": {
+        "type": "KiCad installed standard library",
+        "source_path": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Capacitor_SMD.3dshapes/C_1206_3216Metric.step",
+        "source_url": "https://gitlab.com/kicad/libraries/kicad-packages3D",
+        "scope": "Generic package visualization supplied with KiCad; not manufacturer-authenticated part CAD."
+      }
+    },
+    {
+      "model_path": "${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.step",
+      "refs": [
+        "Y1"
+      ],
+      "bounds_mm": [
+        -1.599300724757002,
+        -1.251333075338006,
+        0.0,
+        1.601127668277006,
+        1.2495061318180012,
+        0.64
+      ],
+      "step_import_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 4.858760851885198,
+      "sha256": "d2a89df82ee5f0f56ef23ee59c8161b8d4e92af2b21959d72778316dde3f9f22",
+      "provenance": {
+        "type": "KiCad installed standard library",
+        "source_path": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.step",
+        "source_url": "https://gitlab.com/kicad/libraries/kicad-packages3D",
+        "scope": "Generic package visualization supplied with KiCad; not manufacturer-authenticated part CAD."
+      }
+    },
+    {
+      "model_path": "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMA.step",
+      "refs": [
+        "D2"
+      ],
+      "bounds_mm": [
+        -2.5000001,
+        -1.3500001000000013,
+        -1e-07,
+        2.5000001,
+        1.3500001000000013,
+        2.2200001
+      ],
+      "step_import_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 26.189964092220553,
+      "sha256": "1cfddd4e3b1bf22b8fc6ee3258c2aade882ed7b85b528e23b9db42437775a1db",
+      "provenance": {
+        "type": "KiCad installed standard library",
+        "source_path": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Diode_SMD.3dshapes/D_SMA.step",
+        "source_url": "https://gitlab.com/kicad/libraries/kicad-packages3D",
+        "scope": "Generic package visualization supplied with KiCad; not manufacturer-authenticated part CAD."
+      }
+    },
+    {
+      "model_path": "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMB.step",
+      "refs": [
+        "D3"
+      ],
+      "bounds_mm": [
+        -2.6500000999999997,
+        -1.775000100000001,
+        -1e-07,
+        2.6500000999999997,
+        1.775000100000001,
+        2.1500000999999997
+      ],
+      "step_import_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 35.82558874601093,
+      "sha256": "029466277d91e9f5492556be93e46611049e07115c7913880c547afa96058ed4",
+      "provenance": {
+        "type": "KiCad installed standard library",
+        "source_path": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Diode_SMD.3dshapes/D_SMB.step",
+        "source_url": "https://gitlab.com/kicad/libraries/kicad-packages3D",
+        "scope": "Generic package visualization supplied with KiCad; not manufacturer-authenticated part CAD."
+      }
+    },
+    {
+      "model_path": "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step",
+      "refs": [
+        "D1"
+      ],
+      "bounds_mm": [
+        -1.9,
+        -0.8000001,
+        -5.551115123126e-17,
+        1.9,
+        0.8000001,
+        1.26
+      ],
+      "step_import_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 4.914323812865916,
+      "sha256": "b3dc4065573abc72e3d5b4cca0e908f72a24205a41b6284b1f75ccacbe99adf8",
+      "provenance": {
+        "type": "KiCad installed standard library",
+        "source_path": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Diode_SMD.3dshapes/D_SOD-123.step",
+        "source_url": "https://gitlab.com/kicad/libraries/kicad-packages3D",
+        "scope": "Generic package visualization supplied with KiCad; not manufacturer-authenticated part CAD."
+      }
+    },
+    {
+      "model_path": "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0201_0603Metric.step",
+      "refs": [
+        "L102"
+      ],
+      "bounds_mm": [
+        -0.3,
+        -0.15000000000000002,
+        -2.775557561563e-17,
+        0.3,
+        0.15000000000000002,
+        0.3
+      ],
+      "step_import_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 0.04875411500823463,
+      "sha256": "303a886d7d6d526df33deb11f533d5e25b0f1acdadadb70657d7df635d21352e",
+      "provenance": {
+        "type": "KiCad installed standard library",
+        "source_path": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Inductor_SMD.3dshapes/L_0201_0603Metric.step",
+        "source_url": "https://gitlab.com/kicad/libraries/kicad-packages3D",
+        "scope": "Generic package visualization supplied with KiCad; not manufacturer-authenticated part CAD."
+      }
+    },
+    {
+      "model_path": "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0402_1005Metric.step",
+      "refs": [
+        "L100",
+        "L101"
+      ],
+      "bounds_mm": [
+        -0.5,
+        -0.25,
+        0.0,
+        0.5,
+        0.25,
+        0.5
+      ],
+      "step_import_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 0.22661663706143587,
+      "sha256": "8bf2ae2bbd9d8b716db21d8d7fb903fac5ba2696150c3ec2e35bcea17b208ff2",
+      "provenance": {
+        "type": "KiCad installed standard library",
+        "source_path": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Inductor_SMD.3dshapes/L_0402_1005Metric.step",
+        "source_url": "https://gitlab.com/kicad/libraries/kicad-packages3D",
+        "scope": "Generic package visualization supplied with KiCad; not manufacturer-authenticated part CAD."
+      }
+    },
+    {
+      "model_path": "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Sunlord_SWPA4030S.step",
+      "refs": [
+        "L1",
+        "L2"
+      ],
+      "bounds_mm": [
+        -2.0,
+        -2.0,
+        0.0,
+        2.0,
+        2.0,
+        3.0
+      ],
+      "step_import_valid": true,
+      "solid_count": 3,
+      "volume_mm3": 47.76500288013813,
+      "sha256": "d4b86a2358a1aa286e351c21caa2c5e17f7feb88a18fcea01e2ac122a9ea41ce",
+      "provenance": {
+        "type": "KiCad installed standard library",
+        "source_path": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Inductor_SMD.3dshapes/L_Sunlord_SWPA4030S.step",
+        "source_url": "https://gitlab.com/kicad/libraries/kicad-packages3D",
+        "scope": "Generic package visualization supplied with KiCad; not manufacturer-authenticated part CAD."
+      }
+    },
+    {
+      "model_path": "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/VSON-8_3.3x3.3mm_P0.65mm_NexFET.step",
+      "refs": [
+        "Q1",
+        "Q3"
+      ],
+      "bounds_mm": [
+        -1.65,
+        -1.64,
+        0.0,
+        1.65,
+        1.6400000000000006,
+        0.97
+      ],
+      "step_import_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 10.345091566611774,
+      "sha256": "ef5b6870f2b458d06d1c0f345e493bb17d32ad40b634d8f80fa9a12843fcec86",
+      "provenance": {
+        "type": "KiCad installed standard library",
+        "source_path": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Package_SON.3dshapes/VSON-8_3.3x3.3mm_P0.65mm_NexFET.step",
+        "source_url": "https://gitlab.com/kicad/libraries/kicad-packages3D",
+        "scope": "Generic package visualization supplied with KiCad; not manufacturer-authenticated part CAD."
+      }
+    },
+    {
+      "model_path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+      "refs": [
+        "U8",
+        "U9"
+      ],
+      "bounds_mm": [
+        -1.4,
+        -1.4500001000000002,
+        0.0,
+        1.4,
+        1.4500001000000002,
+        1.5500001
+      ],
+      "step_import_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 6.480480466548705,
+      "sha256": "720a6eab0024069bbee68e7cb4c3ff1149468a34611225cdc852662c5d0ec2b7",
+      "provenance": {
+        "type": "KiCad installed standard library",
+        "source_path": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+        "source_url": "https://gitlab.com/kicad/libraries/kicad-packages3D",
+        "scope": "Generic package visualization supplied with KiCad; not manufacturer-authenticated part CAD."
+      }
+    },
+    {
+      "model_path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step",
+      "refs": [
+        "U2",
+        "U3",
+        "U5",
+        "U6",
+        "U7"
+      ],
+      "bounds_mm": [
+        -1.4,
+        -1.4500001000000002,
+        0.0,
+        1.4,
+        1.4500001000000002,
+        1.5500001
+      ],
+      "step_import_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 6.565613634439697,
+      "sha256": "c9fe686b4d1b56927a41fa84a9bc1efb61d8a45a123a3db43bcaa05c2891d635",
+      "provenance": {
+        "type": "KiCad installed standard library",
+        "source_path": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step",
+        "source_url": "https://gitlab.com/kicad/libraries/kicad-packages3D",
+        "scope": "Generic package visualization supplied with KiCad; not manufacturer-authenticated part CAD."
+      }
+    },
+    {
+      "model_path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+      "refs": [
+        "D4",
+        "Q2"
+      ],
+      "bounds_mm": [
+        -1.25,
+        -1.5000001000000003,
+        0.0,
+        1.25,
+        1.5000001000000003,
+        1.2000001
+      ],
+      "step_import_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 4.40252311208218,
+      "sha256": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0",
+      "provenance": {
+        "type": "KiCad installed standard library",
+        "source_path": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+        "source_url": "https://gitlab.com/kicad/libraries/kicad-packages3D",
+        "scope": "Generic package visualization supplied with KiCad; not manufacturer-authenticated part CAD."
+      }
+    },
+    {
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+      "refs": [
+        "R100",
+        "R101",
+        "R103"
+      ],
+      "bounds_mm": [
+        -0.5,
+        -0.25,
+        -2.775557561563e-17,
+        0.5,
+        0.25,
+        0.35
+      ],
+      "step_import_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 0.1634484510006475,
+      "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+      "provenance": {
+        "type": "KiCad installed standard library",
+        "source_path": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+        "source_url": "https://gitlab.com/kicad/libraries/kicad-packages3D",
+        "scope": "Generic package visualization supplied with KiCad; not manufacturer-authenticated part CAD."
+      }
+    },
+    {
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "refs": [
+        "R1",
+        "R10",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R2",
+        "R22",
+        "R23",
+        "R24",
+        "R27",
+        "R28",
+        "R29",
+        "R3",
+        "R30",
+        "R4"
+      ],
+      "bounds_mm": [
+        -0.8,
+        -0.4,
+        -2.775557561563e-17,
+        0.8,
+        0.4,
+        0.45
+      ],
+      "step_import_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 0.537218760197631,
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+      "provenance": {
+        "type": "KiCad installed standard library",
+        "source_path": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+        "source_url": "https://gitlab.com/kicad/libraries/kicad-packages3D",
+        "scope": "Generic package visualization supplied with KiCad; not manufacturer-authenticated part CAD."
+      }
+    },
+    {
+      "model_path": "${KIPRJMOD}/libraries/models/DORABO_DB125_3p81_2P_GN_S_mechanical.step",
+      "refs": [
+        "J2"
+      ],
+      "bounds_mm": [
+        -4.23,
+        -3.5,
+        -3.5,
+        3.81,
+        3.9000000000000004,
+        8.60000000000031
+      ],
+      "step_import_valid": true,
+      "solid_count": 7,
+      "volume_mm3": 354.9210858306599,
+      "sha256": "9c0651902c81ac42c61f047870d9a75bab4c383b3ccff23d94d6a244ad9a8403",
+      "provenance": {
+        "type": "Custom manufacturer-dimension-based approximation",
+        "source_path": "../Assets/connectors/DORABO_DB125-3.81-2P-GN-S_C395878.pdf",
+        "source_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304061030_DORABO-DB125-3-81-2P-GN-S_C395878.pdf",
+        "drawing": "DORABO DB125-3.81-XXP-C-S revision T0-1 dated 2022-11-26",
+        "generator": "tools/create_dorabo_terminal.py",
+        "validation": "../Assets/connectors/DORABO_C395878_mechanical_validation.json",
+        "scope": "Body bounds, interlock projection and pin geometry follow the drawing; screws, recesses and internal details are illustrative. Not manufacturer CAD."
+      }
+    },
+    {
+      "model_path": "${KIPRJMOD}/libraries/models/DORABO_DB125_3p81_4P_GN_S_mechanical.step",
+      "refs": [
+        "J3"
+      ],
+      "bounds_mm": [
+        -8.04,
+        -3.5,
+        -3.4,
+        7.62,
+        3.9000000000000004,
+        8.60000000000031
+      ],
+      "step_import_valid": true,
+      "solid_count": 13,
+      "volume_mm3": 709.9999692613204,
+      "sha256": "d9aa7be73a9133e3eed429403dacf9a5ca0002b6e9e0d5b54d5320c7b7f32579",
+      "provenance": {
+        "type": "Custom manufacturer-dimension-based approximation",
+        "source_path": "../Assets/connectors/DORABO_DB125-3.81-4P-GN-S_C395880.pdf",
+        "source_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304061030_DORABO-DB125-3-81-4P-GN-S_C395880.pdf",
+        "drawing": "DORABO DB125-3.81-XXP-C-S revision T0-1 dated 2022-04-06",
+        "generator": "tools/create_dorabo_terminal.py",
+        "validation": "../Assets/connectors/DORABO_C395880_mechanical_validation.json",
+        "scope": "Body bounds, interlock projection and pin geometry follow the drawing; screws, recesses and internal details are illustrative. Not manufacturer CAD."
+      }
+    },
+    {
+      "model_path": "${KIPRJMOD}/libraries/models/ESP32_S3FH4R2_QFN56_7x7_EP5p7.step",
+      "refs": [
+        "U1"
+      ],
+      "bounds_mm": [
+        -3.5,
+        -3.5,
+        0.0,
+        3.5,
+        3.5,
+        0.85
+      ],
+      "step_import_valid": true,
+      "solid_count": 59,
+      "volume_mm3": 39.35491,
+      "sha256": "c9cf2e77f2ab5541470bca3e32dc66e7d651ca55f5d84af50aa90a40541a3f02",
+      "provenance": {
+        "type": "Retained LX0002 ESP32-S3FH4R2 package model",
+        "source_path": "../../../../LX0002/PCB/v1.0.0/Source/libraries/models/ESP32_S3FH4R2_QFN56_7x7_EP5p7.step",
+        "scope": "Existing package model verified by MCU agent; see FH4R2 package verification asset."
+      }
+    },
+    {
+      "model_path": "${KIPRJMOD}/libraries/models/Fuse_SART_S1206_FA_preview.step",
+      "refs": [
+        "F1"
+      ],
+      "bounds_mm": [
+        -1.549999948,
+        -0.774999974,
+        0.0,
+        1.549999948,
+        0.774999974,
+        0.549999916
+      ],
+      "step_import_valid": true,
+      "solid_count": 3,
+      "volume_mm3": 2.6427494190600296,
+      "sha256": "6a3583631c2d41f8b5ecb1be40a6623a2f5f45dc04974f3baa17a2e1e612a450",
+      "provenance": {
+        "type": "Geometry-equivalent conversion of retained LX0001 preview WRL",
+        "conversion_record": {
+          "source": "Fuse_SART_S1206_FA_preview.wrl",
+          "source_sha256": "00f1f573bc4886eb819b10d6f5a3e652a2f75fa00ab44f3c3a1379212b83539e",
+          "step": "Fuse_SART_S1206_FA_preview.step",
+          "step_sha256": "6a3583631c2d41f8b5ecb1be40a6623a2f5f45dc04974f3baa17a2e1e612a450",
+          "solids": 3,
+          "bounds_mm": [
+            -1.549999948,
+            -0.774999974,
+            0.0,
+            1.549999948,
+            0.774999974,
+            0.549999916
+          ],
+          "volume_mm3": 2.642749419060029,
+          "valid": true,
+          "max_bound_delta_mm": 0.0,
+          "scope": "Same approximate geometry and colors as the retained VRML preview, converted at 2.54mm per WRL unit; not manufacturer CAD."
+        },
+        "source_path": "/Users/emile/Git/@luxio-lighting/luxio-hardware/LX0001/PCB/v2.0.0/Source/libraries/models/Fuse_SART_S1206_FA_preview.wrl",
+        "generator": "tools/create_preview_step_models.py",
+        "scope": "Existing approximate body/lead geometry and colors preserved; STEP conversion does not improve mechanical authenticity."
+      }
+    },
+    {
+      "model_path": "${KIPRJMOD}/libraries/models/SW_TS_1088_AR02016_preview.step",
+      "refs": [
+        "SW1"
+      ],
+      "bounds_mm": [
+        -2.674999984,
+        -1.500000048,
+        0.0,
+        2.674999984,
+        1.500000048,
+        2.000000064
+      ],
+      "step_import_valid": true,
+      "solid_count": 5,
+      "volume_mm3": 19.26664533567359,
+      "sha256": "81e2fa94acf5330119ab44dd77afd90d6d370648eb35d70a56b3cccb9a4cd316",
+      "provenance": {
+        "type": "Geometry-equivalent conversion of retained LX0001 preview WRL",
+        "conversion_record": {
+          "source": "SW_TS_1088_AR02016_preview.wrl",
+          "source_sha256": "2f890b3fd9849e3127cc144a55414768c0eb62025a2ed07fba82b4ea26efb1d8",
+          "step": "SW_TS_1088_AR02016_preview.step",
+          "step_sha256": "81e2fa94acf5330119ab44dd77afd90d6d370648eb35d70a56b3cccb9a4cd316",
+          "solids": 5,
+          "bounds_mm": [
+            -2.674999984,
+            -1.500000048,
+            0.0,
+            2.674999984,
+            1.500000048,
+            2.000000064
+          ],
+          "volume_mm3": 19.2666453356736,
+          "valid": true,
+          "max_bound_delta_mm": 4.440892098500626e-16,
+          "scope": "Same approximate geometry and colors as the retained VRML preview, converted at 2.54mm per WRL unit; not manufacturer CAD."
+        },
+        "source_path": "/Users/emile/Git/@luxio-lighting/luxio-hardware/LX0001/PCB/v2.0.0/Source/libraries/models/SW_TS_1088_AR02016_preview.wrl",
+        "generator": "tools/create_preview_step_models.py",
+        "scope": "Existing approximate body/lead geometry and colors preserved; STEP conversion does not improve mechanical authenticity."
+      }
+    },
+    {
+      "model_path": "${KIPRJMOD}/libraries/models/TPS22965_DSG0008A_preview.step",
+      "refs": [
+        "U4"
+      ],
+      "bounds_mm": [
+        -1.0000000066,
+        -1.0000000066,
+        0.0,
+        1.0000000066,
+        1.0000000066,
+        0.8049999902
+      ],
+      "step_import_valid": true,
+      "solid_count": 11,
+      "volume_mm3": 3.241312548276001,
+      "sha256": "6c3ea9d0729affe8c04ea6e7b119efb1eb5f9563fcecccd9ae7a23bc20d233c9",
+      "provenance": {
+        "type": "Geometry-equivalent conversion of retained LX0001 preview WRL",
+        "conversion_record": {
+          "source": "TPS22965_DSG0008A_preview.wrl",
+          "source_sha256": "68489333e749981e09127862c2016c696695fab428a917b08fe8727ad0f48101",
+          "step": "TPS22965_DSG0008A_preview.step",
+          "step_sha256": "6c3ea9d0729affe8c04ea6e7b119efb1eb5f9563fcecccd9ae7a23bc20d233c9",
+          "solids": 11,
+          "bounds_mm": [
+            -1.0000000066,
+            -1.0000000066,
+            0.0,
+            1.0000000066,
+            1.0000000066,
+            0.8049999902
+          ],
+          "volume_mm3": 3.2413125482760017,
+          "valid": true,
+          "max_bound_delta_mm": 0.0,
+          "scope": "Same approximate geometry and colors as the retained VRML preview, converted at 2.54mm per WRL unit; not manufacturer CAD."
+        },
+        "source_path": "/Users/emile/Git/@luxio-lighting/luxio-hardware/LX0001/PCB/v2.0.0/Source/libraries/models/TPS22965_DSG0008A_preview.wrl",
+        "generator": "tools/create_preview_step_models.py",
+        "scope": "Existing approximate body/lead geometry and colors preserved; STEP conversion does not improve mechanical authenticity."
+      }
+    },
+    {
+      "model_path": "${KIPRJMOD}/libraries/models/USB_C_C2927038_library.step",
+      "refs": [
+        "J1"
+      ],
+      "bounds_mm": [
+        -4.470000100000002,
+        -5.30000000000001,
+        -0.8499999999999996,
+        4.4700001,
+        2.6,
+        3.2510001
+      ],
+      "step_import_valid": true,
+      "solid_count": 14,
+      "volume_mm3": 125.85778313033794,
+      "sha256": "b083e67ce4d06850a2c3835a6366f4012b2def64f8f2781636381ebcaa33e9a0",
+      "provenance": {
+        "type": "JLCEDA/EasyEDA Official Library supplier-linked shared model",
+        "source_path": "../Assets/connectors/JLCEDA-C2927038/provenance.json",
+        "source_urls": [
+          "https://lceda.cn/",
+          "https://easyeda.com/"
+        ],
+        "scope": "Shared HRO model linked to DEALON C2927038; not manufacturer-authenticated DEALON geometry. Retain existing offset(0,-1.075,0) and rotationZ180."
+      }
+    },
+    {
+      "model_path": "${KIPRJMOD}/libraries/models/Walsin_RFECA3216060A1T_preview.step",
+      "refs": [
+        "ANT1"
+      ],
+      "bounds_mm": [
+        -1.549999948,
+        -0.800000051,
+        -1.270000000164e-07,
+        1.549999948,
+        0.800000051,
+        0.61000005
+      ],
+      "step_import_valid": true,
+      "solid_count": 4,
+      "volume_mm3": 3.45722553702401,
+      "sha256": "030b2db61ece624ac4737201dbfd2f0f39c84ee46822e035dab9aa1de096f330",
+      "provenance": {
+        "type": "Geometry-equivalent conversion of retained LX0001 preview WRL",
+        "conversion_record": {
+          "source": "Walsin_RFECA3216060A1T_preview.wrl",
+          "source_sha256": "4accb1dcb8e4f87c99e369b4e1c1c6623e434a8d864d0e34e46aaade782221b0",
+          "step": "Walsin_RFECA3216060A1T_preview.step",
+          "step_sha256": "030b2db61ece624ac4737201dbfd2f0f39c84ee46822e035dab9aa1de096f330",
+          "solids": 4,
+          "bounds_mm": [
+            -1.549999948,
+            -0.800000051,
+            -1.270000000164e-07,
+            1.549999948,
+            0.800000051,
+            0.61000005
+          ],
+          "volume_mm3": 3.4572255370240113,
+          "valid": true,
+          "max_bound_delta_mm": 1.1102230246251565e-16,
+          "scope": "Same approximate geometry and colors as the retained VRML preview, converted at 2.54mm per WRL unit; not manufacturer CAD."
+        },
+        "source_path": "/Users/emile/Git/@luxio-lighting/luxio-hardware/LX0001/PCB/v2.0.0/Source/libraries/models/Walsin_RFECA3216060A1T_preview.wrl",
+        "generator": "tools/create_preview_step_models.py",
+        "scope": "Existing approximate body/lead geometry and colors preserved; STEP conversion does not improve mechanical authenticity."
+      }
+    }
+  ]
+}

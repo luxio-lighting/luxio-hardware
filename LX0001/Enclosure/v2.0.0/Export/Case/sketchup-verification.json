@@ -1,0 +1,311 @@
+{
+  "generated_utc": "2026-12-04T00:37:43.875923+00:00",
+  "source_stl_sha256": {
+    "base-assembly.stl": "59bab70aefa9d1c6c2ff53281ebb14bc41880a5ad885aa59c3da2db46e59439d",
+    "base.stl": "023ddf96b01d6b803c5392381165f6f4a95f894d98d90c78a1ceff610da8ec25",
+    "lid-assembly.stl": "c567bdfe784a291aa9bbd5eb8e84db567f57ffc85d77c6e25df3e2704e6dc5e3",
+    "lid.stl": "50cf20e4bbb8fb2ab86f3675fb39bdceaf722ce6bb4b63ab2cc614d8d5faf5cc",
+    "pcb-reference.stl": "74b79ef6b0612543ed7f821fa4c44560716e6a80b9329edbdee1946b0c74ab02",
+    "pcb-sketchup-reference.stl": "77815049139173ed269fbcda3986d2ee7f7adcbba964fc2573cb2a01ce575968"
+  },
+  "geometry_scale": 1000.0,
+  "model_units": "millimetres",
+  "coordinate_tolerance_mm": 0.0001,
+  "exporter_source_sha256": "c7c2f10bd82307170c4fd20518fb4ba1c8b466a0c5f348af27de5e4330308c88",
+  "wrapper_source_sha256": "ddeb487d61279435d58e4c35a300958788d63639a1a57dce99c600abd4e0a722",
+  "pcb_reference_preparation": {
+    "purpose": "Viewing-only SketchUp PCB reference; no printable geometry or native PCB STEP changes.",
+    "source_file": "pcb-reference.stl",
+    "source_sha256": "74b79ef6b0612543ed7f821fa4c44560716e6a80b9329edbdee1946b0c74ab02",
+    "preview_file": "pcb-sketchup-reference.stl",
+    "preview_sha256": "77815049139173ed269fbcda3986d2ee7f7adcbba964fc2573cb2a01ce575968",
+    "source_faces": 382416,
+    "preview_faces": 377129,
+    "omitted_faces": 5287,
+    "sliver_altitude_limit_mm": 0.0001,
+    "sliver_faces": 3341,
+    "sliver_surface_area_mm2": 0.0004518503641368419,
+    "coincident_faces_removed": 1946,
+    "coincident_surface_area_mm2": 15.741689064089515,
+    "source_surface_area_mm2": 6217.052737435764,
+    "retained_facets_unchanged": true,
+    "bounds_mm": [
+      [
+        -1.1749999523162842,
+        -20.0,
+        2.113800048828125
+      ],
+      [
+        60.0,
+        0.0,
+        15.399999618530273
+      ]
+    ],
+    "maximum_bound_difference_mm": 0.0,
+    "distance_method": "Exact retained facets; omitted slivers sampled on barycentric grid <=0.01mm spacing against VTK cell locator. Coincident-facet coordinate bound sqrt(3)*0.000001mm. Distance function is1-Lipschitz.",
+    "surface_samples": 13873,
+    "maximum_sampled_surface_deviation_mm": 4.777152497403107e-05,
+    "conservative_surface_deviation_bound_mm": 0.0100495035757816,
+    "maximum_allowed_deviation_mm": 0.02,
+    "source_script_sha256": "0f63daf497531f4a6c224b0f18313e33a839cb0658ace8266d77e07a6c387b61"
+  },
+  "models": [
+    {
+      "file": "LX0001-case.skp",
+      "sha256": "ad96c59fe81311c1c2554c1839bf6649c62d77026834321919a178141550d519",
+      "manifest": "assembly-sketchup.tsv",
+      "manifest_sha256": "839b517a0d70d07a1b031b21ad6b0134aa5669128fb32df647d68ee62ed2055e",
+      "saved_and_reloaded": true,
+      "group_count": 3,
+      "unchanged_face_edge_counts_and_bounds": true,
+      "printable_group_topology": {
+        "Base": {
+          "stl_triangles": 6244,
+          "shared_vertices": 3124,
+          "faces": 6244,
+          "edges": 9366,
+          "hidden_coplanar_edges": 4364,
+          "degenerate_triangles_removed": 0,
+          "duplicate_triangles_removed": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0
+        },
+        "Lid": {
+          "stl_triangles": 4688,
+          "shared_vertices": 2346,
+          "faces": 4688,
+          "edges": 7032,
+          "hidden_coplanar_edges": 3513,
+          "degenerate_triangles_removed": 0,
+          "duplicate_triangles_removed": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0
+        }
+      },
+      "verification_log": [
+        "Base: 6244 STL triangles, 3124 shared vertices, 6244 faces, 9366 edges, 4364 coplanar edges hidden; 0 degenerate / 0 duplicate triangles removed; 0 boundary / 0 nonmanifold edges",
+        "Lid: 4688 STL triangles, 2346 shared vertices, 4688 faces, 7032 edges, 3513 coplanar edges hidden; 0 degenerate / 0 duplicate triangles removed; 0 boundary / 0 nonmanifold edges",
+        "PCB reference SDK surface: 377129 input faces, 377118 direct SDK faces, 37 preserved facet subgroups, 377155 tessellated triangles",
+        "PCB reference: 377129 STL triangles, 189912 shared vertices, 377118 faces, 569271 edges, 209903 coplanar edges hidden; 0 degenerate / 0 duplicate triangles removed; 9050 boundary / 1575 nonmanifold edges",
+        "Verified Base bounds mm: [-1.5000, -23.1500, 0.0000] .. [61.9500, 3.1500, 9.4000]",
+        "Verified Lid bounds mm: [-1.5000, -23.1500, 1.6000] .. [61.9500, 3.1500, 15.4000]",
+        "Verified PCB reference bounds mm: [-1.1750, -20.0000, 2.1138] .. [60.0000, 0.0000, 15.4000]",
+        "PASS: saved and reopened \"/Users/emile/Git/@luxio-lighting/luxio-hardware/LX0001/Enclosure/v2.0.0/Export/Case/LX0001-case.skp\"; 3 named groups, unchanged face/edge counts and bounds, millimetre units."
+      ]
+    },
+    {
+      "file": "LX0001-case-exploded.skp",
+      "sha256": "2e015177ab20bc87bf84044ac0e037229c26c5dc72565d5483d3837c6541d855",
+      "manifest": "exploded-sketchup.tsv",
+      "manifest_sha256": "e6bae16082c64dd202e7a31f899b4a99d2b85842922256a0b428bdb93928b755",
+      "saved_and_reloaded": true,
+      "group_count": 3,
+      "unchanged_face_edge_counts_and_bounds": true,
+      "printable_group_topology": {
+        "Base": {
+          "stl_triangles": 6244,
+          "shared_vertices": 3124,
+          "faces": 6244,
+          "edges": 9366,
+          "hidden_coplanar_edges": 4364,
+          "degenerate_triangles_removed": 0,
+          "duplicate_triangles_removed": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0
+        },
+        "Lid": {
+          "stl_triangles": 4688,
+          "shared_vertices": 2346,
+          "faces": 4688,
+          "edges": 7032,
+          "hidden_coplanar_edges": 3513,
+          "degenerate_triangles_removed": 0,
+          "duplicate_triangles_removed": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0
+        }
+      },
+      "verification_log": [
+        "Base: 6244 STL triangles, 3124 shared vertices, 6244 faces, 9366 edges, 4364 coplanar edges hidden; 0 degenerate / 0 duplicate triangles removed; 0 boundary / 0 nonmanifold edges",
+        "Lid: 4688 STL triangles, 2346 shared vertices, 4688 faces, 7032 edges, 3513 coplanar edges hidden; 0 degenerate / 0 duplicate triangles removed; 0 boundary / 0 nonmanifold edges",
+        "PCB reference SDK surface: 377129 input faces, 377118 direct SDK faces, 37 preserved facet subgroups, 377155 tessellated triangles",
+        "PCB reference: 377129 STL triangles, 189912 shared vertices, 377118 faces, 569271 edges, 209903 coplanar edges hidden; 0 degenerate / 0 duplicate triangles removed; 9050 boundary / 1575 nonmanifold edges",
+        "Verified Base bounds mm: [-1.5000, -23.1500, 0.0000] .. [61.9500, 3.1500, 9.4000]",
+        "Verified Lid bounds mm: [-1.5000, -23.1500, 17.6000] .. [61.9500, 3.1500, 31.4000]",
+        "Verified PCB reference bounds mm: [-1.1750, -20.0000, 2.1138] .. [60.0000, 0.0000, 15.4000]",
+        "PASS: saved and reopened \"/Users/emile/Git/@luxio-lighting/luxio-hardware/LX0001/Enclosure/v2.0.0/Export/Case/LX0001-case-exploded.skp\"; 3 named groups, unchanged face/edge counts and bounds, millimetre units."
+      ]
+    },
+    {
+      "file": "LX0001-case-print-layout.skp",
+      "sha256": "fc5537d09c73d08cfe550a3742d654647094333cf347bdfa527e7a5d1f313f62",
+      "manifest": "print-layout.tsv",
+      "manifest_sha256": "d226dc83cbdc58853b292a66d266e5611dae59680e667aad284ef0a183e431a5",
+      "saved_and_reloaded": true,
+      "group_count": 2,
+      "unchanged_face_edge_counts_and_bounds": true,
+      "printable_group_topology": {
+        "Base": {
+          "stl_triangles": 6244,
+          "shared_vertices": 3124,
+          "faces": 6244,
+          "edges": 9366,
+          "hidden_coplanar_edges": 4364,
+          "degenerate_triangles_removed": 0,
+          "duplicate_triangles_removed": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0
+        },
+        "Lid": {
+          "stl_triangles": 4688,
+          "shared_vertices": 2346,
+          "faces": 4688,
+          "edges": 7032,
+          "hidden_coplanar_edges": 3513,
+          "degenerate_triangles_removed": 0,
+          "duplicate_triangles_removed": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0
+        }
+      },
+      "verification_log": [
+        "Base: 6244 STL triangles, 3124 shared vertices, 6244 faces, 9366 edges, 4364 coplanar edges hidden; 0 degenerate / 0 duplicate triangles removed; 0 boundary / 0 nonmanifold edges",
+        "Lid: 4688 STL triangles, 2346 shared vertices, 4688 faces, 7032 edges, 3513 coplanar edges hidden; 0 degenerate / 0 duplicate triangles removed; 0 boundary / 0 nonmanifold edges",
+        "Verified Base bounds mm: [-0.0000, 0.0000, 0.0000] .. [63.4500, 26.3000, 9.4000]",
+        "Verified Lid bounds mm: [-0.0000, 35.0000, -0.0000] .. [63.4500, 61.3000, 13.8000]",
+        "PASS: saved and reopened \"/Users/emile/Git/@luxio-lighting/luxio-hardware/LX0001/Enclosure/v2.0.0/Export/Case/LX0001-case-print-layout.skp\"; 2 named groups, unchanged face/edge counts and bounds, millimetre units."
+      ]
+    }
+  ],
+  "sdk_reference_surface_review": {
+    "source_file": "pcb-reference.stl",
+    "source_sha256": "74b79ef6b0612543ed7f821fa4c44560716e6a80b9329edbdee1946b0c74ab02",
+    "maximum_allowed_deviation_mm": 0.02,
+    "matched_vertex_quantization_mm": 0.0001,
+    "unmatched_facet_grid_spacing_mm": 0.01,
+    "method": "Bidirectional exact-cell closest-surface queries for unmatched triangles; matched triangle vertices bounded by quantization. Maximum unsampled distance bounded with1-Lipschitz distance-to-surface.",
+    "models": [
+      {
+        "sdk_mesh": "Validation/LX0001-case-sdk-reference.stl",
+        "sdk_mesh_sha256": "1d5d09180b8e3a15f4c26a6195d7974a8f7315c8ecf97acdd76180be1ac3fbd1",
+        "sdk_triangles": 377155,
+        "source_triangles": 382416,
+        "bounds_error_mm": 0.0,
+        "source_bounds_mm": [
+          [
+            -1.1749999523162842,
+            -20.0,
+            2.113800048828125
+          ],
+          [
+            60.0,
+            0.0,
+            15.399999618530273
+          ]
+        ],
+        "sdk_bounds_mm": [
+          [
+            -1.1749999523162842,
+            -20.0,
+            2.113800048828125
+          ],
+          [
+            60.0,
+            0.0,
+            15.399999618530273
+          ]
+        ],
+        "bidirectional_surface_comparison": [
+          {
+            "direction": "source_to_SDK",
+            "facets_matched_within_quantization": 379075,
+            "facets_resampled": 3341,
+            "surface_samples": 13873,
+            "maximum_sampled_distance_mm": 4.777152497403107e-05,
+            "conservative_surface_deviation_bound_mm": 0.010047771524974032
+          },
+          {
+            "direction": "SDK_to_source",
+            "facets_matched_within_quantization": 377155,
+            "facets_resampled": 0,
+            "surface_samples": 0,
+            "maximum_sampled_distance_mm": 0.0,
+            "conservative_surface_deviation_bound_mm": 0.01
+          }
+        ],
+        "pass": true
+      },
+      {
+        "sdk_mesh": "Validation/LX0001-case-exploded-sdk-reference.stl",
+        "sdk_mesh_sha256": "1d5d09180b8e3a15f4c26a6195d7974a8f7315c8ecf97acdd76180be1ac3fbd1",
+        "sdk_triangles": 377155,
+        "source_triangles": 382416,
+        "bounds_error_mm": 0.0,
+        "source_bounds_mm": [
+          [
+            -1.1749999523162842,
+            -20.0,
+            2.113800048828125
+          ],
+          [
+            60.0,
+            0.0,
+            15.399999618530273
+          ]
+        ],
+        "sdk_bounds_mm": [
+          [
+            -1.1749999523162842,
+            -20.0,
+            2.113800048828125
+          ],
+          [
+            60.0,
+            0.0,
+            15.399999618530273
+          ]
+        ],
+        "bidirectional_surface_comparison": [
+          {
+            "direction": "source_to_SDK",
+            "facets_matched_within_quantization": 379075,
+            "facets_resampled": 3341,
+            "surface_samples": 13873,
+            "maximum_sampled_distance_mm": 4.777152497403107e-05,
+            "conservative_surface_deviation_bound_mm": 0.010047771524974032
+          },
+          {
+            "direction": "SDK_to_source",
+            "facets_matched_within_quantization": 377155,
+            "facets_resampled": 0,
+            "surface_samples": 0,
+            "maximum_sampled_distance_mm": 0.0,
+            "conservative_surface_deviation_bound_mm": 0.01
+          }
+        ],
+        "pass": true
+      }
+    ],
+    "source_script_sha256": "45411f66bda3d3f10157a83435fe01153331f839e42c01f4a6648d49110c9f16",
+    "pass": true
+  },
+  "renders": {
+    "case-closed.png": {
+      "sha256": "f0246c931c5d7c6f0c83a76155d7e82ae2f7629c4e990d7cb28246b7d7e03334",
+      "width_px": 1800,
+      "height_px": 1200
+    },
+    "case-exploded.png": {
+      "sha256": "f2f70c5ba7cdb11218a4731483ca0f5de32351fa5457b13a9ae2c997a723de81",
+      "width_px": 1800,
+      "height_px": 1200
+    },
+    "case-inside.png": {
+      "sha256": "6a202030013daa42dd27adc96142106704bd93ca9c19765e8ad453973e1c7ae9",
+      "width_px": 1800,
+      "height_px": 1200
+    }
+  },
+  "render_source_sha256": "c8c50286663f4d30b1729d4b4b9587f00fe441c7f79067572471b9d6f957d3b1",
+  "pcb_color_reference_sha256": "ee0ec2b70cb73b34284095fda8bb95e35e6863765b96172877958db996702d67"
+}
