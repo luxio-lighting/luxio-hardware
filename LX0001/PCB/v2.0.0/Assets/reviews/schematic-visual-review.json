@@ -54,9 +54,9 @@
   "native_PCB_modified_by_reviewer": false,
   "scope": "All 13 final schematic pages render identically to the visually reviewed schematic; metadata-only PDF hash change. Electrical, PCB and manufacturing checks are separate release evidence.",
   "reviewed_schematic_pdf_sha256": "d834de33349a8b2bea6112db3137f58b54adc4f3967f2bd0d350f00bbb1824b9",
-  "final_schematic_pdf_sha256": "f5f84979811f65004a0d5d23eac6d99cf2d74d11ecaa5e025d72ae876223f7e5",
-  "board_sha256": "902edc254fd2eec6ab2d8afab5c6f06836f287adcf2b13005b6e9f6db82a5fc4",
-  "checked_at_utc": "2026-12-04T12:23:31.659088+00:00",
+  "final_schematic_pdf_sha256": "4e277dc86377a888b68e0bc49132ad38bf990c6ead1e7a73ece86c81f7e3cf33",
+  "board_sha256": "88879df4b1c09263f470d86320a897a8601749682af3f4ece0131eaa49fe77c2",
+  "checked_at_utc": "2026-12-26T22:30:07.882954+00:00",
   "final_pdf_render_comparison": [
     {
       "page": 1,
@@ -155,5 +155,9 @@
     "previous_pdf_sha256": "bf0615a3078b44cf1ffb40ebd203b8d6125a1e8950c1e2d31c7804c666da11f9",
     "method": "Both prior reviewed release and regenerated top-only release rendered at120dpi with the same Poppler; all13 RGB images compared byte-for-byte, source schematic hashes unchanged. Original visual-review provenance retained.",
     "schematic_changed": false
+  },
+  "terminal_orientation_verification": {
+    "previous_pdf_sha256": "f5f84979811f65004a0d5d23eac6d99cf2d74d11ecaa5e025d72ae876223f7e5",
+    "method": "All 13 regenerated schematic pages match the previous release and archived pixel hashes at 120 dpi. No schematic changes."
   }
 }

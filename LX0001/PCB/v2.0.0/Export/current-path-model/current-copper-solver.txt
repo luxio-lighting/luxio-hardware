@@ -1,5 +1,5 @@
 LX0001 full-stack copper-only DC estimate
-PCB SHA256: 902edc254fd2eec6ab2d8afab5c6f06836f287adcf2b13005b6e9f6db82a5fc4
+PCB SHA256: 88879df4b1c09263f470d86320a897a8601749682af3f4ece0131eaa49fe77c2
 Copper layers, um: [35.0, 15.2, 15.2, 35.0]
 20 C resistivity; 20 um via plating; ideal equipotential selected component terminals.
 Selected same-net terminal pads are ideal equipotential nodes; internal component/contact resistance excluded. U4 USB_5V load sinks are VIN pins1/2 only, excluding VBIAS4. J1 GND terminals are A1/B12/A12/B1 only, excluding shield tabs. Excluded terminal pads remain ordinary copper and plated holes in the mesh.
@@ -8,6 +8,6 @@ Raster discretization is approximate. This is not thermal or surge qualification
 
 DC_IN: 2.1509 mOhm; 10.754 mV; 0.05377 W at 5.0 A; residual 9.9e-11
 DC_FUSED: 0.1798 mOhm; 0.899 mV; 0.00449 W at 5.0 A; residual 8.7e-11
-VSYS: 7.5912 mOhm; 37.956 mV; 0.18978 W at 5.0 A; residual 9.9e-11
-GND: 3.2021 mOhm; 16.011 mV; 0.08005 W at 5.0 A; residual 1e-10
-TOTAL: 13.1240 mOhm; 65.620 mV; 0.32810 W
+VSYS: 7.6117 mOhm; 38.058 mV; 0.19029 W at 5.0 A; residual 9.9e-11
+GND: 3.2098 mOhm; 16.049 mV; 0.08025 W at 5.0 A; residual 1e-10
+TOTAL: 13.1522 mOhm; 65.761 mV; 0.32880 W

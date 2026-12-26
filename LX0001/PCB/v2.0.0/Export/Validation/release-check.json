@@ -1,6 +1,6 @@
 {
   "revision": "v2.0.0",
-  "board_sha256": "902edc254fd2eec6ab2d8afab5c6f06836f287adcf2b13005b6e9f6db82a5fc4",
+  "board_sha256": "88879df4b1c09263f470d86320a897a8601749682af3f4ece0131eaa49fe77c2",
   "board_mm": [
     60,
     20,
@@ -19,6 +19,11 @@
   "independent_drill_paste_check_pass": true,
   "BOM_CPL_match_fitted_parts": true,
   "gerber_archive_matches_directory": true,
+  "JLCPCB_terminal_rotations_deg": {
+    "J2": 90,
+    "J3": 270
+  },
+  "JLCPCB_placement_confirmation_required": true,
   "current_models_match_final_board": true,
   "mechanical_models_match_final_board": true,
   "USB_layout_matches_final_board": true,

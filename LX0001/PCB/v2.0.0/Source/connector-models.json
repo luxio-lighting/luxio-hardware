@@ -1,9 +1,9 @@
 {
   "created_utc": "2026-12-03T23:35:35.158842+00:00",
-  "verified_utc": "2026-12-04T12:22:42.608290+00:00",
+  "verified_utc": "2026-12-26T22:29:25.416199+00:00",
   "scope": "Current native PCB STEP model assignments and per-reference provenance. Assembled STEP/GLB/STL hashes and bounds are verified separately in Export/assembled-export-verification.json.",
-  "status": "All 77 fitted components are on top; current native model references exist and all referenced STEP files freshly reimport as valid solids. No remaining model assignment changes.",
-  "pcb_sha256": "902edc254fd2eec6ab2d8afab5c6f06836f287adcf2b13005b6e9f6db82a5fc4",
+  "status": "All 77 top-side model assignments, positions and transforms match the original reference. The populated STEP reimport and STL comparison confirm unchanged assembly geometry.",
+  "pcb_sha256": "88879df4b1c09263f470d86320a897a8601749682af3f4ece0131eaa49fe77c2",
   "source_parts_hashes_sha256": {
     "core_parts.json": "e64ff765805a0a94b448e6bc980bf7f19aae6be92893f32b360f5ba716d5feb1",
     "io_parts.json": "a7d2b6cdcfe7eb18e1f40c7dbcddb63814243b2089f848f7bf0dd0b88858af38",

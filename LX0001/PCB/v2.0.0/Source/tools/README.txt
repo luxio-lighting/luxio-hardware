@@ -15,6 +15,15 @@ RELEASE WORKFLOW
 2. export_manufacturing.py runs ERC, all enabled DRC severities, schematic/PCB
    parity, verify_design.py and verify_stackup.py. It exports Gerbers, drills,
    BOM, CPL, schematic PDF and assembly drawings only after those checks pass.
+   The JLCPCB CPL applies a 180-degree offset for J2/C395878 and J3/C395880.
+   Their native KiCad angles remain -90 and +90 degrees. Never upload
+   kicad-positions.csv to JLCPCB. package_release.py independently expects
+   J2 at 90 degrees and J3 at 270 degrees. verify_terminals.py projects
+   the supplier pins onto the actual Gerber ZIP and checks the wire faces,
+   drilled holes, net assignments and front insertion marks.
+   Recheck the supplier footprint
+   before changing either part. Verify both ends in JLCPCB's DFM using
+   Export/JLCPCB-terminal-orientation.png.
 3. Run the USB geometry check with KiCad Python:
    python Source/tools/verify_usb_layout.py --board Source/LX0001.kicad_pcb --output Export/Validation/usb-layout.json
    It verifies physical connector orientation, both plug paths, MCU continuity,

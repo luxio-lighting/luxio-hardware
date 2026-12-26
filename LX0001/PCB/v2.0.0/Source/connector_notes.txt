@@ -20,7 +20,9 @@ With a nominal 1.6mm PCB, the maximum lead projection is 2.2mm for J2 and
 must include those tolerances and allow at least 2.5mm below the PCB for pins.
 
 Footprint origins are the centres of their pin rows, not their body centroids.
-Wire entry is local +Y. Pin 1 has a square land.
+KiCad local +Y is the wire face. All six lands are round. The WIRE label
+and arrows show where wires enter. Two filled marks indicate the projecting
+tabs on the end of each block. Align those features before soldering.
 J2 local pins: 1 at X=-1.905mm, 2 at X=+1.905mm.
 J3 local pins: 1 at X=-5.715mm, 2 at -1.905mm, 3 at +1.905mm, 4 at +5.715mm.
 
@@ -41,6 +43,14 @@ shapes are illustrative. Manufacturer drawings govern fit. See
 connector-models.json and the dimensional audits in Assets/connectors.
 
 ASSEMBLY
+View from above with USB-C at upper left. Both wire faces point out.
+J2 opens LEFT beside USB-C, with tabs on the upper end of its pin row.
+J3 opens RIGHT at OUT, with tabs on the lower end of its pin row.
+JLCPCB-CPL.csv contains J2 at 90 degrees and J3 at 270 degrees. This
+accounts for the opposite library orientation. Do not apply a second turn.
+Compare the factory DFM with JLCPCB-terminal-orientation.png and request
+photos looking into both wire faces on the first assembled board.
+
 Use Standard PCBA with Top Side assembly: all 77 fitted components belong
 on top, including both through-hole screw terminals. Include THT insertion/soldering in the quote. Check the
 assembler's library origin and pin numbering against the final native PCB,

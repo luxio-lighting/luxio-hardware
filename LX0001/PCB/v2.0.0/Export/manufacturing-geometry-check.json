@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-04T12:22:41.267633+00:00",
+  "checked_at_utc": "2026-12-26T22:26:33.647203+00:00",
   "board": "/Users/emile/Git/@luxio-lighting/luxio-hardware/LX0001/PCB/v2.0.0/Source/LX0001.kicad_pcb",
-  "board_sha256": "902edc254fd2eec6ab2d8afab5c6f06836f287adcf2b13005b6e9f6db82a5fc4",
-  "checker_sha256": "acb647a1a77c38210bb95b471c2cadc9790840ca207d720c3c73cea78e524e49",
+  "board_sha256": "88879df4b1c09263f470d86320a897a8601749682af3f4ece0131eaa49fe77c2",
+  "checker_sha256": "490bbb0eb9a00eace691b6f119d8d84208357e5a36626b4b148608624ac26c9f",
   "kicad_version": "10.0.7",
   "method": "Independent geometric intersection of each physical drill shape with each actual paste aperture, including pad rotation, inherited/local paste margins, paste-only aperture pads, both board faces and all net combinations. No CAD edits or DRC result reuse.",
   "geometry_policy": "Routing-via drills must clear paste by the configured minimum; a1nm numerical allowance accepts the nominal boundary. Other component holes are checked for overlap. Unsupported expanded custom/trapezoid/chamfered pads fail explicitly.",
@@ -211,5 +211,39 @@
     "all_fitted_on_front_copper": true,
     "bottom_paste_object_count": 0,
     "bottom_test_pads_and_through_holes_allowed": true
+  },
+  "terminal_orientation": {
+    "J2": {
+      "lcsc": "C395878",
+      "native_rotation_deg": -90.0,
+      "wire_mark_mm": [
+        [
+          1.4,
+          15.25
+        ]
+      ],
+      "key_count": 2,
+      "nets_top_to_bottom": [
+        "GND",
+        "DC_IN"
+      ]
+    },
+    "J3": {
+      "lcsc": "C395880",
+      "native_rotation_deg": 90.0,
+      "wire_mark_mm": [
+        [
+          58.6,
+          10.0
+        ]
+      ],
+      "key_count": 2,
+      "nets_top_to_bottom": [
+        "GND",
+        "DATA16_OUT",
+        "DATA17_OUT",
+        "VSYS"
+      ]
+    }
   }
 }

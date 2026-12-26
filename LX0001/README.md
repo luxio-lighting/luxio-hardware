@@ -79,9 +79,9 @@ strip loading does not enforce host enumeration or suspend current budgets.
 
 ### Manufacturing and status
 
-**v2.0.0 has not been built or electrically qualified.** The earlier v1.0.0
-boards were flashed and tested controlling LEDs over USB-C and 24V power;
-those results do not qualify the new chip package, terminals or enclosure.
+**The first v2.0.0 batch had both screw terminals facing inward.** Use the
+updated Gerbers and JLCPCB CPL together for new orders. The corrected
+assembly still needs electrical and mechanical testing.
 The [first-article checks](PCB/v2.0.0/Source/first-article-validation.txt) cover
 memory, power, 5A thermal performance, USB and RF operation.
 
@@ -89,7 +89,12 @@ The [JLCPCB package](PCB/v2.0.0/Export/LX0001-v2.0.0-JLCPCB.zip) contains
 the checked top-only fabrication and assembly files. Upload its Gerber ZIP,
 BOM and CPL together and follow the
 [order settings](PCB/v2.0.0/Export/JLCPCB-order-settings.txt), selecting
-**Top Side** assembly. Copper-loss estimates do not establish temperature ratings.
+**Top Side** assembly and **Confirm Parts Placement**. Attach the
+[terminal orientation drawing](PCB/v2.0.0/Export/JLCPCB-terminal-orientation.png).
+With USB-C at upper left, J2 must open left beside USB-C and J3 must open
+right at OUT. The CPL already includes the rotation correction. Check the
+final placement file and request photos of both ends of the first board
+before approving the batch.
 
 The BOM has **77 fitted components across 45 component codes**; L104 remains
 DNP. The 2026-12-04 component-only estimate is **$10.92 per board at 100 boards**.

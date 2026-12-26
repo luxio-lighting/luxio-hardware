@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-04T12:23:38.066166+00:00",
-  "pcb_sha256": "902edc254fd2eec6ab2d8afab5c6f06836f287adcf2b13005b6e9f6db82a5fc4",
+  "checked_at_utc": "2026-12-26T22:25:28.823422+00:00",
+  "pcb_sha256": "88879df4b1c09263f470d86320a897a8601749682af3f4ece0131eaa49fe77c2",
   "fitted_component_count": 77,
   "fitted_refs": [
     "ANT1",
@@ -118,6 +118,7 @@
   "sha256": {
     "LX0001-assembled.step": "d05e2cf924877b2643386cc9ea0da5761a012669d50c25034cd69250893635c3",
     "LX0001-assembled-mm.stl": "1042f911fa089415e8115010f2ba0be795909ac0268534bc734f0acb402537c7",
-    "LX0001-assembled.glb": "61b1a1d203eae7c8984765454b4d9d37373795d00582501fdd77412c702a3836"
-  }
+    "LX0001-assembled.glb": "7825e516ca780b9194499449fcb940903f8ee8e0e9c2b7d7a8224c6af88357a5"
+  },
+  "step_verification": "Retained the original STEP after re-export. All geometric entities match and the assembly STL is byte-identical."
 }

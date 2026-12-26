@@ -45,6 +45,28 @@ for ref in sorted(fitted):
     elif footprint.GetLayer() != p.F_Cu:
         fitted_off_top.append(ref)
         geometry_errors.append({'type': 'fitted_component_not_on_top', 'reference': ref, 'layer': p.LayerName(footprint.GetLayer())})
+# Inspect the actual footprint and front legend in board coordinates. A
+# reversed independent terminal block can pass electrical parity and DRC.
+terminal_checks = {}
+for ref, code, angle, x, wire_x, key_y, pad_ys, nets in [
+    ('J2', 'C395878', -90, 3.5, 1.4, 11.02, [13.345, 17.155], ['GND', 'DC_IN']),
+    ('J3', 'C395880', 90, 56.5, 58.6, 18.04, [4.285, 8.095, 11.905, 15.715],
+     ['GND', 'DATA16_OUT', 'DATA17_OUT', 'VSYS']),
+]:
+    fp = footprints_by_ref[ref]
+    pads = sorted(fp.Pads(), key=lambda pad: pad.GetPosition().y)
+    silk = [item for item in fp.GraphicalItems() if item.GetLayer() == p.F_SilkS]
+    wire = [p.ToMM(item.GetPosition()) for item in silk if isinstance(item, p.PCB_TEXT) and item.GetText() == 'WIRE']
+    keys = [item for item in silk if isinstance(item, p.PCB_SHAPE) and
+            item.GetShape() == p.SHAPE_T_RECT and item.GetStart().y == p.FromMM(key_y)]
+    if (fp.GetOrientationDegrees() != angle or fitted[ref]['lcsc'] != code or
+            wire != [(wire_x, p.ToMM(fp.GetPosition().y))] or len(keys) != 2 or
+            [p.ToMM(pad.GetPosition()) for pad in pads] != [(x, y) for y in pad_ys] or
+            [pad.GetNetname() for pad in pads] != nets or
+            any(pad.GetShape(p.F_Cu) != p.PAD_SHAPE_CIRCLE or pad.GetDrillSize().x != p.FromMM(1.2) for pad in pads)):
+        geometry_errors.append({'type': 'terminal_orientation_or_pad_mismatch', 'reference': ref})
+    terminal_checks[ref] = dict(lcsc=fitted[ref]['lcsc'], native_rotation_deg=fp.GetOrientationDegrees(),
+                                wire_mark_mm=wire, key_count=len(keys), nets_top_to_bottom=[pad.GetNetname() for pad in pads])
 bottom_paste_objects = []
 for footprint in b.GetFootprints():
     for pad in footprint.Pads():
@@ -171,6 +193,7 @@ if len(reviewed_pin_in_paste) != 4:
 assert hashlib.sha256(args.board.read_bytes()).hexdigest() == hashlib.sha256(board_bytes).hexdigest(), 'PCB changed during verification; rerun on a stable snapshot'
 evidence = {'schema_version': 1, 'checked_at_utc': datetime.datetime.now(datetime.timezone.utc).isoformat(), 'board': str(args.board.resolve()), 'board_sha256': hashlib.sha256(board_bytes).hexdigest(), 'checker_sha256': hashlib.sha256(Path(__file__).read_bytes()).hexdigest(), 'kicad_version': p.GetBuildVersion(), 'method': 'Independent geometric intersection of each physical drill shape with each actual paste aperture, including pad rotation, inherited/local paste margins, paste-only aperture pads, both board faces and all net combinations. No CAD edits or DRC result reuse.', 'geometry_policy': 'Routing-via drills must clear paste by the configured minimum; a1nm numerical allowance accepts the nominal boundary. Other component holes are checked for overlap. Unsupported expanded custom/trapezoid/chamfered pads fail explicitly.', 'minimum_via_paste_clearance_mm': args.minimum_via_paste_clearance_mm, 'numerical_clearance_tolerance_mm': 0.000001, 'via_in_paste_allowlist': [], 'holes_checked': len(holes), 'vias_checked': sum(h['kind'] == 'via' for h in holes), 'paste_apertures_checked': len(apertures), 'pair_comparisons': comparisons, 'reviewed_component_pin_in_paste_features': reviewed_pin_in_paste, 'violations': geometry_errors, 'pass': not geometry_errors, 'primary_references': ['https://raw.githubusercontent.com/KiCad/kicad-source-mirror/10.0/pcbnew/plot_board_layers.cpp', 'https://docs.kicad.org/10.0/en/pcbnew/pcbnew.html#working-with-pads', 'https://jlcpcb.com/partdetail/C2927038']}
 evidence['assembly_policy'] = assembly_policy
+evidence['terminal_orientation'] = terminal_checks
 (out / 'manufacturing-geometry-check.json').write_text(json.dumps(evidence, indent=2) + '\n')
 lines = [('PASS' if not geometry_errors else 'FAIL') + ': independent drill / solder-paste geometry check.', f'Board: {args.board.resolve()}', f'SHA256: {evidence["board_sha256"]}', f'{len(holes)} drilled items ({evidence["vias_checked"]} vias), {len(apertures)} paste apertures, {comparisons} comparisons.', 'Via-in-paste allowlist: empty. Net equality does not suppress any intersection.', f'Minimum routing-via drill/paste clearance: {args.minimum_via_paste_clearance_mm:.3f} mm (1nm numerical allowance).', f'Reviewed connector pin-in-paste slots: {len(reviewed_pin_in_paste)}. These are J1 component stakes, not routing vias.', f'Violations: {len(geometry_errors)}.']
 for violation in geometry_errors:

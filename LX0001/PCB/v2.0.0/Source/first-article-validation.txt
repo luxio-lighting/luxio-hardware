@@ -5,6 +5,16 @@ the 5 A continuous thermal rating, antenna match, USB compliance or assembly yie
 Build a small first-article lot before releasing all 100 boards.
 
 1. Assembly and recovery
+Enable Confirm Parts Placement. Use the actual DFM placement file and
+JLCPCB-terminal-orientation.png. From above with USB-C at upper left,
+J2 opens left and its two tabs are at the top. J3 opens right and its
+two tabs are at the bottom. Reject the placement if either faces inward.
+Request photos of the first unit before the rest of the batch. Looking
+into the input end, see USB-C and two unobstructed wire openings. Looking
+into the output end, see all four openings. Both sets of screws face up.
+With power disconnected, verify each clamp against its pad and check
+for shorts. Do not reverse supply leads to compensate for assembly errors.
+
 Compare JLCPCB's placement preview against assembly drawings, especially the
 custom terminal, USB, fuse, MOSFET and antenna footprints. Inspect QFN wetting,
 paste bridges, crystal orientation and the recessed USB shell stakes. Check

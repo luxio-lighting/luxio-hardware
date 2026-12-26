@@ -45,17 +45,23 @@ for c in configs:
   (property "LCSC" "{c['code']}" (at 0 0) (layer "F.Fab") hide (effects (font (size 1 1) (thickness .15))))
   (fp_rect (start {-w/2} {-r}) (end {w/2} {f}) (stroke (width .10) (type solid)) (fill none) (layer "F.Fab"))
   (fp_rect (start {xmin-.25} {-r-.25}) (end {xmax+.25} {f+.25}) (stroke (width .05) (type solid)) (fill none) (layer "F.CrtYd"))
-  (fp_rect (start {-w/2+.25} {-r-.13}) (end {w/2-.25} {f-.25}) (stroke (width .12) (type solid)) (fill none) (layer "F.SilkS"))
-  (fp_line (start {-w/2} {-r+.8}) (end {-w/2+.8} {-r}) (stroke (width .10) (type solid)) (layer "F.Fab"))
-  (fp_text user "WIRE" (at 0 {f-.8}) (layer "F.Fab") (effects (font (size .65 .65) (thickness .1))))
-  (fp_text user "${{REFERENCE}}" (at 0 {-r+1.6}) (layer "F.Fab") (effects (font (size .8 .8) (thickness .12))))
+  (fp_rect (start {-w/2+.25} {-r-.13}) (end {w/2-.25} 3.10) (stroke (width .15) (type solid)) (fill none) (layer "F.SilkS"))
+  (fp_text user "WIRE" (at 0 2.10) (layer "F.SilkS") (effects (font (size .90 .90) (thickness .16))))
+  (fp_text user "${{REFERENCE}}" (at 0 -2.40) (layer "F.SilkS") (effects (font (size 1 1) (thickness .16))))
 '''
+    # Show both male interlocks. Insertion arrows start on the wire face.
+    for y in (-3.75,2.50):
+        txt+=f'  (fp_rect (start {xmin:.3f} {y}) (end {-w/2+.25:.3f} {y+.5}) (stroke (width .15) (type solid)) (fill solid) (layer "F.SilkS"))\n'
+    for x in (-w/2+1.38,w/2-1.38):
+        for dx,y in ((0,2.76),(-.42,1.98),(.42,1.98)):
+            txt+=f'  (fp_line (start {x:.3f} 1.52) (end {x+dx:.3f} {y}) (stroke (width .18) (type solid)) (layer "F.SilkS"))\n'
     for y in (-r+.1,f-.6):
         a,b=(xmin,-w/2) if c['keyside']==-1 else (w/2,xmax)
         txt+=f'  (fp_rect (start {a} {y}) (end {b} {y+.5}) (stroke (width .10) (type solid)) (fill none) (layer "F.Fab"))\n'
     for i,x in enumerate(pins,1):
-        shape='rect' if i==1 else 'circle'
-        txt+=f'  (pad "{i}" thru_hole {shape} (at {x:.3f} 0) (size {c["pad"]} {c["pad"]}) (drill {c["hole"]}) (layers "*.Cu" "*.Mask") (zone_connect 2))\n'
+        # Independent poles. The supplier numbers the row from the other
+        # end, so a square land would give the wrong orientation cue.
+        txt+=f'  (pad "{i}" thru_hole circle (at {x:.3f} 0) (size {c["pad"]} {c["pad"]}) (drill {c["hole"]}) (layers "*.Cu" "*.Mask") (zone_connect 2))\n'
     txt+=f'''  (embedded_fonts no)
   (model "${{KIPRJMOD}}/libraries/models/{steppath.name}" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 )

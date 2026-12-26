@@ -14,6 +14,21 @@ ESP32-S3FH4R2 uses a 5.7mm exposed pad, 16 paste windows and nine 0.30mm
 thermal drills between the windows. It has 4MB flash and 2MB PSRAM in-package.
 No external flash is fitted. All 77 fitted components assemble on TOP only.
 Assembly side: Top only (all 77 fitted components).
+Enable Confirm Parts Placement. Attach JLCPCB-terminal-orientation.png.
+Use the following assembly remark for the factory.
+
+  Both green screw terminals must open OUT through the short board edges.
+  View from above with USB-C at upper left and screw heads up.
+  J2 (2P) opens LEFT beside USB-C. Its two side tabs point UP toward USB-C.
+  J3 (4P) opens RIGHT at OUT. Its two side tabs point DOWN toward OUT.
+  WIRE marks the face with the holes. Arrows show wires entering the clamps.
+  Please confirm both ends in the DFM file and send first-unit end photos
+  before assembling the rest. Stop if either block opens toward the ESP32.
+
+Use the new Gerbers and JLCPCB-CPL.csv together. Do not reuse the previous
+assembly setup, the old DFM or raw kicad-positions.csv. The CPL already
+includes the terminal rotation correction. Do not rotate a second time.
+
 Select Top Side in JLCPCB PCBA. Supply a panel with tooling rails/fiducials
 suitable for JLCPCB Standard PCBA and top-side assembly;
 array/rail design belongs to the assembler and must preserve the RF keepout.
@@ -33,7 +48,7 @@ CPL is (CAD X,20-CAD Y). Both input connectors are on TOP at the left end.
 J2 input: green DORABO DB125-3.81-2P-GN-S, JLCPCB C395878, two positions.
 J3 output: green DORABO DB125-3.81-4P-GN-S, JLCPCB C395880, four positions
 in one body. Both are 10A/300V, 3.81mm pitch, 8.60mm tall above the PCB.
-Use 1.20mm finished holes and 2.20mm lands. Pin 1 is the square land.
+Use 1.20mm finished holes and 2.20mm round lands for all six terminals.
 The 2P body is 7.62mm wide; the 4P body is 15.24mm wide; both are 7.40mm deep.
 Allow terminal leads, solder and tolerance below the PCB. The longest specified
 lead projects 2.2mm below a nominal 1.6mm board; reserve at least 2.5mm clearance.
@@ -55,8 +70,10 @@ other pads, paste and routed copper. Shell mask openings are on BOTH sides;
 F.Paste is on the TOP component side only. Normal hybrid SMT/PIP assembly
 applies; no mounting DRC exception is required.
 J1 center: (2.50, 5.25)mm, rotation -90 degrees, mouth x=-1.175mm.
-J2 center: (3.50, 15.25)mm, rotation -90 degrees, wire-entry face x=0mm.
-J3 center: (56.50, 10.00)mm, rotation +90 degrees, wire-entry face x=60mm.
+J2 center (3.50, 15.25)mm. KiCad -90 degrees. JLCPCB CPL 90 degrees. Wire face x=0mm.
+J3 center (56.50, 10.00)mm. KiCad +90 degrees. JLCPCB CPL 270 degrees. Wire face x=60mm.
+The following pin numbers use KiCad numbering. Each pole is independent.
+The supplier library numbers the physical row from the other end.
 J2 pin 1 = GND, pin 2 = DC_IN.
 J3 pin 1 = VSYS, pin 2 = DATA17_OUT, pin 3 = DATA16_OUT, pin 4 = GND.
 The v2 enclosure is 63.45 x 26.30 x 15.40mm, with top screwdriver access.
@@ -121,4 +138,5 @@ JLCPCB BOM/CPL use selected supplier C-codes. Cost/stock evidence is a dated
 snapshot, not a reservation. The component-only estimate excludes PCB, ENIG,
 assembly, setup, feeder fees, attrition, tax and shipping. Obtain the live quote
 and review top-side placement rotations and substitutions before accepting
-a manufacturing order. Every fitted-part CPL row must specify Top. This revision has not been built; first-article qualification remains open.
+a manufacturing order. Every fitted-part CPL row must specify Top.
+The corrected assembly still needs first-article qualification.
