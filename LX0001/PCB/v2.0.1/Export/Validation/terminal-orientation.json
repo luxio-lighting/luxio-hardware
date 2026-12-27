@@ -1,0 +1,82 @@
+{
+  "board_sha256": "0fc1b75152b8080f463dc687e50cbe38afadd03f3a4ff266733b6d5a9a2573ad",
+  "cpl_sha256": "7c6afee006a774431dda68bd180f93ccfeff02194e6f0c43d9d5f0acc23880e0",
+  "checker_sha256": "f97296a8ec7a1f50705405777d6736d4bffd3719c59e90c0646954c5ca9038cf",
+  "method": "Project supplier pins, tabs and wire face into the CPL. Match all six holes, copper nets and four insertion arrows in the Gerber ZIP. Coordinates in mm from bottom left.",
+  "factory_confirmation_pending": true,
+  "J2": {
+    "lcsc": "C395878",
+    "library_url": "https://lceda.cn/api/products/C395878/components?version=6.4.19.5",
+    "footprint_uuid": "036530d5ee8b4af894d419a9777e86db",
+    "cpl_degrees": 90.0,
+    "mouth_x_mm": 0,
+    "projecting_tabs": "top",
+    "contacts": [
+      {
+        "supplier_pin": 1,
+        "pcb_pad": 2,
+        "xy_mm": [
+          3.5,
+          2.845
+        ],
+        "net": "DC_IN"
+      },
+      {
+        "supplier_pin": 2,
+        "pcb_pad": 1,
+        "xy_mm": [
+          3.5,
+          6.655
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  "J3": {
+    "lcsc": "C395880",
+    "library_url": "https://lceda.cn/api/products/C395880/components?version=6.4.19.5",
+    "footprint_uuid": "11ddb14d91ae467eacf58ba4488d23b3",
+    "cpl_degrees": 270.0,
+    "mouth_x_mm": 60,
+    "projecting_tabs": "bottom",
+    "contacts": [
+      {
+        "supplier_pin": 1,
+        "pcb_pad": 4,
+        "xy_mm": [
+          56.5,
+          15.715
+        ],
+        "net": "GND"
+      },
+      {
+        "supplier_pin": 2,
+        "pcb_pad": 3,
+        "xy_mm": [
+          56.5,
+          11.905
+        ],
+        "net": "DATA16_OUT"
+      },
+      {
+        "supplier_pin": 3,
+        "pcb_pad": 2,
+        "xy_mm": [
+          56.5,
+          8.095
+        ],
+        "net": "DATA17_OUT"
+      },
+      {
+        "supplier_pin": 4,
+        "pcb_pad": 1,
+        "xy_mm": [
+          56.5,
+          4.285
+        ],
+        "net": "VSYS"
+      }
+    ]
+  },
+  "pass": true
+}

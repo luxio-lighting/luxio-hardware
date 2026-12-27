@@ -1,6 +1,6 @@
 {
-  "board_sha256": "88879df4b1c09263f470d86320a897a8601749682af3f4ece0131eaa49fe77c2",
-  "expected_board_sha256": "88879df4b1c09263f470d86320a897a8601749682af3f4ece0131eaa49fe77c2",
+  "board_sha256": "902edc254fd2eec6ab2d8afab5c6f06836f287adcf2b13005b6e9f6db82a5fc4",
+  "expected_board_sha256": "902edc254fd2eec6ab2d8afab5c6f06836f287adcf2b13005b6e9f6db82a5fc4",
   "checked_pad_instances": 249,
   "pin_net_mismatches": [],
   "fitted_count": 77,
@@ -30,14 +30,5 @@
     "USB connector total input ceiling remains 3A including controller load; no onboard current clamp is implemented."
   ],
   "pass": true,
-  "reserved_mcu_copper_items": [],
-  "terminal_change": {
-    "prior_board_sha256": "902edc254fd2eec6ab2d8afab5c6f06836f287adcf2b13005b6e9f6db82a5fc4",
-    "all_tracks_and_vias_unchanged": true,
-    "unchanged_pad_positions_nets_and_drills": true,
-    "rectangular_lands_changed_to_round": [
-      "J2.1",
-      "J3.1"
-    ]
-  }
+  "reserved_mcu_copper_items": []
 }

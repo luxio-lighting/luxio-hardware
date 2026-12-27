@@ -1,0 +1,34 @@
+{
+  "source_glb": "/Users/emile/Git/@luxio-lighting/luxio-hardware/LX0001/PCB/v2.0.1/Export/LX0001-assembled.glb",
+  "source_glb_sha256": "b279bdb0215ce6e87e50a5c7693703dc0b137e4629a4022a598273eb04514882",
+  "bounds_mm": [
+    [
+      -1.1750000070780542,
+      -19.999999552965164,
+      -1.8988001080334187
+    ],
+    [
+      60.00000010803342,
+      -0.0,
+      10.20120029206276
+    ]
+  ],
+  "material_groups": 31,
+  "projection": "orthographic; isometric camera has equal axis components",
+  "color_pipeline": "glTF linear baseColorFactor converted to display sRGB for the classic Phong preview; illustrative lighting",
+  "underside_transform": "180-degree rotation about long X axis; determinant +1",
+  "views": [
+    "isometric-top",
+    "isometric-bottom",
+    "centered-input-end",
+    "top",
+    "bottom"
+  ],
+  "render_sha256": {
+    "preview-isometric-top.png": "e0c171691c23966ec93d74a2963e30489d20dbd038e88f920b249493632d376f",
+    "preview-isometric-bottom.png": "2544c1da27333797f2b427936c1f761d7a6c13d36c733e0e0d691ac9ab5f2e50",
+    "preview-centered-input-end.png": "6b9178e94e8ba2f9799791d2ac53c0001656cd82bb637a1adbbbda2bb9e3bd46",
+    "preview-top.png": "ff339aa3ef05b5c827a480ede1d2baaba86cf882354ae3e9da5184e0c2992d0c",
+    "preview-bottom.png": "9e34308b27ebc29529146dbf30d0c6e74a4d6ec42fec81c3c846e7775cfac85e"
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-04",
   "status": "FABRICATION DATA CHECKED; UNBUILT FIRST ARTICLE; NOT PRODUCTION-QUALIFIED",
   "board_mm": [
     60,
@@ -16,7 +16,7 @@
   "documented_mechanical_flags": 0,
   "source_sha256": {
     "Source/LX0001.kicad_dru": "57b2e96d86ae4283566cc5be0d2a4e260417f2370e46dcaf95885431f04816f9",
-    "Source/LX0001.kicad_pcb": "88879df4b1c09263f470d86320a897a8601749682af3f4ece0131eaa49fe77c2",
+    "Source/LX0001.kicad_pcb": "902edc254fd2eec6ab2d8afab5c6f06836f287adcf2b13005b6e9f6db82a5fc4",
     "Source/LX0001.kicad_pro": "8ca1021d385bddc7c40e71c27637c0b99dc026baf2e0259402e9833196e3d03e",
     "Source/LX0001.kicad_sch": "46ff834371e19f5b7ecfbc93fb7bec539d11eba4fc57d402403bab88d412b69d",
     "Source/button.kicad_sch": "d9a751fea9071f22495237954cd0b7b59f7a3d6c368443b8d8f35bae0bb1153c",
@@ -35,23 +35,23 @@
     "Source/connections.csv": "1cf7907918943f0913100892f69bc2768db76094b7f8d99973a6eb092d279d94"
   },
   "export_sha256": {
-    "Gerbers/LX0001-In2_Cu.g2": "7b4fe5456aa5be8849d35b3c79b2d6ce582bc3aa99b9b90dd8d03f22a6b0cc68",
-    "Gerbers/LX0001-job.gbrjob": "24ded95197089b1c44db841aa9df633ca5d3a35778ee0cc5001ef7c27c168b0d",
-    "Gerbers/LX0001-B_Paste.gbp": "d46434e1f02e6c8eb46fee687160f816fd8b9cfa740f8e15b8be4ad459ddb035",
-    "Gerbers/LX0001-Edge_Cuts.gm1": "e74d506fb374293627f4adbdef714c6142033d236efcce874106201dcace9c63",
-    "Gerbers/LX0001-F_Mask.gts": "de9dcde95e8ff5cf396bf9fc75effb200bd2094a05dd4dddf957735ac4f18dcc",
-    "Gerbers/LX0001-NPTH.drl": "802339268891a90622de5e45a7230e87c1b2fd696f135980e60fdada814a1aff",
-    "Gerbers/LX0001-F_Cu.gtl": "098ada8c787edeee4ca8e469c6ecb325c04ba39319103b1c0a94a5845411d36b",
-    "Gerbers/LX0001-F_Silkscreen.gto": "c55dd582152cef1d97973329398707072d6c9773b739ff16ceda3402010475c0",
-    "Gerbers/LX0001-B_Silkscreen.gbo": "d49d490dcd4800296d74823539f5714642a3dfa405df72e90dfda4a77d199c91",
-    "Gerbers/LX0001-B_Cu.gbl": "095c0620e11ae3e7d5ac3daa47f7fa7b0d7a1855d5cfb7737a362d47647f88a5",
-    "Gerbers/LX0001-PTH.drl": "6a47cdeabd7994a713c2a8873e1f7931a6fc34ced9b8e5408b27abbec455d0c5",
-    "Gerbers/LX0001-B_Mask.gbs": "13217574d38b73e857989e3f1db5a7a8595e4fe4f796be0f10ca98c3c5fa3d88",
-    "Gerbers/LX0001-In1_Cu.g1": "8aa14c39eb42194b228cf14091893001c5e7442df0566ca086f7f07fdfa764a1",
-    "Gerbers/LX0001-F_Paste.gtp": "58fc0df9114a4f5023cf68692da3a1f4fd059452f860ffe1a0bbb9bcca0be67d",
-    "LX0001-v2.0.0-Gerbers.zip": "579d751090cdaf9b976ecae4c292df701d1486e978ae6735f75304f91c0e9e00",
+    "Gerbers/LX0001-In2_Cu.g2": "7a7454d8a2e6a4e1041c0fa325562b2e9c5f45d3c1c894a1ddfeb3614c661576",
+    "Gerbers/LX0001-job.gbrjob": "1a84a5780f9a76cd3df0b59691228bb004cee9ee127e5aded4e065830076d773",
+    "Gerbers/LX0001-B_Paste.gbp": "58d9d841159eb7f8fd67990f1a09ba7e87c6426c778165c6d73d6f28352a1526",
+    "Gerbers/LX0001-Edge_Cuts.gm1": "25b2788e7caa8b337fedfc65963116eb02b8c7228ae8ee37483aa59c6d82044e",
+    "Gerbers/LX0001-F_Mask.gts": "a471026989b26eb5d968a581b551aa8cd5fa5384a330e2b2d65a04d3a6fcc695",
+    "Gerbers/LX0001-NPTH.drl": "9535883b63a642de38e2c36baf1b2c3295b26715953342845efe3242414fd00e",
+    "Gerbers/LX0001-F_Cu.gtl": "9a99ebe71a3c792b791a0a8462127e545028b2aeefc714c62efd952e7500433f",
+    "Gerbers/LX0001-F_Silkscreen.gto": "8b0de5715ada4c05376ac48148a8c0453dffd548357e02ee629e96bb1492d07b",
+    "Gerbers/LX0001-B_Silkscreen.gbo": "4ea8b7f5424ce4782a664c43a1349d8b26dbc7ac0029bfe7204474033ae36f3e",
+    "Gerbers/LX0001-B_Cu.gbl": "29929e14f759fd4acfd4d4dd0ddf610392079ad726b2e18c869fb304cfec3313",
+    "Gerbers/LX0001-PTH.drl": "e9a7828105f516296594c7ee7a449261027a207eef3611a75bcb08e05117afd0",
+    "Gerbers/LX0001-B_Mask.gbs": "1ea42af5cde80da823d7f317103f71f6a6c74f2d36f20c73212be1911905675e",
+    "Gerbers/LX0001-In1_Cu.g1": "215807dd2233fe5e5e01b4b419944664280ceb858abb04e15525cd0e975b0b16",
+    "Gerbers/LX0001-F_Paste.gtp": "cd6f262ae23fef01b692a581de64dff0e871f8be845667a8cb5c62684ed63f89",
+    "LX0001-v2.0.0-Gerbers.zip": "2d0dc0a6ff24576585fe4701ebff840c68a847ef5e63a490364f98e213c9d377",
     "JLCPCB-BOM.csv": "529985113f4e74fcac8e18cfe8b4cc97cae3db4066d6767995c46fbd72ce3486",
-    "JLCPCB-CPL.csv": "7c6afee006a774431dda68bd180f93ccfeff02194e6f0c43d9d5f0acc23880e0",
-    "schematic.pdf": "4e277dc86377a888b68e0bc49132ad38bf990c6ead1e7a73ece86c81f7e3cf33"
+    "JLCPCB-CPL.csv": "ad45c9c0c58c46348453d54440afe3561eb082a6e1ef4d05eea1327143ed8261",
+    "schematic.pdf": "f5f84979811f65004a0d5d23eac6d99cf2d74d11ecaa5e025d72ae876223f7e5"
   }
 }

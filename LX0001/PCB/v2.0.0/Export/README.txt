@@ -2,19 +2,7 @@ LX0001 v2.0.0 JLCPCB manufacturing files
 
 All 77 fitted components assemble on top. Native DRC, schematic parity,
 independent drill/paste and RF/USB geometry checks pass on the final PCB.
-The first batch had both screw terminals facing inward. This package corrects
-their orientation. The corrected assembly still requires first-article testing.
-
-Use a fresh upload and enable Confirm Parts Placement. Attach
-JLCPCB-terminal-orientation.png and copy the assembly remark from the order
-settings. Do not reuse the previous placement file or use kicad-positions.csv.
-
-Top view with USB-C at upper left, screw heads facing up
-  J2 (2P) opens LEFT beside USB-C. The small tabs sit at the TOP of J2.
-  J3 (4P) opens RIGHT at OUT. The small tabs sit at the BOTTOM of J3.
-The arrows start on the WIRE side and show wire insertion. The JLCPCB CPL
-already includes the correction (J2 90 degrees, J3 270 degrees). Check
-both wire faces in the final DFM and request first-unit photos of both ends.
+This is an unbuilt first-article revision, not a qualified production design.
 
 Upload LX0001-v2.0.0-Gerbers.zip, JLCPCB-BOM.csv and JLCPCB-CPL.csv together.
 Use JLCPCB-order-settings.txt. Board: 60 x 20mm, 4 layers, 1.6mm,
@@ -35,6 +23,8 @@ Pin assignments and power behavior are in firmware-interface.txt.
 
 Review the supplier placement preview, pin 1 orientations and substitutions.
 Terminal STEP models are mechanical approximations; supplier drawings govern fit.
+Top-only saved-CAD checks are complete. This revision has not been built
+or qualified.
 See first-article-validation.txt before a production run.
 
 The copper model estimates conductor resistance, not temperature or surge rating.

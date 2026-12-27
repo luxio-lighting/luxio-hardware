@@ -1,0 +1,113 @@
+{
+  "manufacturer": "DORABO / Ningbo Dorabo Electric Co., Ltd.",
+  "mpn": "DB125-3.81-4P-GN-S",
+  "jlcpcb": "C395880",
+  "reference": "J3",
+  "quantity_per_board": 1,
+  "retrieved_utc": "2026-12-04T00:19:59.085749+00:00",
+  "jlcpcb_url": "https://jlcpcb.com/partdetail/DORABO-DB125_3_81_4P_GNS/C395880",
+  "lcsc_url": "https://www.lcsc.com/product-detail/C395880.html",
+  "public_api_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C395880",
+  "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304061030_DORABO-DB125-3-81-4P-GN-S_C395880.pdf",
+  "datasheet_file": "DORABO_DB125-3.81-4P-GN-S_C395880.pdf",
+  "datasheet_sha256": "0bcf5be647c5d6e376bee6dd19f3adbd6a5692993c86b2cad41c31648ddd89e3",
+  "stock_count": 50020,
+  "price_currency": "USD",
+  "price_tiers": [
+    {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.3888
+    },
+    {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.3147
+    },
+    {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.2786
+    },
+    {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.189
+    },
+    {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.1801
+    },
+    {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.1748
+    }
+  ],
+  "parts_for_100_boards_excluding_spares": 100,
+  "unit_price_at_100": 0.3147,
+  "cost_excludes": [
+    "PCB",
+    "assembly",
+    "THT insertion/soldering fees",
+    "spares/wastage",
+    "shipping",
+    "tax"
+  ],
+  "jlc_api_assembly_process": "THT",
+  "jlc_api_assembly_mode": "manualWeld",
+  "assembly_note": "THT insertion/manual or wave soldering cost excluded. Use final JLCPCB Standard PCBA quotation; this part does not solder in a normal SMT-only reflow step.",
+  "color": "Green, explicit GN ordered variant verified in LCSC/JLC catalog and manufacturer drawing color key.",
+  "electrical_rating": {
+    "UL_current_A": 10,
+    "UL_voltage_V": 300,
+    "IEC_current_A": 13.5
+  },
+  "geometry_mm": {
+    "body_width": 15.24,
+    "body_depth": 7.4,
+    "body_height": 8.6,
+    "side_key_projection": 0.42,
+    "pin_pitch": 3.81,
+    "recommended_hole": 1.2,
+    "pin_section": [
+      0.85,
+      0.5
+    ],
+    "pin_projection_below_PCB_top": 3.4,
+    "pin_projection_tolerance": 0.3,
+    "pin_row_to_rear": 3.9,
+    "pin_row_to_wire_front": 3.5
+  },
+  "drawing_revision": "T0-1",
+  "drawing_date": "2022-04-06",
+  "wire_specification": "Manufacturer drawing:28\u201316AWG/1mm\u00b2; strip4\u20135mm; M2 screw, max0.2Nm. Catalog lists26\u201316AWG.",
+  "model_provenance": "Custom mechanical approximation; documented external envelope, pin positions/dimensions; screw/recess/internal clamp details illustrative. Not manufacturer CAD.",
+  "images": [
+    {
+      "file": "C395880-product-0.jpg",
+      "public_object_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtComponentImageFile/8583062325447806976-C395880/C395880-%E6%AD%A3%E9%9D%A2.jpg",
+      "sha256": "2cf578b97dfd5bee63d665db0b720d90ac326102ba8fc012e526a737132fbeec",
+      "source_api": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C395880"
+    },
+    {
+      "file": "C395880-product-1.jpg",
+      "public_object_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtComponentImageFile/8583062328577703936-C395880/C395880-%E5%8F%8D%E9%9D%A2.jpg",
+      "sha256": "e12bcde35f5f5c8149351d7708f482b88601ba4cb0385483857f6613c2f9e0d0",
+      "source_api": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C395880"
+    },
+    {
+      "file": "C395880-product-2.jpg",
+      "public_object_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtComponentImageFile/8583062331651317760-C395880/C395880-%E7%99%BD.jpg",
+      "sha256": "3525163ce44736ee813dabfad89086a3df7f17ef3fde8e2e79bbeead6fbfd4cb",
+      "source_api": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C395880"
+    },
+    {
+      "file": "C395880-product-3.jpg",
+      "public_object_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtComponentImageFile/8583062335535108096-C395880/C395880-%E5%8C%85%E8%A3%85.jpg",
+      "sha256": "681ce2de8b6823fa6f8ae150302d389a9657648dd18842ef29ea4785e47e54b0",
+      "source_api": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C395880"
+    }
+  ]
+}

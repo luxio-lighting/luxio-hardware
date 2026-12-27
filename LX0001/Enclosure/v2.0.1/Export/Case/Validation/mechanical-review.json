@@ -1,0 +1,466 @@
+{
+  "layout_approved": true,
+  "reviewed_at_utc": "2026-12-27T13:34:29.586473+00:00",
+  "source_hashes_sha256": {
+    "Enclosure/v2.0.1/Source/verify_mechanical.py": "49b1ad439c46190c47a1b225867ddd9e7c534db167e04f23a8f7fd15541558d9",
+    "PCB/v2.0.1/Source/LX0001.kicad_pcb": "0fc1b75152b8080f463dc687e50cbe38afadd03f3a4ff266733b6d5a9a2573ad",
+    "Enclosure/v2.0.1/Source/enclosure.py": "3407dfd8573c7fbe6cb662e38224ddbe6120334226833ab6f251ed49bc48c9ba",
+    "Enclosure/v2.0.1/Source/parameters.json": "1fafc79b886acc26f42ac65a0e8d193009cd4bea37083e880ba11132ad6adfb7",
+    "PCB/v2.0.1/Export/Gerbers/LX0001-B_Mask.gbs": "040707177b78b87c5c4f2ec489ba1e41286bc7e350eca238f58b69dbdcb76704",
+    "PCB/v2.0.1/Export/Gerbers/LX0001-B_Silkscreen.gbo": "696ea1fc19c5d78d5da051920b83eda5fa3b4a531d5f3a653adb6086126e1e8c",
+    "PCB/v2.0.1/Export/Gerbers/LX0001-PTH.drl": "ff4fe4a8e288192c6012b0c4bca070316b8004210631e8067db715268b0ddda2",
+    "PCB/v2.0.1/Export/Validation/terminal-orientation.json": "2a64dae6bb1a4f1aead7f5ea17c83e62d053ceb65023abe7a55530e5abbe358a",
+    "PCB/v2.0.1/Export/JLCPCB-CPL.csv": "7c6afee006a774431dda68bd180f93ccfeff02194e6f0c43d9d5f0acc23880e0",
+    "PCB/v2.0.1/Source/mechanical.json": "c07acebb7ba9f9ae041949024bb6a5f33d44db95e29f6c992d4b448daac83631",
+    "Enclosure/v2.0.1/Assets/enclosure-geometry.json": "7be3ec2ab61ba568cb5b70129031fd26e875ddbd2ac92816419e6f0559e9fc34",
+    "Enclosure/v2.0.1/Assets/LX0001-assembled.step": "00a8a9c119433e29fc6ba9447c3816e190130eeabb721a74748c8305a6a0636b",
+    "Enclosure/v2.0.1/Assets/LX0001-assembled-mm.stl": "1042f911fa089415e8115010f2ba0be795909ac0268534bc734f0acb402537c7",
+    "Enclosure/v2.0.1/Assets/assembled-export-verification.json": "047a20abb8507e44a46aff7277d598a0475563acfe3d2a73a47cce3c0945316a",
+    "Enclosure/v2.0.1/Export/Case/base.step": "42a799e87dc9b67dd2c855e46ce6d5bf2a6b92375fc2c10f0a9bab533b0bac13",
+    "Enclosure/v2.0.1/Export/Case/lid.step": "e3ce31f295c501b7be15ec9c515bd77622fe532dbb9a479c57e960101d327748",
+    "Enclosure/v2.0.1/Export/Case/base-assembly.stl": "5806c4003a617685ec80823dd3b30071cf3a3075b7021dfb1effc40d3fabc140",
+    "Enclosure/v2.0.1/Export/Case/base.stl": "aeebe247c81f1201db41b1a4e17b3dcad23733e76ba53fea3f2082323024dfe9",
+    "Enclosure/v2.0.1/Export/Case/lid-assembly.stl": "390dcb6f0aa0c082ce75e4b4c2ef04babac2fae7b10c59de75e4d92e650ae541",
+    "Enclosure/v2.0.1/Export/Case/lid.stl": "503b2d743c1c0561bb0015a467fef930cc4e10b51a28611570fea8d8aa725dc1",
+    "Enclosure/v2.0.1/Export/Case/pcb-reference.stl": "63dd4b61063eae11e13a3b8fc3902fbea1b5fee47ce1885a1f060c72c119b545",
+    "Enclosure/v2.0.1/Export/Case/pcb-sketchup-reference.stl": "5f736875c5fb51230ab6082f7e5bb3ec281599e6674eb0c8a3d38764a686275a",
+    "Enclosure/v2.0.1/Assets/layout-approval.json": "e6f1b5ceba7236007b9d1625410da19c33d0240a5a1034ebea24c38f822fe217"
+  },
+  "physical_handedness": {
+    "pass": true,
+    "native_pcb_hole_axes_xy_mm": [
+      [
+        9.5,
+        -8.0
+      ],
+      [
+        42.0,
+        -3.0
+      ]
+    ],
+    "case_pin_axes_xy_mm": [
+      [
+        9.5,
+        -8.0
+      ],
+      [
+        42.0,
+        -3.0
+      ]
+    ],
+    "case_socket_axes_xy_mm": [
+      [
+        9.5,
+        -8.0
+      ],
+      [
+        42.0,
+        -3.0
+      ]
+    ],
+    "pcb_reference_transform": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        5.1988
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "pcb_reference_transform_determinant": 1.0,
+    "pcb_reference_maximum_vertex_error_mm": 3.8986206085667163e-07,
+    "assembly_to_print_transforms": {
+      "base": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            1.5
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            23.15
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "determinant": 1.0,
+        "maximum_vertex_error_mm": 1.0757936656197633e-06
+      },
+      "lid": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            1.5
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0,
+            3.15
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            15.399999999999999
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "determinant": 1.0,
+        "maximum_vertex_error_mm": 2.0719109521376513e-06
+      }
+    }
+  },
+  "results": {
+    "nominal_collision_check_pass": true,
+    "component_case_intersection_mm3": 0,
+    "full_upward_pcb_float_check": {
+      "lift_mm": 0.22,
+      "pass": true,
+      "collisions": []
+    },
+    "base_lid_intersection_mm3": 0,
+    "support_seat_datum_overlap": [
+      {
+        "case": "base",
+        "volume_mm3": 0.06273132210691411,
+        "depth_mm": 0.001200000000000756
+      }
+    ],
+    "printed_mesh_checks": {
+      "base": {
+        "watertight": true,
+        "winding_consistent": true,
+        "positive_volume": true,
+        "connected_bodies": 1,
+        "volume_mm3": 4116.558139745825,
+        "bounds_mm": [
+          [
+            -2.220446049250313e-16,
+            0.0,
+            0.0
+          ],
+          [
+            63.45000076293945,
+            26.299999237060547,
+            9.399999618530273
+          ]
+        ]
+      },
+      "lid": {
+        "watertight": true,
+        "winding_consistent": true,
+        "positive_volume": true,
+        "connected_bodies": 1,
+        "volume_mm3": 4032.4177520594258,
+        "bounds_mm": [
+          [
+            -2.220446049250313e-16,
+            -1.3322676295501878e-15,
+            -5.4757795892805116e-15
+          ],
+          [
+            63.45000076293945,
+            26.299999237060547,
+            13.800000190734863
+          ]
+        ]
+      }
+    }
+  },
+  "underside_supports": {
+    "coplanar_seats": 6,
+    "seat_top_print_z_mm": 5.2,
+    "height_above_floor_mm": 3.6,
+    "button_inside_support_polygon_by_mm": 6.4654,
+    "pad_offsets_from_pin_axis_mm": [
+      -4.3146,
+      9.7887,
+      0.8743,
+      14.7115
+    ],
+    "pads": [
+      {
+        "xy_mm": [
+          2.25,
+          4.75
+        ],
+        "clearance_mm": {
+          "edge": 0.65,
+          "mask_opening": 1.2313,
+          "silkscreen": 6.2738,
+          "via_drill": 0.9005,
+          "antenna": 6.8336
+        }
+      },
+      {
+        "xy_mm": [
+          10.5,
+          17.75
+        ],
+        "clearance_mm": {
+          "edge": 0.65,
+          "mask_opening": 4.3252,
+          "silkscreen": 0.7748,
+          "via_drill": 0.8239,
+          "antenna": 13.15
+        }
+      },
+      {
+        "xy_mm": [
+          47.75,
+          3.0
+        ],
+        "clearance_mm": {
+          "edge": 1.4,
+          "mask_opening": 3.05,
+          "silkscreen": 1.3312,
+          "via_drill": 1.0682,
+          "antenna": 27.65
+        }
+      },
+      {
+        "xy_mm": [
+          47.75,
+          17.0
+        ],
+        "clearance_mm": {
+          "edge": 1.4,
+          "mask_opening": 6.1439,
+          "silkscreen": 1.7546,
+          "via_drill": 0.8039,
+          "antenna": 30.8278
+        }
+      }
+    ]
+  },
+  "solids_checked": {
+    "pcb_reference_total": 190,
+    "component_solids": 189
+  },
+  "port_review": {
+    "end_openings": [
+      {
+        "ref": "J1",
+        "opening_probe_native_xyz_mm": [
+          -0.75,
+          -5.25,
+          1.0
+        ],
+        "case_overlap_mm3": 0
+      },
+      {
+        "ref": "J2",
+        "opening_probe_native_xyz_mm": [
+          -0.75,
+          -15.04,
+          1.0
+        ],
+        "case_overlap_mm3": 0
+      },
+      {
+        "ref": "J3",
+        "opening_probe_native_xyz_mm": [
+          60.75,
+          -10.209999999999999,
+          1.0
+        ],
+        "case_overlap_mm3": 0
+      }
+    ],
+    "wire_entries": [
+      {
+        "ref": "J2",
+        "net": "DC_IN",
+        "mouth_x_mm": 0,
+        "probe_start_native_xyz_mm": [
+          -3,
+          -17.155,
+          2.9
+        ],
+        "insertion_depth_mm": 2.5,
+        "diameter_mm": 1.0,
+        "overlap_mm3": 0,
+        "body_detected_with_5mm_probe": true
+      },
+      {
+        "ref": "J2",
+        "net": "GND",
+        "mouth_x_mm": 0,
+        "probe_start_native_xyz_mm": [
+          -3,
+          -13.344999999999999,
+          2.9
+        ],
+        "insertion_depth_mm": 2.5,
+        "diameter_mm": 1.0,
+        "overlap_mm3": 0,
+        "body_detected_with_5mm_probe": true
+      },
+      {
+        "ref": "J3",
+        "net": "GND",
+        "mouth_x_mm": 60,
+        "probe_start_native_xyz_mm": [
+          63,
+          -4.285,
+          2.9
+        ],
+        "insertion_depth_mm": 2.5,
+        "diameter_mm": 1.0,
+        "overlap_mm3": 0,
+        "body_detected_with_5mm_probe": true
+      },
+      {
+        "ref": "J3",
+        "net": "DATA16_OUT",
+        "mouth_x_mm": 60,
+        "probe_start_native_xyz_mm": [
+          63,
+          -8.095,
+          2.9
+        ],
+        "insertion_depth_mm": 2.5,
+        "diameter_mm": 1.0,
+        "overlap_mm3": 0,
+        "body_detected_with_5mm_probe": true
+      },
+      {
+        "ref": "J3",
+        "net": "DATA17_OUT",
+        "mouth_x_mm": 60,
+        "probe_start_native_xyz_mm": [
+          63,
+          -11.905,
+          2.9
+        ],
+        "insertion_depth_mm": 2.5,
+        "diameter_mm": 1.0,
+        "overlap_mm3": 0,
+        "body_detected_with_5mm_probe": true
+      },
+      {
+        "ref": "J3",
+        "net": "VSYS",
+        "mouth_x_mm": 60,
+        "probe_start_native_xyz_mm": [
+          63,
+          -15.715,
+          2.9
+        ],
+        "insertion_depth_mm": 2.5,
+        "diameter_mm": 1.0,
+        "overlap_mm3": 0,
+        "body_detected_with_5mm_probe": true
+      }
+    ],
+    "top_screw_access": [
+      {
+        "ref": "J2",
+        "roof_overlap_mm3": 0
+      },
+      {
+        "ref": "J3",
+        "roof_overlap_mm3": 0
+      }
+    ],
+    "usb_nominal_aperture_mm": [
+      9.54,
+      3.7600000000000002
+    ],
+    "usb_corner_radius_note": "Inferred from supplier model, not dimensioned in DEALON drawing; actual cable fit must be checked."
+  },
+  "long_outer_faces": [
+    {
+      "y_mm": 3.1499999999999986,
+      "x_span_mm": [
+        -0.30000000000000004,
+        60.75
+      ],
+      "z_span_mm": [
+        -5.200000000000001,
+        8.600000000000001
+      ]
+    },
+    {
+      "y_mm": -23.150000000000006,
+      "x_span_mm": [
+        -0.30000000000000004,
+        60.75
+      ],
+      "z_span_mm": [
+        -5.199999999999998,
+        8.600000000000009
+      ]
+    }
+  ],
+  "assembled_envelope_mm": [
+    63.45,
+    26.299999999999997,
+    15.399999999999999
+  ],
+  "button": {
+    "center_drawing_xy_mm": [
+      30.0,
+      10.0
+    ],
+    "membrane_diameter_mm": 22.0,
+    "membrane_thickness_mm": 0.4,
+    "plunger_tip_z_mm": 2.6,
+    "shaft_diameter_mm": 2.8,
+    "root_diameter_mm": 5.199999999999999,
+    "contact_diameter_mm": 2.4,
+    "rest_gap_mm": 0.6,
+    "gap_with_pcb_raised_mm": 0.38,
+    "switch_stroke_checked_mm": 0.3,
+    "radial_offset_checked_mm": 0.4,
+    "swept_clearance_to_fixed_parts_mm": 0.25,
+    "physical_force_and_travel_tested": false
+  },
+  "limits": [
+    "Nominal solid collision checks and pure vertical PCB float are checked; this is not a complete tolerance or tilt sweep.",
+    "Terminal models are nominal envelope geometry; manufacturer drawings govern fit.",
+    "PLA retention force, fatigue, actual switch actuation and printed fit are untested.",
+    "Case is not sealed or waterproof."
+  ],
+  "physical_fit_tested": false,
+  "physical_load_tested": false
+}

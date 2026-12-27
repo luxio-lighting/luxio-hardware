@@ -1,0 +1,32 @@
+{
+  "revision": "v2.0.1",
+  "board_sha256": "0fc1b75152b8080f463dc687e50cbe38afadd03f3a4ff266733b6d5a9a2573ad",
+  "board_mm": [
+    60,
+    20,
+    1.6
+  ],
+  "fitted_parts": 77,
+  "bom_lines": 45,
+  "assembly_faces": {
+    "Top": 77
+  },
+  "all_fitted_components_on_top": true,
+  "bottom_paste_object_count": 0,
+  "minimum_drill_mm": 0.3,
+  "terminal_drill_mm": 1.2,
+  "zero_DRC_ERC_and_parity_findings": true,
+  "independent_drill_paste_check_pass": true,
+  "BOM_CPL_match_fitted_parts": true,
+  "gerber_archive_matches_directory": true,
+  "JLCPCB_terminal_rotations_deg": {
+    "J2": 90,
+    "J3": 270
+  },
+  "JLCPCB_placement_confirmation_required": true,
+  "current_models_match_final_board": true,
+  "mechanical_models_match_final_board": true,
+  "USB_layout_matches_final_board": true,
+  "USB_maximum_skew_mm": 1.0,
+  "hardware_qualified": false
+}

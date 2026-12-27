@@ -1,0 +1,169 @@
+{
+  "pages": 13,
+  "render_dpi": 120,
+  "pages_visually_reviewed_after_changes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "pages_pixel_identical_to_previously_reviewed": [],
+  "layout_findings": [],
+  "reviewed_changes": [
+    "All 13 title blocks display revision 2.0.1. No schematic connectivity or component changes."
+  ],
+  "J3_pin_map": {
+    "1": "VSYS",
+    "2": "DATA17_OUT",
+    "3": "DATA16_OUT",
+    "4": "GND"
+  },
+  "D3_pin_map": {
+    "1": "VSYS",
+    "2": "GND"
+  },
+  "source_sha256": {
+    "LX0001.kicad_sch": "fa590708becf77250b95d2878ba48150984557b4532f4c4516944d35007c6f2e",
+    "button.kicad_sch": "67a83293a741acf627caa6a7e7bcfa279b28c6f45e2e748eca63368512ccf1d8",
+    "core.kicad_sch": "2329c8aef6f7afd008e60677df86c2c9db39f7d0da9a960995d8876ddf68d6ef",
+    "core_2.kicad_sch": "ca0e8679110d834ddd0a399456d3ba48cf476c4020a49702a1380283e025fd74",
+    "flash.kicad_sch": "06b827326ba6c60ffb1e213c5e650b03a81f288f3e793e932357e2f4bc8bca4a",
+    "mcu.kicad_sch": "dd786056247df3ec8f70f5aa4d021b86a2de8ccd97eedfa6d20b669a3cdce05f",
+    "outputs.kicad_sch": "75d32af72023658a0d710d249f8f1d4df3861d796a638820c6ace705b143bf53",
+    "power.kicad_sch": "4eb2f6ffee61cff1f38b190bb80a0e9db53a29df3a2eda5da6d53b1c15e7aa44",
+    "regulators.kicad_sch": "4bbebea07ff80c82c2dff0948f51040cd52631e3e07b1133376c9b53966b95ab",
+    "regulators_2.kicad_sch": "2c64ec013c1e7ef4e4882591eb7b2d05a8789baab328f79a74b97f93495e5f03",
+    "rf.kicad_sch": "9394be6d160f00de4248e9951262450d175eb4e01719bad93d3b0d170482b22c",
+    "test.kicad_sch": "7c775fc4383488b50b9b69e9697cc392cf3430c45b12fdea366e9b0ed8a8a79e",
+    "usb.kicad_sch": "783b21f24a86f574223ef0e0e5cdcfeb6aee09c931e7c425ecd9171810d14bbf"
+  },
+  "native_PCB_modified_by_reviewer": false,
+  "scope": "All 13 revision fields visually reviewed. Outside the revision digit each page matches the previously checked schematic. Two independent KiCad v2.0.1 exports render identically at 120 dpi.",
+  "reviewed_schematic_pdf_sha256": "e1e609b8b96fcaa60a67fcb2912975de73ecb94e8ed1111524da0bab2798f60a",
+  "final_schematic_pdf_sha256": "2353cc818558fe01f36078287755542403f5154da21b0d7e7fdcd25d85f74ec1",
+  "board_sha256": "0fc1b75152b8080f463dc687e50cbe38afadd03f3a4ff266733b6d5a9a2573ad",
+  "checked_at_utc": "2026-12-27T13:36:06.977245+00:00",
+  "final_pdf_render_comparison": [
+    {
+      "page": 1,
+      "reviewed_render_sha256": "6afbe7dc56fddfe2fe12d91a9b72ad67ef413e812767d0ffaafbf949ca07d95c",
+      "final_render_sha256": "6afbe7dc56fddfe2fe12d91a9b72ad67ef413e812767d0ffaafbf949ca07d95c",
+      "pixel_sha256": "c6bad09d1eef5bc3687c31cd74ff15548cda1c7935dfd6aaa835afa659ed02f2",
+      "pixel_identical": true
+    },
+    {
+      "page": 2,
+      "reviewed_render_sha256": "5826db338dbe9a143ca7130d02d20a0c425601d2172687fa3fc5a419a45ca956",
+      "final_render_sha256": "5826db338dbe9a143ca7130d02d20a0c425601d2172687fa3fc5a419a45ca956",
+      "pixel_sha256": "6b73acdcc0b068c4c702a49a7257256198e3133cdf5eeefe61d22bd136a18b31",
+      "pixel_identical": true
+    },
+    {
+      "page": 3,
+      "reviewed_render_sha256": "c3b044c74fd6c953aaffd201bd608148d7baadb490acfcf0e3339141947b5581",
+      "final_render_sha256": "c3b044c74fd6c953aaffd201bd608148d7baadb490acfcf0e3339141947b5581",
+      "pixel_sha256": "acc7f602d4e0a320cc5ce70133acba609fddf60e5a404b5837fc1d34dfc86fbd",
+      "pixel_identical": true
+    },
+    {
+      "page": 4,
+      "reviewed_render_sha256": "cfd4bd7629e0256d6bf629cb4f278ee8992f151ec549f4f933104922c1d9b825",
+      "final_render_sha256": "cfd4bd7629e0256d6bf629cb4f278ee8992f151ec549f4f933104922c1d9b825",
+      "pixel_sha256": "3b7431cdf7258138af382a14d3e93c6011d4bbeb82c10aecca740806bcfe039b",
+      "pixel_identical": true
+    },
+    {
+      "page": 5,
+      "reviewed_render_sha256": "3cdb20a4e0da864ffc1f773418e7001798eba5231ee45187ccaea373207dc9f9",
+      "final_render_sha256": "3cdb20a4e0da864ffc1f773418e7001798eba5231ee45187ccaea373207dc9f9",
+      "pixel_sha256": "8d223a0359e930965cc8add4daa117ddabc4e74aed90b7081bec0e9a5f19de8a",
+      "pixel_identical": true
+    },
+    {
+      "page": 6,
+      "reviewed_render_sha256": "a7c5068bc4875059a526d74b195040e1850d55a48f7a1290989831c4ae4666bc",
+      "final_render_sha256": "a7c5068bc4875059a526d74b195040e1850d55a48f7a1290989831c4ae4666bc",
+      "pixel_sha256": "4d9ccbcc03578bf50771e9845e320b7eab32f6bb9e3f34949eeecf70f7bd4a80",
+      "pixel_identical": true
+    },
+    {
+      "page": 7,
+      "reviewed_render_sha256": "4356b65ee85f2ddae530fec1a35d9c66f7cc1ed36f1f8fe812ebb3aef3ae3665",
+      "final_render_sha256": "4356b65ee85f2ddae530fec1a35d9c66f7cc1ed36f1f8fe812ebb3aef3ae3665",
+      "pixel_sha256": "874d849b1fd5608c376d9dc64ea46ca75a12b236683048fde23ccc6dddaca807",
+      "pixel_identical": true
+    },
+    {
+      "page": 8,
+      "reviewed_render_sha256": "73b62fa05f425b5f7b73080ec296231053d05e832c1e7f4c228b6c8af61417e2",
+      "final_render_sha256": "73b62fa05f425b5f7b73080ec296231053d05e832c1e7f4c228b6c8af61417e2",
+      "pixel_sha256": "f11293ee1acac43b2f4a5be38bb1f80ab3aef8d3a28130ee8d3bc6700a4315c7",
+      "pixel_identical": true
+    },
+    {
+      "page": 9,
+      "reviewed_render_sha256": "e5c85604c948b5778bfa5432f3bf5d188ab0a762b43e60a8bb238534eb53c17e",
+      "final_render_sha256": "e5c85604c948b5778bfa5432f3bf5d188ab0a762b43e60a8bb238534eb53c17e",
+      "pixel_sha256": "11a28134818e83dc550881c89c84dd2b092d72d71c098fb8de2926d30ff27b6b",
+      "pixel_identical": true
+    },
+    {
+      "page": 10,
+      "reviewed_render_sha256": "5e395a41e6d828af24cdff3a57550b05bb859a7e1b634ab199ac0f8eaaaaa589",
+      "final_render_sha256": "5e395a41e6d828af24cdff3a57550b05bb859a7e1b634ab199ac0f8eaaaaa589",
+      "pixel_sha256": "a47ed52342b650305994b19b6fd68d28c7628009cc8ad9b5d5deaaf6ee4d0aa8",
+      "pixel_identical": true
+    },
+    {
+      "page": 11,
+      "reviewed_render_sha256": "d91363e7dabcd9ebdb65ce3cba0b62e254eff60d4aa7ba2c566009acac5ce857",
+      "final_render_sha256": "d91363e7dabcd9ebdb65ce3cba0b62e254eff60d4aa7ba2c566009acac5ce857",
+      "pixel_sha256": "799074b478e47193897824b819e695afb8cb21b0806966cb76cb28fd4a1aedaf",
+      "pixel_identical": true
+    },
+    {
+      "page": 12,
+      "reviewed_render_sha256": "452bc365fc25ede5de961c0f886d7ce5c0f994179f78059a34929fb52b0d3959",
+      "final_render_sha256": "452bc365fc25ede5de961c0f886d7ce5c0f994179f78059a34929fb52b0d3959",
+      "pixel_sha256": "4ebca787111ff5295c49d22a7861eb935c9c59bbe5b0f9712782552d4c75a23c",
+      "pixel_identical": true
+    },
+    {
+      "page": 13,
+      "reviewed_render_sha256": "e713f3b38cd1119e8511cf1d9fe34753ccbdc2ada3b915a480c0de513783629d",
+      "final_render_sha256": "e713f3b38cd1119e8511cf1d9fe34753ccbdc2ada3b915a480c0de513783629d",
+      "pixel_sha256": "0ed539779e8ed1b81f705ca60f3347b49ba43a5227f4ecec7b81cdbcaf58bf84",
+      "pixel_identical": true
+    }
+  ],
+  "all_final_pages_pixel_identical": true,
+  "top_only_relayout_verification": {
+    "previous_pdf_sha256": "bf0615a3078b44cf1ffb40ebd203b8d6125a1e8950c1e2d31c7804c666da11f9",
+    "method": "Both prior reviewed release and regenerated top-only release rendered at120dpi with the same Poppler; all13 RGB images compared byte-for-byte, source schematic hashes unchanged. Original visual-review provenance retained.",
+    "schematic_changed": false
+  },
+  "terminal_orientation_verification": {
+    "previous_pdf_sha256": "f5f84979811f65004a0d5d23eac6d99cf2d74d11ecaa5e025d72ae876223f7e5",
+    "method": "All 13 regenerated schematic pages match the previous release and archived pixel hashes at 120 dpi. No schematic changes."
+  },
+  "version_update": {
+    "previous_pdf_sha256": "4e277dc86377a888b68e0bc49132ad38bf990c6ead1e7a73ece86c81f7e3cf33",
+    "changed_bbox_px_on_each_page": [
+      1872,
+      1318,
+      1878,
+      1327
+    ],
+    "previous_render_hashes_verified": true,
+    "method": "Poppler 120 dpi RGB comparison with the previous version and a separate v2.0.1 export. Only the last digit of the revision changed on each sheet."
+  }
+}

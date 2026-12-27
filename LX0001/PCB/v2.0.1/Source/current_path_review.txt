@@ -1,0 +1,56 @@
+LX0001 current-path review — actual saved copper
+PCB SHA256: 0fc1b75152b8080f463dc687e50cbe38afadd03f3a4ff266733b6d5a9a2573ad
+Board: /Users/emile/Git/@luxio-lighting/luxio-hardware/LX0001/PCB/v2.0.1/Source/LX0001.kicad_pcb
+Status: Routed PCB: zero unconnected items in a fresh KiCad DRC
+Generated UTC: 2026-12-27T13:33:54.432513+00:00
+
+At 5 A (35 um outer / 15.2 um inner copper): modeled loop 13.1522 mOhm, 65.761 mV drop, 0.3288 W copper loss.
+This is an electrical copper estimate, not a thermal rating or 5 A qualification.
+Connectors, solder joints, fuse element and MOSFET package/channel losses are excluded.
+
+Per-net copper results (5 A, 20 C copper resistivity):
+Net        Terminals       Outer um R mOhm   Drop mV   Loss W
+DC_IN       J2->F1           35    2.1509    10.754   0.0538
+DC_FUSED    F1->Q1           35    0.1798     0.899   0.0045
+VSYS        Q1->J3           35    7.6117    38.058   0.1903
+GND         J3->J2           35    3.2098    16.049   0.0802
+
+USB load-path copper results (3A loop stress case; total USB input ceiling includes controller load, 20 C):
+At 35 um outer / 15.2 um inner copper: USB loop 47.6081 mOhm, 142.824 mV drop, 0.4285 W copper loss.
+USB_5V        J1->U4  35 um: 28.7064 mOhm; 86.119 mV; 0.25836 W.
+USB_SWITCHED  U4->Q3  35 um: 9.7622 mOhm; 29.287 mV; 0.08786 W.
+VSYS          Q3->J3  35 um: 5.7768 mOhm; 17.330 mV; 0.05199 W.
+GND           J3->J1  35 um: 3.3627 mOhm; 10.088 mV; 0.03026 W.
+The 3A ceiling applies to total USB input, including controller consumption. This model places 3A through the LED loop to assess its copper; it does not permit 3A LEDs plus controller load. No onboard clamp enforces the ceiling.
+TPS22965 switch resistance, USB connector/cable and Q3 channel resistance are excluded from this copper-only USB loop.
+USB load terminals: U4 VIN pins1/2 only (VBIAS4 excluded); J1 GND contacts A1/B12/A12/B1 only (shield tabs excluded). Shield copper/plating and VBIAS copper remain ordinary conductors in the model.
+
+Interlayer current distribution:
+VSYS, 35 um: largest modeled routing-via current 2.171 A at (23.200, 16.000) mm, drill 0.30 mm.
+VSYS: 1 plated component slots also included using their actual plated perimeter.
+GND, 35 um: largest modeled routing-via current 0.901 A at (14.600, 7.720) mm, drill 0.30 mm.
+GND: 6 plated component slots also included using their actual plated perimeter.
+
+Model and practical limits:
+Grid 0.1 mm; copper rho 1.724e-8 ohm-m at 20 C.
+Nominal board 1.6 mm; actual saved copper layer spacing; assumed via/slot wall 20 um.
+Saved filled zones, tracks and pads were extracted without changing the PCB.
+Selected terminal pads on each named component are ideal equipotential nodes; included pad numbers are recorded per mesh segment.
+Rasterization approximates narrow copper and current crowding; it is not a temperature simulation.
+The model includes all four copper layers (35/15.2/15.2/35 um), adjacent-layer barrel lengths and plated connector slots. Internal ground paths are included.
+Copper resistance rises with temperature; actual copper/plating tolerances are not measured.
+
+Approximate additional device loss at 5 A / 25 C:
+Q1: up to 0.248 W from 9.9 mOhm; F1: about 0.168 W from its typical 6.7 mOhm.
+Q6 strip switch removed; output is directly connected to VSYS.
+These figures omit connector/contact resistance and do not bound enclosure temperature.
+The final PCB/case needs 5/12/24 V load-temperature and fault-clearing measurements.
+
+Fresh DRC: 0 unconnected items; electrical error types checked: 0.
+Other DRC categories: {}
+This copper report does not waive mechanical, RF, assembly or other manufacturing checks.
+
+Evidence: /Users/emile/Git/@luxio-lighting/luxio-hardware/LX0001/PCB/v2.0.1/Export/current-path-model
+Mesh SHA256: 63ad2e8ee49235a962a16cdeda52a4b54b2fa8b3301fb190a4272a6002c1c009
+Solver SHA256: 23c0d32b64e896a9c2f4476528cd81d36623e6f19cd686d37c2f5ba9b0b6bcd0
+Re-run after any routing, via, footprint or copper-fill change.

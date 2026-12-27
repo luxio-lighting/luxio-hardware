@@ -1,0 +1,1048 @@
+{
+  "stl_sha256": "aeebe247c81f1201db41b1a4e17b3dcad23733e76ba53fea3f2082323024dfe9",
+  "gcode_sha256": "197bac80d44cba46ab1a984c14b1c8d175262215f22d4e674bf2fc1635592d35",
+  "command": [
+    "/Applications/BambuStudio.app/Contents/MacOS/BambuStudio",
+    "--debug",
+    "3",
+    "--datadir",
+    "/var/folders/ww/j7b6ssms7v5d4mx_xdcczfk00000gn/T/lx0001-reference-slice-rwrnapbp/data",
+    "--load-settings",
+    "/var/folders/ww/j7b6ssms7v5d4mx_xdcczfk00000gn/T/lx0001-reference-slice-rwrnapbp/machine.json;/var/folders/ww/j7b6ssms7v5d4mx_xdcczfk00000gn/T/lx0001-reference-slice-rwrnapbp/process.json",
+    "--load-filaments",
+    "/var/folders/ww/j7b6ssms7v5d4mx_xdcczfk00000gn/T/lx0001-reference-slice-rwrnapbp/filament.json",
+    "--orient",
+    "0",
+    "--arrange",
+    "1",
+    "--slice",
+    "0",
+    "--outputdir",
+    "/var/folders/ww/j7b6ssms7v5d4mx_xdcczfk00000gn/T/lx0001-reference-slice-rwrnapbp/base",
+    "/Users/emile/Git/@luxio-lighting/luxio-hardware/LX0001/Enclosure/v2.0.1/Export/Case/base.stl"
+  ],
+  "slicer_result": {
+    "error_string": "Success.",
+    "export_time": 0,
+    "layer_height": 0.10000000149011612,
+    "plate_index": 0,
+    "prepare_time": 15,
+    "return_code": 0,
+    "sliced_plates": [
+      {
+        "feature_type_times": {
+          "Bottom surface": 53.80887985229492,
+          "Custom": 445.4606018066406,
+          "Flush": 29.0,
+          "Gap infill": 120.88671112060547,
+          "Inner wall": 30.095165252685547,
+          "Internal solid infill": 339.5000305175781,
+          "Outer wall": 289.5470886230469,
+          "Sparse infill": 1.535460114479065,
+          "Top surface": 38.922996520996094,
+          "Travel": 207.82652282714844,
+          "Undefined": 192.40216064453125
+        },
+        "filament_change_times": 0,
+        "filaments": [
+          {
+            "filament_id": "GFA00",
+            "id": 1,
+            "main_used_g": 5.357527256011963,
+            "total_used_g": 5.357527256011963
+          }
+        ],
+        "generate_support_material_time": 19,
+        "id": 1,
+        "infill_time": 66,
+        "layer_filament_change": 0,
+        "main_predication": 1053.141357421875,
+        "make_perimeters_time": 71,
+        "obj_cached_cnt": 0,
+        "objects": [
+          {
+            "bbox": {
+              "depth": 26.29999542236328,
+              "height": 9.399999618530273,
+              "width": 63.45000457763672,
+              "x": 96.27498626708984,
+              "y": 114.85001373291016,
+              "z": 0.0
+            },
+            "id": 5,
+            "name": "base.stl",
+            "triangle_count": 7924
+          }
+        ],
+        "sliced_time": 358,
+        "sliced_time_with_cache": 191,
+        "total_predication": 1541.14697265625,
+        "triangle_count": 7924,
+        "warning_message": ""
+      }
+    ],
+    "sparse_infill_density": 15.0,
+    "wall_loops": 2
+  },
+  "layers": 94,
+  "layer_z_mm": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0,
+    1.1,
+    1.2,
+    1.3,
+    1.4,
+    1.5,
+    1.6,
+    1.7,
+    1.8,
+    1.9,
+    2.0,
+    2.1,
+    2.2,
+    2.3,
+    2.4,
+    2.5,
+    2.6,
+    2.7,
+    2.8,
+    2.9,
+    3.0,
+    3.1,
+    3.2,
+    3.3,
+    3.4,
+    3.5,
+    3.6,
+    3.7,
+    3.8,
+    3.9,
+    4.0,
+    4.1,
+    4.2,
+    4.3,
+    4.4,
+    4.5,
+    4.6,
+    4.7,
+    4.8,
+    4.9,
+    5.0,
+    5.1,
+    5.2,
+    5.3,
+    5.4,
+    5.5,
+    5.6,
+    5.7,
+    5.8,
+    5.9,
+    6.0,
+    6.1,
+    6.2,
+    6.3,
+    6.4,
+    6.5,
+    6.6,
+    6.7,
+    6.8,
+    6.9,
+    7.0,
+    7.1,
+    7.2,
+    7.3,
+    7.4,
+    7.5,
+    7.6,
+    7.7,
+    7.8,
+    7.9,
+    8.0,
+    8.1,
+    8.2,
+    8.3,
+    8.4,
+    8.5,
+    8.6,
+    8.7,
+    8.8,
+    8.9,
+    9.0,
+    9.1,
+    9.2,
+    9.3,
+    9.4
+  ],
+  "feature_move_counts": {
+    "Inner wall": 1141,
+    "Outer wall": 5087,
+    "Bottom surface": 248,
+    "Internal solid infill": 9496,
+    "Sparse infill": 66,
+    "Top surface": 252,
+    "Gap infill": 1297
+  },
+  "bridge_paths": [],
+  "whole_floating_islands": [],
+  "raster_pixel_mm": 0.05,
+  "support_contact_tolerance_mm": 0.1,
+  "layer_audit": [
+    {
+      "layer": 1,
+      "z_mm": 0.1,
+      "extrusion_moves": 270,
+      "extruded_area_mm2": 1636.5475000000001,
+      "path_components": 1,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 2,
+      "z_mm": 0.2,
+      "extrusion_moves": 324,
+      "extruded_area_mm2": 1617.6150000000002,
+      "path_components": 1,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 8.555000000000001
+    },
+    {
+      "layer": 3,
+      "z_mm": 0.3,
+      "extrusion_moves": 323,
+      "extruded_area_mm2": 1617.8775000000003,
+      "path_components": 1,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.005000000000000001
+    },
+    {
+      "layer": 4,
+      "z_mm": 0.4,
+      "extrusion_moves": 323,
+      "extruded_area_mm2": 1617.7200000000003,
+      "path_components": 1,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.005000000000000001
+    },
+    {
+      "layer": 5,
+      "z_mm": 0.5,
+      "extrusion_moves": 324,
+      "extruded_area_mm2": 1617.2700000000002,
+      "path_components": 1,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.005000000000000001
+    },
+    {
+      "layer": 6,
+      "z_mm": 0.6,
+      "extrusion_moves": 323,
+      "extruded_area_mm2": 1617.6425000000002,
+      "path_components": 1,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.005000000000000001
+    },
+    {
+      "layer": 7,
+      "z_mm": 0.7,
+      "extrusion_moves": 825,
+      "extruded_area_mm2": 1577.8650000000002,
+      "path_components": 1,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.005000000000000001
+    },
+    {
+      "layer": 8,
+      "z_mm": 0.8,
+      "extrusion_moves": 323,
+      "extruded_area_mm2": 1617.7450000000001,
+      "path_components": 1,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 12.835
+    },
+    {
+      "layer": 9,
+      "z_mm": 0.9,
+      "extrusion_moves": 324,
+      "extruded_area_mm2": 1617.88,
+      "path_components": 1,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.005000000000000001
+    },
+    {
+      "layer": 10,
+      "z_mm": 1.0,
+      "extrusion_moves": 323,
+      "extruded_area_mm2": 1617.6175000000003,
+      "path_components": 1,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0025000000000000005
+    },
+    {
+      "layer": 11,
+      "z_mm": 1.1,
+      "extrusion_moves": 325,
+      "extruded_area_mm2": 1617.2900000000002,
+      "path_components": 1,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.005000000000000001
+    },
+    {
+      "layer": 12,
+      "z_mm": 1.2,
+      "extrusion_moves": 325,
+      "extruded_area_mm2": 1617.6475,
+      "path_components": 1,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0025000000000000005
+    },
+    {
+      "layer": 13,
+      "z_mm": 1.3,
+      "extrusion_moves": 324,
+      "extruded_area_mm2": 1617.2775000000001,
+      "path_components": 1,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 14,
+      "z_mm": 1.4,
+      "extrusion_moves": 325,
+      "extruded_area_mm2": 1617.625,
+      "path_components": 1,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0075000000000000015
+    },
+    {
+      "layer": 15,
+      "z_mm": 1.5,
+      "extrusion_moves": 322,
+      "extruded_area_mm2": 1617.0575000000001,
+      "path_components": 1,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0025000000000000005
+    },
+    {
+      "layer": 16,
+      "z_mm": 1.6,
+      "extrusion_moves": 387,
+      "extruded_area_mm2": 1623.8325000000002,
+      "path_components": 1,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.020000000000000004
+    },
+    {
+      "layer": 17,
+      "z_mm": 1.7,
+      "extrusion_moves": 214,
+      "extruded_area_mm2": 237.2725,
+      "path_components": 10,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.1125
+    },
+    {
+      "layer": 18,
+      "z_mm": 1.8,
+      "extrusion_moves": 217,
+      "extruded_area_mm2": 237.275,
+      "path_components": 10,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 19,
+      "z_mm": 1.9,
+      "extrusion_moves": 208,
+      "extruded_area_mm2": 237.26,
+      "path_components": 10,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 20,
+      "z_mm": 2.0,
+      "extrusion_moves": 206,
+      "extruded_area_mm2": 237.27750000000003,
+      "path_components": 10,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 21,
+      "z_mm": 2.1,
+      "extrusion_moves": 206,
+      "extruded_area_mm2": 237.25500000000002,
+      "path_components": 10,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 22,
+      "z_mm": 2.2,
+      "extrusion_moves": 211,
+      "extruded_area_mm2": 237.2975,
+      "path_components": 10,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 23,
+      "z_mm": 2.3,
+      "extrusion_moves": 221,
+      "extruded_area_mm2": 237.35750000000004,
+      "path_components": 10,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 24,
+      "z_mm": 2.4,
+      "extrusion_moves": 206,
+      "extruded_area_mm2": 237.3725,
+      "path_components": 10,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 25,
+      "z_mm": 2.5,
+      "extrusion_moves": 246,
+      "extruded_area_mm2": 234.75250000000003,
+      "path_components": 18,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 26,
+      "z_mm": 2.6,
+      "extrusion_moves": 259,
+      "extruded_area_mm2": 232.97500000000002,
+      "path_components": 18,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 27,
+      "z_mm": 2.7,
+      "extrusion_moves": 238,
+      "extruded_area_mm2": 232.14500000000004,
+      "path_components": 18,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 28,
+      "z_mm": 2.8,
+      "extrusion_moves": 242,
+      "extruded_area_mm2": 231.75750000000005,
+      "path_components": 18,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 29,
+      "z_mm": 2.9,
+      "extrusion_moves": 233,
+      "extruded_area_mm2": 231.62000000000003,
+      "path_components": 18,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 30,
+      "z_mm": 3.0,
+      "extrusion_moves": 250,
+      "extruded_area_mm2": 231.64500000000004,
+      "path_components": 18,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 31,
+      "z_mm": 3.1,
+      "extrusion_moves": 246,
+      "extruded_area_mm2": 231.60500000000002,
+      "path_components": 18,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 32,
+      "z_mm": 3.2,
+      "extrusion_moves": 250,
+      "extruded_area_mm2": 231.62750000000003,
+      "path_components": 18,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 33,
+      "z_mm": 3.3,
+      "extrusion_moves": 240,
+      "extruded_area_mm2": 231.6725,
+      "path_components": 18,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 34,
+      "z_mm": 3.4,
+      "extrusion_moves": 246,
+      "extruded_area_mm2": 231.71750000000003,
+      "path_components": 18,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 35,
+      "z_mm": 3.5,
+      "extrusion_moves": 239,
+      "extruded_area_mm2": 231.56,
+      "path_components": 18,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 36,
+      "z_mm": 3.6,
+      "extrusion_moves": 236,
+      "extruded_area_mm2": 231.71500000000003,
+      "path_components": 18,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 37,
+      "z_mm": 3.7,
+      "extrusion_moves": 234,
+      "extruded_area_mm2": 231.61,
+      "path_components": 18,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 38,
+      "z_mm": 3.8,
+      "extrusion_moves": 236,
+      "extruded_area_mm2": 231.585,
+      "path_components": 18,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 39,
+      "z_mm": 3.9,
+      "extrusion_moves": 237,
+      "extruded_area_mm2": 231.64500000000004,
+      "path_components": 18,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 40,
+      "z_mm": 4.0,
+      "extrusion_moves": 236,
+      "extruded_area_mm2": 231.7125,
+      "path_components": 18,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 41,
+      "z_mm": 4.1,
+      "extrusion_moves": 246,
+      "extruded_area_mm2": 231.685,
+      "path_components": 18,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 42,
+      "z_mm": 4.2,
+      "extrusion_moves": 229,
+      "extruded_area_mm2": 231.68000000000004,
+      "path_components": 18,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 43,
+      "z_mm": 4.3,
+      "extrusion_moves": 242,
+      "extruded_area_mm2": 231.70500000000004,
+      "path_components": 18,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 44,
+      "z_mm": 4.4,
+      "extrusion_moves": 253,
+      "extruded_area_mm2": 231.81,
+      "path_components": 18,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 45,
+      "z_mm": 4.5,
+      "extrusion_moves": 243,
+      "extruded_area_mm2": 231.70500000000004,
+      "path_components": 18,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 46,
+      "z_mm": 4.6,
+      "extrusion_moves": 233,
+      "extruded_area_mm2": 231.59250000000003,
+      "path_components": 18,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 47,
+      "z_mm": 4.7,
+      "extrusion_moves": 246,
+      "extruded_area_mm2": 231.64250000000004,
+      "path_components": 18,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 48,
+      "z_mm": 4.8,
+      "extrusion_moves": 231,
+      "extruded_area_mm2": 231.53750000000002,
+      "path_components": 18,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 49,
+      "z_mm": 4.9,
+      "extrusion_moves": 256,
+      "extruded_area_mm2": 231.63000000000002,
+      "path_components": 18,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 50,
+      "z_mm": 5.0,
+      "extrusion_moves": 255,
+      "extruded_area_mm2": 225.24,
+      "path_components": 18,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 51,
+      "z_mm": 5.1,
+      "extrusion_moves": 248,
+      "extruded_area_mm2": 225.1875,
+      "path_components": 18,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 52,
+      "z_mm": 5.2,
+      "extrusion_moves": 179,
+      "extruded_area_mm2": 224.76,
+      "path_components": 18,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 53,
+      "z_mm": 5.3,
+      "extrusion_moves": 75,
+      "extruded_area_mm2": 171.6825,
+      "path_components": 14,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 54,
+      "z_mm": 5.4,
+      "extrusion_moves": 75,
+      "extruded_area_mm2": 171.70000000000002,
+      "path_components": 14,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 55,
+      "z_mm": 5.5,
+      "extrusion_moves": 75,
+      "extruded_area_mm2": 171.6775,
+      "path_components": 14,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 56,
+      "z_mm": 5.6,
+      "extrusion_moves": 75,
+      "extruded_area_mm2": 171.69750000000002,
+      "path_components": 14,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 57,
+      "z_mm": 5.7,
+      "extrusion_moves": 76,
+      "extruded_area_mm2": 171.68000000000004,
+      "path_components": 14,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 58,
+      "z_mm": 5.8,
+      "extrusion_moves": 75,
+      "extruded_area_mm2": 171.6725,
+      "path_components": 14,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 59,
+      "z_mm": 5.9,
+      "extrusion_moves": 75,
+      "extruded_area_mm2": 171.66500000000002,
+      "path_components": 14,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 60,
+      "z_mm": 6.0,
+      "extrusion_moves": 74,
+      "extruded_area_mm2": 171.69250000000002,
+      "path_components": 14,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 61,
+      "z_mm": 6.1,
+      "extrusion_moves": 76,
+      "extruded_area_mm2": 171.65500000000003,
+      "path_components": 14,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 62,
+      "z_mm": 6.2,
+      "extrusion_moves": 75,
+      "extruded_area_mm2": 171.70500000000004,
+      "path_components": 14,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 63,
+      "z_mm": 6.3,
+      "extrusion_moves": 74,
+      "extruded_area_mm2": 171.7075,
+      "path_components": 14,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 64,
+      "z_mm": 6.4,
+      "extrusion_moves": 74,
+      "extruded_area_mm2": 171.68000000000004,
+      "path_components": 14,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 65,
+      "z_mm": 6.5,
+      "extrusion_moves": 76,
+      "extruded_area_mm2": 171.6825,
+      "path_components": 14,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 66,
+      "z_mm": 6.6,
+      "extrusion_moves": 113,
+      "extruded_area_mm2": 169.72250000000003,
+      "path_components": 14,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 67,
+      "z_mm": 6.7,
+      "extrusion_moves": 78,
+      "extruded_area_mm2": 119.245,
+      "path_components": 15,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.42500000000000004
+    },
+    {
+      "layer": 68,
+      "z_mm": 6.8,
+      "extrusion_moves": 78,
+      "extruded_area_mm2": 118.8125,
+      "path_components": 15,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.037500000000000006
+    },
+    {
+      "layer": 69,
+      "z_mm": 6.9,
+      "extrusion_moves": 79,
+      "extruded_area_mm2": 118.455,
+      "path_components": 15,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0125
+    },
+    {
+      "layer": 70,
+      "z_mm": 7.0,
+      "extrusion_moves": 81,
+      "extruded_area_mm2": 117.9175,
+      "path_components": 15,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0125
+    },
+    {
+      "layer": 71,
+      "z_mm": 7.1,
+      "extrusion_moves": 82,
+      "extruded_area_mm2": 116.73750000000001,
+      "path_components": 15,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 72,
+      "z_mm": 7.2,
+      "extrusion_moves": 80,
+      "extruded_area_mm2": 116.02750000000002,
+      "path_components": 15,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.645
+    },
+    {
+      "layer": 73,
+      "z_mm": 7.3,
+      "extrusion_moves": 68,
+      "extruded_area_mm2": 115.51500000000001,
+      "path_components": 15,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 74,
+      "z_mm": 7.4,
+      "extrusion_moves": 68,
+      "extruded_area_mm2": 115.11000000000001,
+      "path_components": 15,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 75,
+      "z_mm": 7.5,
+      "extrusion_moves": 62,
+      "extruded_area_mm2": 113.11250000000001,
+      "path_components": 13,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 76,
+      "z_mm": 7.6,
+      "extrusion_moves": 62,
+      "extruded_area_mm2": 113.11250000000001,
+      "path_components": 13,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 77,
+      "z_mm": 7.7,
+      "extrusion_moves": 62,
+      "extruded_area_mm2": 112.995,
+      "path_components": 13,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 78,
+      "z_mm": 7.8,
+      "extrusion_moves": 62,
+      "extruded_area_mm2": 112.995,
+      "path_components": 13,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 79,
+      "z_mm": 7.9,
+      "extrusion_moves": 129,
+      "extruded_area_mm2": 113.7625,
+      "path_components": 13,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 80,
+      "z_mm": 8.0,
+      "extrusion_moves": 112,
+      "extruded_area_mm2": 114.95750000000001,
+      "path_components": 13,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 81,
+      "z_mm": 8.1,
+      "extrusion_moves": 126,
+      "extruded_area_mm2": 116.66500000000002,
+      "path_components": 13,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 82,
+      "z_mm": 8.2,
+      "extrusion_moves": 126,
+      "extruded_area_mm2": 118.125,
+      "path_components": 13,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 83,
+      "z_mm": 8.3,
+      "extrusion_moves": 86,
+      "extruded_area_mm2": 119.325,
+      "path_components": 13,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 84,
+      "z_mm": 8.4,
+      "extrusion_moves": 86,
+      "extruded_area_mm2": 120.105,
+      "path_components": 13,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 85,
+      "z_mm": 8.5,
+      "extrusion_moves": 78,
+      "extruded_area_mm2": 120.105,
+      "path_components": 13,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 86,
+      "z_mm": 8.6,
+      "extrusion_moves": 66,
+      "extruded_area_mm2": 116.09750000000003,
+      "path_components": 10,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 87,
+      "z_mm": 8.7,
+      "extrusion_moves": 66,
+      "extruded_area_mm2": 116.09750000000003,
+      "path_components": 10,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 88,
+      "z_mm": 8.8,
+      "extrusion_moves": 66,
+      "extruded_area_mm2": 116.09750000000003,
+      "path_components": 10,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 89,
+      "z_mm": 8.9,
+      "extrusion_moves": 66,
+      "extruded_area_mm2": 115.3175,
+      "path_components": 10,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 90,
+      "z_mm": 9.0,
+      "extrusion_moves": 106,
+      "extruded_area_mm2": 114.1175,
+      "path_components": 10,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 91,
+      "z_mm": 9.1,
+      "extrusion_moves": 106,
+      "extruded_area_mm2": 113.02250000000002,
+      "path_components": 10,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 92,
+      "z_mm": 9.2,
+      "extrusion_moves": 114,
+      "extruded_area_mm2": 111.91500000000002,
+      "path_components": 10,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 93,
+      "z_mm": 9.3,
+      "extrusion_moves": 90,
+      "extruded_area_mm2": 110.20750000000001,
+      "path_components": 10,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    },
+    {
+      "layer": 94,
+      "z_mm": 9.4,
+      "extrusion_moves": 106,
+      "extruded_area_mm2": 109.39750000000002,
+      "path_components": 10,
+      "floating_components": [],
+      "outside_previous_layer_plus_0_10mm_mm2": 0.0
+    }
+  ],
+  "nominal_mesh_height_mm": 9.4,
+  "last_print_z_mm": 9.4,
+  "height_quantization_mm": 0.0
+}

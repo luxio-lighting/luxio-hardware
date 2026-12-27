@@ -1,0 +1,112 @@
+{
+  "source_file": "pcb-reference.stl",
+  "source_sha256": "63dd4b61063eae11e13a3b8fc3902fbea1b5fee47ce1885a1f060c72c119b545",
+  "maximum_allowed_deviation_mm": 0.02,
+  "matched_vertex_quantization_mm": 0.0001,
+  "unmatched_facet_grid_spacing_mm": 0.01,
+  "method": "Bidirectional exact-cell closest-surface queries for unmatched triangles; matched triangle vertices bounded by quantization. Maximum unsampled distance bounded with1-Lipschitz distance-to-surface.",
+  "models": [
+    {
+      "sdk_mesh": "Validation/LX0001-case-sdk-reference.stl",
+      "sdk_mesh_sha256": "340614d79409a7d55247ec47114b960382d51b00e08e008562c51cb888c227d7",
+      "sdk_triangles": 377257,
+      "source_triangles": 382402,
+      "bounds_error_mm": 0.0,
+      "source_bounds_mm": [
+        [
+          -1.1749999523162842,
+          -20.0,
+          3.299999952316284
+        ],
+        [
+          60.0,
+          0.0,
+          15.399999618530273
+        ]
+      ],
+      "sdk_bounds_mm": [
+        [
+          -1.1749999523162842,
+          -20.0,
+          3.299999952316284
+        ],
+        [
+          60.0,
+          0.0,
+          15.399999618530273
+        ]
+      ],
+      "bidirectional_surface_comparison": [
+        {
+          "direction": "source_to_SDK",
+          "facets_matched_within_quantization": 379177,
+          "facets_resampled": 3225,
+          "surface_samples": 13525,
+          "maximum_sampled_distance_mm": 4.777152497403107e-05,
+          "conservative_surface_deviation_bound_mm": 0.010047771524974032
+        },
+        {
+          "direction": "SDK_to_source",
+          "facets_matched_within_quantization": 377257,
+          "facets_resampled": 0,
+          "surface_samples": 0,
+          "maximum_sampled_distance_mm": 0.0,
+          "conservative_surface_deviation_bound_mm": 0.01
+        }
+      ],
+      "pass": true
+    },
+    {
+      "sdk_mesh": "Validation/LX0001-case-exploded-sdk-reference.stl",
+      "sdk_mesh_sha256": "340614d79409a7d55247ec47114b960382d51b00e08e008562c51cb888c227d7",
+      "sdk_triangles": 377257,
+      "source_triangles": 382402,
+      "bounds_error_mm": 0.0,
+      "source_bounds_mm": [
+        [
+          -1.1749999523162842,
+          -20.0,
+          3.299999952316284
+        ],
+        [
+          60.0,
+          0.0,
+          15.399999618530273
+        ]
+      ],
+      "sdk_bounds_mm": [
+        [
+          -1.1749999523162842,
+          -20.0,
+          3.299999952316284
+        ],
+        [
+          60.0,
+          0.0,
+          15.399999618530273
+        ]
+      ],
+      "bidirectional_surface_comparison": [
+        {
+          "direction": "source_to_SDK",
+          "facets_matched_within_quantization": 379177,
+          "facets_resampled": 3225,
+          "surface_samples": 13525,
+          "maximum_sampled_distance_mm": 4.777152497403107e-05,
+          "conservative_surface_deviation_bound_mm": 0.010047771524974032
+        },
+        {
+          "direction": "SDK_to_source",
+          "facets_matched_within_quantization": 377257,
+          "facets_resampled": 0,
+          "surface_samples": 0,
+          "maximum_sampled_distance_mm": 0.0,
+          "conservative_surface_deviation_bound_mm": 0.01
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "source_script_sha256": "5ab2dad8020284833e3e95b484f1b079749fcdf9c97c43dcc237325341f1fcaf",
+  "pass": true
+}

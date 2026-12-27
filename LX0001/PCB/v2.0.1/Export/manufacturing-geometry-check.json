@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-12-27T13:33:26.057040+00:00",
+  "board": "/Users/emile/Git/@luxio-lighting/luxio-hardware/LX0001/PCB/v2.0.1/Source/LX0001.kicad_pcb",
+  "board_sha256": "0fc1b75152b8080f463dc687e50cbe38afadd03f3a4ff266733b6d5a9a2573ad",
+  "checker_sha256": "490bbb0eb9a00eace691b6f119d8d84208357e5a36626b4b148608624ac26c9f",
+  "kicad_version": "10.0.7",
+  "method": "Independent geometric intersection of each physical drill shape with each actual paste aperture, including pad rotation, inherited/local paste margins, paste-only aperture pads, both board faces and all net combinations. No CAD edits or DRC result reuse.",
+  "geometry_policy": "Routing-via drills must clear paste by the configured minimum; a1nm numerical allowance accepts the nominal boundary. Other component holes are checked for overlap. Unsupported expanded custom/trapezoid/chamfered pads fail explicitly.",
+  "minimum_via_paste_clearance_mm": 0.1,
+  "numerical_clearance_tolerance_mm": 1e-06,
+  "via_in_paste_allowlist": [],
+  "holes_checked": 174,
+  "vias_checked": 160,
+  "paste_apertures_checked": 299,
+  "pair_comparisons": 52026,
+  "reviewed_component_pin_in_paste_features": [
+    {
+      "type": "reviewed_component_pin_in_paste",
+      "required_clearance_mm": 0,
+      "measured_gap_mm": 0.0,
+      "drill_kind": "plated_pad_hole",
+      "drill_uuid": "d9ab4b5a-edb2-4fa3-9ee1-0bedea33a261",
+      "drill_net": "GND",
+      "drill_reference": "J1",
+      "drill_pad": "SH",
+      "drill_position_mm": [
+        5.625,
+        0.925
+      ],
+      "drill_size_mm": [
+        0.8,
+        1.6
+      ],
+      "aperture_uuid": "d9ab4b5a-edb2-4fa3-9ee1-0bedea33a261",
+      "aperture_reference": "J1",
+      "aperture_pad": "SH",
+      "aperture_net": "GND",
+      "paste_layer": "F.Paste",
+      "same_net": true,
+      "source": "Assets/io/C2927038_footprint_notes.txt; DEALON manufacturer drawing Rev A"
+    },
+    {
+      "type": "reviewed_component_pin_in_paste",
+      "required_clearance_mm": 0,
+      "measured_gap_mm": 0.0,
+      "drill_kind": "plated_pad_hole",
+      "drill_uuid": "08d3f6f9-bddc-49df-b487-0c4f3cac7626",
+      "drill_net": "GND",
+      "drill_reference": "J1",
+      "drill_pad": "SH",
+      "drill_position_mm": [
+        1.425,
+        0.925
+      ],
+      "drill_size_mm": [
+        0.8,
+        1.4
+      ],
+      "aperture_uuid": "08d3f6f9-bddc-49df-b487-0c4f3cac7626",
+      "aperture_reference": "J1",
+      "aperture_pad": "SH",
+      "aperture_net": "GND",
+      "paste_layer": "F.Paste",
+      "same_net": true,
+      "source": "Assets/io/C2927038_footprint_notes.txt; DEALON manufacturer drawing Rev A"
+    },
+    {
+      "type": "reviewed_component_pin_in_paste",
+      "required_clearance_mm": 0,
+      "measured_gap_mm": 0.0,
+      "drill_kind": "plated_pad_hole",
+      "drill_uuid": "71e78ba6-3a70-4b75-b4d1-49423875e451",
+      "drill_net": "GND",
+      "drill_reference": "J1",
+      "drill_pad": "SH",
+      "drill_position_mm": [
+        5.625,
+        9.575
+      ],
+      "drill_size_mm": [
+        0.8,
+        1.6
+      ],
+      "aperture_uuid": "71e78ba6-3a70-4b75-b4d1-49423875e451",
+      "aperture_reference": "J1",
+      "aperture_pad": "SH",
+      "aperture_net": "GND",
+      "paste_layer": "F.Paste",
+      "same_net": true,
+      "source": "Assets/io/C2927038_footprint_notes.txt; DEALON manufacturer drawing Rev A"
+    },
+    {
+      "type": "reviewed_component_pin_in_paste",
+      "required_clearance_mm": 0,
+      "measured_gap_mm": 0.0,
+      "drill_kind": "plated_pad_hole",
+      "drill_uuid": "63e9a425-131e-456a-8685-cc3be9af6ea8",
+      "drill_net": "GND",
+      "drill_reference": "J1",
+      "drill_pad": "SH",
+      "drill_position_mm": [
+        1.425,
+        9.575
+      ],
+      "drill_size_mm": [
+        0.8,
+        1.4
+      ],
+      "aperture_uuid": "63e9a425-131e-456a-8685-cc3be9af6ea8",
+      "aperture_reference": "J1",
+      "aperture_pad": "SH",
+      "aperture_net": "GND",
+      "paste_layer": "F.Paste",
+      "same_net": true,
+      "source": "Assets/io/C2927038_footprint_notes.txt; DEALON manufacturer drawing Rev A"
+    }
+  ],
+  "violations": [],
+  "pass": true,
+  "primary_references": [
+    "https://raw.githubusercontent.com/KiCad/kicad-source-mirror/10.0/pcbnew/plot_board_layers.cpp",
+    "https://docs.kicad.org/10.0/en/pcbnew/pcbnew.html#working-with-pads",
+    "https://jlcpcb.com/partdetail/C2927038"
+  ],
+  "assembly_policy": {
+    "required_component_layer": "F.Cu",
+    "expected_fitted_count": 77,
+    "fitted_count": 77,
+    "fitted_references": [
+      "ANT1",
+      "C10",
+      "C100",
+      "C101",
+      "C102",
+      "C103",
+      "C104",
+      "C105",
+      "C106",
+      "C107",
+      "C108",
+      "C109",
+      "C11",
+      "C111",
+      "C112",
+      "C113",
+      "C114",
+      "C115",
+      "C12",
+      "C13",
+      "C14",
+      "C17",
+      "C18",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "F1",
+      "J1",
+      "J2",
+      "J3",
+      "L1",
+      "L100",
+      "L101",
+      "L102",
+      "L2",
+      "Q1",
+      "Q2",
+      "Q3",
+      "R1",
+      "R10",
+      "R100",
+      "R101",
+      "R103",
+      "R12",
+      "R13",
+      "R14",
+      "R15",
+      "R16",
+      "R17",
+      "R18",
+      "R2",
+      "R22",
+      "R23",
+      "R24",
+      "R27",
+      "R28",
+      "R29",
+      "R3",
+      "R30",
+      "R4",
+      "SW1",
+      "U1",
+      "U2",
+      "U3",
+      "U4",
+      "U5",
+      "U6",
+      "U7",
+      "U8",
+      "U9",
+      "Y1"
+    ],
+    "missing_fitted_references": [],
+    "fitted_off_top": [],
+    "all_fitted_on_front_copper": true,
+    "bottom_paste_object_count": 0,
+    "bottom_test_pads_and_through_holes_allowed": true
+  },
+  "terminal_orientation": {
+    "J2": {
+      "lcsc": "C395878",
+      "native_rotation_deg": -90.0,
+      "wire_mark_mm": [
+        [
+          1.4,
+          15.25
+        ]
+      ],
+      "key_count": 2,
+      "nets_top_to_bottom": [
+        "GND",
+        "DC_IN"
+      ]
+    },
+    "J3": {
+      "lcsc": "C395880",
+      "native_rotation_deg": 90.0,
+      "wire_mark_mm": [
+        [
+          58.6,
+          10.0
+        ]
+      ],
+      "key_count": 2,
+      "nets_top_to_bottom": [
+        "GND",
+        "DATA16_OUT",
+        "DATA17_OUT",
+        "VSYS"
+      ]
+    }
+  }
+}

@@ -2,4 +2,4 @@ RWGltf_CafWriter skipped node 'a68460a4-8551-11ed-a139-00155d22e2d7_part' withou
 RWGltf_CafWriter skipped node 'a68460a4-8551-11ed-a139-00155d22e2d7_part' without geometry data
 Binary GLTF file '/Users/emile/Git/@luxio-lighting/luxio-hardware/LX0001/PCB/v2.0.0/Export/LX0001-assembled.glb' created.
 
-Export time 1.917 s
+Export time 2.286 s

@@ -1,0 +1,78 @@
+[
+  {
+    "source": "Walsin_RFECA3216060A1T_preview.wrl",
+    "source_sha256": "4accb1dcb8e4f87c99e369b4e1c1c6623e434a8d864d0e34e46aaade782221b0",
+    "step": "Walsin_RFECA3216060A1T_preview.step",
+    "step_sha256": "030b2db61ece624ac4737201dbfd2f0f39c84ee46822e035dab9aa1de096f330",
+    "solids": 4,
+    "bounds_mm": [
+      -1.549999948,
+      -0.800000051,
+      -1.270000000164e-07,
+      1.549999948,
+      0.800000051,
+      0.61000005
+    ],
+    "volume_mm3": 3.4572255370240113,
+    "valid": true,
+    "max_bound_delta_mm": 1.1102230246251565e-16,
+    "scope": "Same approximate geometry and colors as the retained VRML preview, converted at 2.54mm per WRL unit; not manufacturer CAD."
+  },
+  {
+    "source": "SW_TS_1088_AR02016_preview.wrl",
+    "source_sha256": "2f890b3fd9849e3127cc144a55414768c0eb62025a2ed07fba82b4ea26efb1d8",
+    "step": "SW_TS_1088_AR02016_preview.step",
+    "step_sha256": "81e2fa94acf5330119ab44dd77afd90d6d370648eb35d70a56b3cccb9a4cd316",
+    "solids": 5,
+    "bounds_mm": [
+      -2.674999984,
+      -1.500000048,
+      0.0,
+      2.674999984,
+      1.500000048,
+      2.000000064
+    ],
+    "volume_mm3": 19.2666453356736,
+    "valid": true,
+    "max_bound_delta_mm": 4.440892098500626e-16,
+    "scope": "Same approximate geometry and colors as the retained VRML preview, converted at 2.54mm per WRL unit; not manufacturer CAD."
+  },
+  {
+    "source": "Fuse_SART_S1206_FA_preview.wrl",
+    "source_sha256": "00f1f573bc4886eb819b10d6f5a3e652a2f75fa00ab44f3c3a1379212b83539e",
+    "step": "Fuse_SART_S1206_FA_preview.step",
+    "step_sha256": "6a3583631c2d41f8b5ecb1be40a6623a2f5f45dc04974f3baa17a2e1e612a450",
+    "solids": 3,
+    "bounds_mm": [
+      -1.549999948,
+      -0.774999974,
+      0.0,
+      1.549999948,
+      0.774999974,
+      0.549999916
+    ],
+    "volume_mm3": 2.642749419060029,
+    "valid": true,
+    "max_bound_delta_mm": 0.0,
+    "scope": "Same approximate geometry and colors as the retained VRML preview, converted at 2.54mm per WRL unit; not manufacturer CAD."
+  },
+  {
+    "source": "TPS22965_DSG0008A_preview.wrl",
+    "source_sha256": "68489333e749981e09127862c2016c696695fab428a917b08fe8727ad0f48101",
+    "step": "TPS22965_DSG0008A_preview.step",
+    "step_sha256": "6c3ea9d0729affe8c04ea6e7b119efb1eb5f9563fcecccd9ae7a23bc20d233c9",
+    "solids": 11,
+    "bounds_mm": [
+      -1.0000000066,
+      -1.0000000066,
+      0.0,
+      1.0000000066,
+      1.0000000066,
+      0.8049999902
+    ],
+    "volume_mm3": 3.2413125482760017,
+    "valid": true,
+    "max_bound_delta_mm": 0.0,
+    "scope": "Same approximate geometry and colors as the retained VRML preview, converted at 2.54mm per WRL unit; not manufacturer CAD."
+  }
+]

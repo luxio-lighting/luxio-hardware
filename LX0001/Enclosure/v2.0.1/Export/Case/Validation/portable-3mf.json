@@ -1,0 +1,65 @@
+{
+  "file": "LX0001-case-print-layout.3mf",
+  "sha256": "bd9d1cc2a06dc25c20429725388ef13f08d796c68dbc69b5921447169b3ebf82",
+  "geometry_only": true,
+  "units": "mm",
+  "models": {
+    "base": {
+      "stl_sha256": "aeebe247c81f1201db41b1a4e17b3dcad23733e76ba53fea3f2082323024dfe9",
+      "vertices": 3964,
+      "triangles": 7924,
+      "translation_mm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lid": {
+      "stl_sha256": "503b2d743c1c0561bb0015a467fef930cc4e10b51a28611570fea8d8aa725dc1",
+      "vertices": 5339,
+      "triangles": 10674,
+      "translation_mm": [
+        0,
+        35,
+        0
+      ]
+    }
+  },
+  "mesh_roundtrip_checks": [
+    {
+      "part": "base",
+      "maximum_vertex_roundtrip_error_mm": 4.996948241853261e-07,
+      "build_transform_determinant": 1,
+      "translation_only": true,
+      "watertight": true,
+      "winding_consistent": true
+    },
+    {
+      "part": "lid",
+      "maximum_vertex_roundtrip_error_mm": 4.998168936509728e-07,
+      "build_transform_determinant": 1,
+      "translation_only": true,
+      "watertight": true,
+      "winding_consistent": true
+    }
+  ],
+  "bambu_cli_import": {
+    "succeeded": true,
+    "manifold_models": 2,
+    "model_count": 2,
+    "log": "portable-3mf-import.log",
+    "command": [
+      "/Applications/BambuStudio.app/Contents/MacOS/BambuStudio",
+      "--debug",
+      "3",
+      "--datadir",
+      "/var/folders/ww/j7b6ssms7v5d4mx_xdcczfk00000gn/T/lx0001-3mf-import-uox9gq21/data",
+      "--orient",
+      "0",
+      "--arrange",
+      "0",
+      "--info",
+      "/Users/emile/Git/@luxio-lighting/luxio-hardware/LX0001/Enclosure/v2.0.1/Export/Case/LX0001-case-print-layout.3mf"
+    ]
+  }
+}

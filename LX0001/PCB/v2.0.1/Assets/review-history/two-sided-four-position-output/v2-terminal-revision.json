@@ -1,0 +1,48 @@
+{
+  "previous_draft_sha256": "ffae41406b61e1331b14c6d3b900072f8406d9cf89f0d83baed71bc5eb6b6149",
+  "final_board_sha256": "26b05afe5ec5695c66389738ab4022d3ab48ddea1d42c7f241ce62a8586f429f",
+  "requested_change": "Green two-position input and single green four-position output; no J4",
+  "input": {
+    "ref": "J2",
+    "LCSC": "C395878",
+    "center_mm": [
+      3.5,
+      15.25
+    ],
+    "rotation_deg": -90
+  },
+  "output": {
+    "ref": "J3",
+    "LCSC": "C395880",
+    "center_mm": [
+      56.5,
+      10
+    ],
+    "rotation_deg": 90,
+    "pins": {
+      "1": "VSYS",
+      "2": "DATA17_OUT",
+      "3": "DATA16_OUT",
+      "4": "GND"
+    }
+  },
+  "all_other_footprint_positions_and_pads_unchanged": true,
+  "all_surviving_tracks_unchanged": true,
+  "removed_track_count": 11,
+  "added_track_count": 48,
+  "removed_by_net": {
+    "+5V_DATA": 3,
+    "GPIO16": 7,
+    "GPIO17": 1
+  },
+  "added_by_net": {
+    "+5V_DATA": 11,
+    "GPIO16": 15,
+    "GPIO17": 22
+  },
+  "minimum_via_drill_mm": 0.3,
+  "silkscreen": "Input/output labels aligned to actual terminal rows; v2.0.0 revision retained",
+  "DRC": "0 violations, 0 opens, 0 schematic parity issues",
+  "surviving_via_drills_and_all_layer_diameters_unchanged": true,
+  "new_routing_vias": 0
+}

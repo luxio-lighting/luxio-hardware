@@ -98,22 +98,8 @@ positions = json.loads((source / 'placement.json').read_text())
 rows = list(csv.DictReader((output / 'JLCPCB-CPL.csv').open()))
 assert {row['Designator'] for row in rows} == set(fitted) and len(rows) == len(fitted)
 assert all(row['Layer'] == 'Top' for row in rows), 'Every CPL row must assemble on Top'
-# Independent absolute targets, in JLC's zero orientation. Raw KiCad
-# rotations would put both wire openings on the inside of the board.
-terminal_rotations = {'J2': 90, 'J3': 270}
-terminal_review = json.loads((output / 'Validation/terminal-orientation.json').read_text())
-assert terminal_review['pass'] and terminal_review['board_sha256'] == board_hash
-assert terminal_review['cpl_sha256'] == hashlib.sha256((output / 'JLCPCB-CPL.csv').read_bytes()).hexdigest()
-assert terminal_review['checker_sha256'] == hashlib.sha256((source / 'tools/verify_terminals.py').read_bytes()).hexdigest()
 for row in rows:
-    ref = row['Designator']
-    x, y, angle, side = positions[ref]
-    if ref in terminal_rotations:
-        check = geometry['terminal_orientation'][ref]
-        assert check['native_rotation_deg'] == angle and check['lcsc'] == fitted[ref]['lcsc']
-        assert terminal_review[ref]['cpl_degrees'] == terminal_rotations[ref]
-        assert (angle - terminal_rotations[ref]) % 360 == 180, ref
-        angle = terminal_rotations[ref]
+    x, y, angle, side = positions[row['Designator']]
     assert abs(float(row['Mid X']) - x) < 1e-5 and abs(float(row['Mid Y']) - (20-y)) < 1e-5, row
     assert abs((float(row['Rotation']) - angle + 180) % 360 - 180) < 1e-5 and row['Layer'] == side, row
     assert 0 < float(row['Mid X']) < 60 and 0 < float(row['Mid Y']) < 20
@@ -157,8 +143,6 @@ release_check = {
     'minimum_drill_mm': .3, 'terminal_drill_mm': 1.2,
     'zero_DRC_ERC_and_parity_findings': True, 'independent_drill_paste_check_pass': True,
     'BOM_CPL_match_fitted_parts': True, 'gerber_archive_matches_directory': True,
-    'JLCPCB_terminal_rotations_deg': terminal_rotations,
-    'JLCPCB_placement_confirmation_required': True,
     'current_models_match_final_board': True, 'mechanical_models_match_final_board': True,
     'USB_layout_matches_final_board': True, 'USB_maximum_skew_mm': 1.0,
     'hardware_qualified': False,
@@ -166,8 +150,6 @@ release_check = {
 (output / 'Validation/release-check.json').write_text(json.dumps(release_check, indent=2) + '\n')
 names = [
     'LX0001-v2.0.0-Gerbers.zip', 'JLCPCB-BOM.csv', 'JLCPCB-CPL.csv', 'JLCPCB-order-settings.txt',
-    'JLCPCB-terminal-orientation.png',
-    'Validation/terminal-orientation.json',
     'README.txt', 'schematic.pdf', 'assembly-top.svg', 'assembly-top.png', 'assembly-bottom.svg', 'assembly-bottom.png',
     'verification.json', 'drc.json', 'erc.json', 'connection-check.txt', 'manufacturing-geometry-check.json',
     'Validation/four-layer-geometry.json', 'Validation/usb-layout.json', 'Validation/usb-power-top-only-review.json', 'Validation/release-check.json',
@@ -177,14 +159,14 @@ names = [
 ]
 files = {name: output / name for name in names}
 files['Validation/schematic-visual-review.json'] = visual_path
-for name in ['first-article-validation.txt', 'current_path_review.txt', 'firmware-interface.txt', 'mechanical.json', 'connector-models.json', 'connector_notes.txt', 'all-top-revision.json']:
+for name in ['first-article-validation.txt', 'current_path_review.txt', 'firmware-interface.txt', 'mechanical.json', 'connector-models.json', 'all-top-revision.json']:
     files[name] = source / name
 files['FH4R2-package-verification.json'] = source / 'libraries/models/FH4R2-package-verification.json'
 assert all(path.is_file() for path in files.values()), [str(path) for path in files.values() if not path.is_file()]
 manifest = {
     'revision': '2.0.0', 'board_sha256': board_hash,
     'generated_at_utc': datetime.datetime.now(datetime.timezone.utc).isoformat(),
-    'status': 'Terminal orientation corrected. Check both wire faces in JLCPCB DFM before approval. First article pending.',
+    'status': 'Checked fabrication data; new revision unbuilt; first-article qualification remains',
     'files': {name: hashlib.sha256(path.read_bytes()).hexdigest() for name, path in files.items()},
 }
 (output / 'release-manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')

@@ -32,21 +32,11 @@ with (out/'JLCPCB-BOM.csv').open('w',newline='') as f:
  w=csv.writer(f);w.writerow(['Comment','Designator','Footprint','LCSC Part #','Quantity'])
  for (value,fp,lcsc),refs in sorted(groups.items(),key=lambda x:x[0][2]):w.writerow([value,','.join(sorted(refs)),fp,lcsc,len(refs)])
 positions=[r for r in csv.DictReader((out/'kicad-positions.csv').open()) if r['Ref'] in wanted];assert {r['Ref'] for r in positions}==wanted and len(positions)==len(wanted)
-# DORABO supplier zero has the wire face at -Y and the interlocks at +X
-# in drawing coordinates. Both are reversed relative to our KiCad library.
-# Apply this once, only in the JLC CPL. Never rotate the native pad rows.
-terminal_codes = {'J2': 'C395878', 'J3': 'C395880'}
-assert {v['ref']: v['lcsc'] for v in parts if v['ref'] in terminal_codes and v['ref'] in wanted} == terminal_codes
 with (out/'JLCPCB-CPL.csv').open('w',newline='') as f:
  w=csv.writer(f);w.writerow(['Designator','Mid X','Mid Y','Layer','Rotation'])
- for r in positions:
-  rotation = r['Rot']
-  if r['Ref'] in terminal_codes:
-   rotation = f"{(float(rotation) + 180) % 360:.6f}"
-  w.writerow([r['Ref'],r['PosX'],r['PosY'],r['Side'].title(),rotation])
+ for r in positions:w.writerow([r['Ref'],r['PosX'],r['PosY'],r['Side'].title(),r['Rot']])
 with zipfile.ZipFile(out/'LX0001-v2.0.0-Gerbers.zip','w',zipfile.ZIP_DEFLATED) as z:
  for f in sorted(ger.iterdir()):z.write(f,f.name)
-subprocess.run([py, str(src/'tools/verify_terminals.py')], check=True)
 if (out/'Gerbers').exists():
  history=root/'Assets'/'review-history'/'previous-exports';history.mkdir(parents=True,exist_ok=True)
  (out/'Gerbers').rename(history/('Gerbers-'+datetime.datetime.now().strftime('%Y%m%d-%H%M%S-%f')))
